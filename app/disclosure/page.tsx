@@ -143,7 +143,7 @@ export default function DisclosurePage() {
           <Block
             id="policy-review"
             title="Policy Review"
-            lead="Each reviewed country gets a verdict for utility-scale and C&I deals, Ready, Workable or Difficult. It is worked out by a fixed rule from six investor questions, each rated with a reason, a confidence level and its sources, and three red flags override everything else. Countries without a review say so."
+            lead="Each reviewed country gets a verdict for utility-scale and C&I deals, Ready, Workable or Difficult. It is worked out by a fixed rule from six assessment dimensions, each rated with a reason, a confidence level and its sources, and three red flags override everything else. Countries without a review say so."
           >
             <Link
               href="/policy/method"

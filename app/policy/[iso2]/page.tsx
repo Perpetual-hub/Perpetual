@@ -1,9 +1,8 @@
 import type { Metadata } from "next";
-import Link from "next/link";
 import { notFound } from "next/navigation";
 import { Suspense } from "react";
 import { FreshnessBadge } from "@/components/policy-review/Badges";
-import { ChangeLog, QuestionGrid, RedFlagList, SourceList, VerdictCards, sourceNumbers } from "@/components/policy-review/Sections";
+import { ChangeLog, RedFlagList, SourceList, VerdictCards, sourceNumbers } from "@/components/policy-review/Sections";
 import { CountryTimeline } from "@/components/policy-review/PolicyExplorer";
 import { Pill } from "@/components/home/Landing";
 import { DetailSkeleton } from "@/components/ui/DetailSkeleton";
@@ -11,6 +10,8 @@ import { DATA_AS_OF, getAllCountryCodes } from "@/lib/data";
 import { countryName, formatDate } from "@/lib/format";
 import { countryPhoto } from "@/data/geo/country-photo";
 import { VERDICT_STYLE } from "@/lib/policy-review/cells";
+import { AssessmentMatrix, ResearchGaps, type GapRow, type MatrixRow } from "@/components/policy-review/AssessmentMatrix";
+import { GATES, QUESTIONS } from "@/lib/policy-review/types";
 import type { ReactNode } from "react";
 import { HERO_PHOTOS, type HeroPhoto } from "@/lib/hero-photos";
 import { TECH_PHOTOS } from "@/lib/tech-photos";
@@ -135,6 +136,21 @@ async function Content({ params }: { params: PageProps<"/policy/[iso2]">["params
     );
 
   const num = sourceNumbers(c);
+  const matrix: MatrixRow[] = QUESTIONS.map((q) => {
+    const cell = (seg: "utility" | "ci") => {
+      const r = c.segments[seg].ratings[q.id];
+      return { rating: r.rating, confidence: r.confidence, reason: r.reason, refs: r.sources.map((id) => num.get(id)).filter((n): n is number => n !== undefined) };
+    };
+    return { id: q.id, n: q.n, name: q.short, ask: q.ask, gate: GATES.includes(q.id), utility: cell("utility"), ci: cell("ci") };
+  });
+  const gapRows: GapRow[] = matrix
+    .filter((r) => r.utility.rating === "not_rated" || r.ci.rating === "not_rated")
+    .map((r) => ({
+      name: r.name,
+      ask: r.ask,
+      gate: r.gate,
+      scope: r.utility.rating === "not_rated" && r.ci.rating === "not_rated" ? "Both" : r.utility.rating === "not_rated" ? "Utility-Scale" : "C&I",
+    }));
   const fr = freshness(c.lastReviewed, DATA_AS_OF);
   return (
     <>
@@ -166,36 +182,32 @@ async function Content({ params }: { params: PageProps<"/policy/[iso2]">["params
 
         <section aria-labelledby="questions-h">
           <h2 id="questions-h" className="font-display text-[2rem] leading-tight font-light tracking-[-0.03em] text-[#0b1f3a]">
-            Six Investor Questions
+            Investment Assessment
           </h2>
           <p className="mt-2 mb-6 max-w-2xl text-[15px] text-soft">
-            Each answer is rated for both deal types, with a reason, a confidence level and its sources.{" "}
-            <Link href="/policy/method" className="text-brand-blue underline underline-offset-2">
-              How verdicts are worked out
-            </Link>
+            {name} across six dimensions of renewable investment readiness, rated separately for utility-scale and C&amp;I. Open a dimension to read the reasoning, confidence and sources.
           </p>
-          <QuestionGrid c={c} num={num} />
-
+          <AssessmentMatrix
+            rows={matrix}
+            utility={{ label: "Utility-Scale", verdict: VERDICT_LABEL[segmentVerdict(c, "utility").verdict], verdictColor: VERDICT_STYLE[segmentVerdict(c, "utility").verdict].dot }}
+            ci={{ label: "C&I", verdict: VERDICT_LABEL[segmentVerdict(c, "ci").verdict], verdictColor: VERDICT_STYLE[segmentVerdict(c, "ci").verdict].dot }}
+          />
         </section>
 
-        {c.gaps && (
-          <section aria-labelledby="gaps-h" className="grid gap-6 border-t border-line pt-10 lg:grid-cols-[minmax(0,1fr)_minmax(0,1.6fr)] lg:gap-16">
-            <div>
-              <h2 id="gaps-h" className="font-display text-[1.75rem] leading-tight font-light tracking-[-0.03em] text-[#0b1f3a]">
-                Still to Be Established
+        {(gapRows.length > 0 || c.gaps) && (
+          <section aria-labelledby="gaps-h">
+            <div className="mb-6 flex flex-wrap items-baseline justify-between gap-3">
+              <h2 id="gaps-h" className="font-display text-[2rem] leading-tight font-light tracking-[-0.03em] text-[#0b1f3a]">
+                Research Gaps
               </h2>
-              <p className="mt-2 max-w-sm text-[15px] text-soft">What public sources did not settle. These questions stay Not Rated until they do.</p>
+              {gapRows.length > 0 && (
+                <span className="rounded-full border border-[#c9d6e6] bg-white px-3 py-1 text-[13px] font-medium text-[#33475f]">
+                  {gapRows.length} open {gapRows.length === 1 ? "item" : "items"}
+                </span>
+              )}
             </div>
-            <ul className="divide-y divide-line border-y border-line">
-              {c.gaps
-                .split(/(?<=\.)\s+/)
-                .filter(Boolean)
-                .map((g) => (
-                  <li key={g} className="py-4 text-[15px] leading-relaxed text-ink/85">
-                    {g}
-                  </li>
-                ))}
-            </ul>
+            <p className="-mt-3 mb-6 max-w-2xl text-[15px] text-soft">Dimensions where the public evidence reviewed is not yet enough to give a rating.</p>
+            <ResearchGaps rows={gapRows} note={c.gaps} />
           </section>
         )}
 

@@ -8,7 +8,7 @@ import { MethodExplorer } from "@/components/policy-review/MethodExplorer";
 export const metadata: Metadata = {
   title: "Policy Review Method",
   description:
-    "How Perpetual reviews a country's policy for renewable investment. Six investor questions, three ratings, a fixed verdict rule, three red flags, a policy status and a direction of travel, each with reasons and sources.",
+    "How Perpetual reviews a country's policy for renewable investment. Six assessment dimensions, three ratings, a fixed verdict rule, three red flags, a policy status and a direction of travel, each with reasons and sources.",
 };
 
 const CHECK: Record<string, [string, string]> = {
@@ -76,8 +76,8 @@ const H2 = "font-display text-[clamp(2.2rem,4.6vw,3.8rem)] leading-[1] font-ligh
 
 const FLOW: { q: string; yes: string; color: string }[] = [
   { q: "Is any red flag active?", yes: "Difficult", color: "#d63c2f" },
-  { q: "Is either gate Unsupportive, or are two or more questions Unsupportive?", yes: "Difficult", color: "#d63c2f" },
-  { q: "Is either gate not rated, or are more than two questions not rated?", yes: "Not Yet Reviewed", color: "#8a98ab" },
+  { q: "Is either gate Unsupportive, or are two or more dimensions Unsupportive?", yes: "Difficult", color: "#d63c2f" },
+  { q: "Is either gate not rated, or are more than two dimensions not rated?", yes: "Not Yet Reviewed", color: "#8a98ab" },
   { q: "Are both gates Supportive, nothing Unsupportive, and two or fewer Mixed?", yes: "Ready", color: "#1f9d55" },
 ];
 
@@ -88,14 +88,14 @@ export default function PolicyMethodPage() {
         photo={HERO_PHOTOS.method}
         eyebrow="Method"
         title="How a Policy Review Is Built"
-        lede="Each reviewed country gets a verdict for utility-scale and C&I deals. Ready, Workable or Difficult, worked out by a fixed rule from six investor questions, each rated with a reason, a confidence level and a source."
+        lede="Each reviewed country gets a verdict for utility-scale and C&I deals. Ready, Workable or Difficult, worked out by a fixed rule from six assessment dimensions, each rated with a reason, a confidence level and a source."
       />
 
       {/* At a glance */}
       <section aria-label="The method at a glance" className="border-b border-line bg-white">
         <ol className="container-page grid grid-cols-2 md:grid-cols-4">
           {[
-            ["6", "Investor Questions"],
+            ["6", "Assessment Dimensions"],
             ["3", "Ratings per Answer"],
             ["2", "Verdicts per Market"],
             ["3", "Red Flags"],
@@ -113,10 +113,10 @@ export default function PolicyMethodPage() {
         <div className="container-page py-20 md:py-28">
           <div className="mb-12 grid gap-6 lg:grid-cols-2 lg:items-end">
             <h2 id="q-h" className={`${H2} text-[#0b1f3a]`}>
-              Six Questions an Investment Committee Asks
+              Investment Assessment
             </h2>
             <p className="max-w-xl text-lg leading-relaxed text-soft lg:justify-self-end">
-              Every country answers the same six, separately for utility-scale and for C&amp;I, meaning rooftop, on-site and corporate PPAs. Choose one to see how it is rated.
+              Every country is assessed on the same six dimensions, each framed as the question an investment committee asks, separately for utility-scale and for C&amp;I, meaning rooftop, on-site and corporate PPAs. Choose one to see how it is rated.
             </p>
           </div>
           <MethodExplorer check={CHECK} earns={EARNS} />
@@ -359,7 +359,7 @@ export default function PolicyMethodPage() {
             <div className="rounded-[16px] bg-[#0b5cad] p-7 text-white md:p-9">
               <h3 className="font-display text-2xl font-light tracking-[-0.02em] text-white">How the Current Reviews Were Made</h3>
               <p className="mt-4 text-[15px] leading-relaxed text-white/85">
-                The reviews published so far are desk reviews. They rest on law firm briefings, regulator and ministry documents, development bank reports, the Climate Policy Database and news reports in local languages, translated into English. We only use sources whose publishers allow automated reading. Without a primary source, a rating is held to medium confidence at most. Each country page lists what its sources could not establish, and every reason is written in our own words.
+                The reviews published so far are desk reviews. They rest on law firm briefings, regulator and ministry documents, development bank reports, the Climate Policy Database and news reports in local languages, translated into English. We only use sources whose publishers allow automated reading. Without a primary source, a rating is held to medium confidence at most. Each country page lists its research gaps, the dimensions its sources could not yet settle, and every reason is written in our own words.
               </p>
             </div>
           </div>

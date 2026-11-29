@@ -11,7 +11,7 @@ import { getExplorerMarkets, getReviewRows } from "@/lib/policy-review/data";
 export const metadata: Metadata = {
   title: "Policy Review",
   description:
-    "How ready each market is for renewable investment. Every reviewed country gets a verdict for utility-scale and C&I deals, built from six investor questions with reasons and sources.",
+    "How ready each market is for renewable investment. Every reviewed country gets a verdict for utility-scale and C&I deals, built from six assessment dimensions with reasons and sources.",
 };
 
 export default function PolicyPage() {

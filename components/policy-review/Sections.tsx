@@ -1,10 +1,10 @@
-// Country review building blocks: verdict cards, the six-question grid, red flags, timeline, sources.
+// Country review building blocks: verdict cards, red flags, timeline, sources.
 import { AlertTriangle, ExternalLink } from "lucide-react";
 import { SEGMENT_LABEL } from "@/lib/policy-review/cells";
-import { QUESTIONS, SEGMENTS, type CountryReview, type SegmentId } from "@/lib/policy-review/types";
+import { SEGMENTS, type CountryReview } from "@/lib/policy-review/types";
 import { segmentVerdict } from "@/lib/policy-review/verdict";
 import { formatDate } from "@/lib/format";
-import { ConfidenceMark, DirectionArrow, RatingChip, VerdictBadge } from "./Badges";
+import { DirectionArrow, VerdictBadge } from "./Badges";
 
 const FLAG_LABEL = {
   foreign_control: "Foreign control blocked",
@@ -67,47 +67,6 @@ export function VerdictCards({ c, num }: { c: CountryReview; num: Map<string, nu
           </article>
         );
       })}
-    </div>
-  );
-}
-
-export function QuestionGrid({ c, num }: { c: CountryReview; num: Map<string, number> }) {
-  return (
-    <div className="overflow-hidden rounded-[14px] border border-line bg-white/60">
-      <div className="hidden grid-cols-[minmax(0,14rem)_minmax(0,1fr)_minmax(0,1fr)] border-b border-line bg-surface-2/60 text-sm font-medium text-muted md:grid">
-        <span className="px-5 py-3">Question</span>
-        <span className="px-5 py-3">Utility-Scale</span>
-        <span className="px-5 py-3">C&amp;I</span>
-      </div>
-      <ol className="divide-y divide-line">
-        {QUESTIONS.map((q) => (
-          <li key={q.id} className="grid md:grid-cols-[minmax(0,14rem)_minmax(0,1fr)_minmax(0,1fr)]">
-            <div className="px-5 pt-5 md:py-5">
-              <p className="tabular text-xs text-muted">{q.n}</p>
-              <p className="mt-0.5 font-medium text-ink">{q.short}</p>
-              <p className="text-sm text-soft">{q.ask}</p>
-            </div>
-            {(["utility", "ci"] as SegmentId[]).map((seg) => {
-              const r = c.segments[seg].ratings[q.id];
-              return (
-                <div key={seg} className="px-5 py-4 md:py-5">
-                  <p className="mb-2 text-xs text-muted md:hidden">{SEGMENT_LABEL[seg]}</p>
-                  <div className="flex flex-wrap items-center gap-3">
-                    <RatingChip rating={r.rating} />
-                    <ConfidenceMark value={r.confidence} />
-                  </div>
-                  {r.reason && (
-                    <p className="mt-2.5 text-[15px] leading-relaxed text-ink/85">
-                      {r.reason}
-                      <Refs ids={r.sources} num={num} />
-                    </p>
-                  )}
-                </div>
-              );
-            })}
-          </li>
-        ))}
-      </ol>
     </div>
   );
 }

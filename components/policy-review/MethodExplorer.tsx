@@ -11,7 +11,7 @@ const RATINGS = [
   { word: "Unsupportive", bg: "#d63c2f", tint: "#fcebe9", ink: "#9c2a20" },
 ];
 
-/** The six questions as a picker: choose one on the left, read what is checked and what earns each rating. */
+/** The six assessment dimensions as a picker: choose one on the left, read what is checked and what earns each rating. */
 export function MethodExplorer({ check, earns }: { check: Record<string, [string, string]>; earns: Record<string, [string, string, string]> }) {
   const [id, setId] = useState<QuestionId>("access");
   const [seg, setSeg] = useState<0 | 1>(0);
@@ -21,7 +21,7 @@ export function MethodExplorer({ check, earns }: { check: Record<string, [string
 
   return (
     <div className="grid gap-4 lg:grid-cols-[minmax(0,22rem)_minmax(0,1fr)]">
-      <ol className="grid grid-cols-2 gap-2 sm:grid-cols-3 lg:grid-cols-1" role="tablist" aria-label="Investor questions">
+      <ol className="grid grid-cols-2 gap-2 sm:grid-cols-3 lg:grid-cols-1" role="tablist" aria-label="Assessment dimensions">
         {QUESTIONS.map((x) => {
           const I = ICON[x.id];
           const on = x.id === id;
@@ -51,11 +51,11 @@ export function MethodExplorer({ check, earns }: { check: Record<string, [string
       <div role="tabpanel" className="overflow-hidden rounded-[16px] border border-line bg-white">
         <div className="relative overflow-hidden bg-[#083b6e] px-6 py-8 text-white md:px-10 md:py-10">
           <Icon className="absolute -top-6 -right-6 size-48 text-white/[0.07]" strokeWidth={1.2} aria-hidden />
-          <p className="tabular text-sm text-white/60">Question {q.n} of 6</p>
+          <p className="tabular text-sm text-white/60">Dimension {q.n} of 6</p>
           <h3 className="mt-2 font-display text-[clamp(2rem,4vw,3rem)] leading-none font-light tracking-[-0.035em] text-white">{q.ask}</h3>
           <div className="mt-5 flex flex-wrap items-center gap-3">
             <span className="text-white/80">{q.short}</span>
-            {gate && <span className="rounded-full bg-[#5aa9e6] px-3 py-1 text-xs font-semibold text-[#061a33]">Gate Question</span>}
+            {gate && <span className="rounded-full bg-[#5aa9e6] px-3 py-1 text-xs font-semibold text-[#061a33]">Gate Dimension</span>}
           </div>
         </div>
 
