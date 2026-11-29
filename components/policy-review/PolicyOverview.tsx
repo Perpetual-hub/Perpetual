@@ -117,7 +117,7 @@ export function ReviewTable({ rows }: { rows: OverviewRow[] }) {
           Deal type
           <select value={seg} onChange={(e) => setSeg(e.target.value as SegmentId)} className={selectCls}>
             <option value="utility">Utility-Scale</option>
-            <option value="ci">C&amp;I</option>
+            <option value="ci">Commercial &amp; Industrial</option>
           </select>
         </label>
         <label className="flex flex-col gap-1.5 text-xs font-medium text-muted">
@@ -145,7 +145,7 @@ export function ReviewTable({ rows }: { rows: OverviewRow[] }) {
               {th("name", "Country")}
               {th("region", "Region")}
               {th("utility", "Utility-Scale")}
-              {th("ci", "C&I")}
+              {th("ci", "Commercial & Industrial")}
               <th scope="col" className="px-4 py-3 text-left text-[13px] font-semibold text-ink">
                 Direction
               </th>

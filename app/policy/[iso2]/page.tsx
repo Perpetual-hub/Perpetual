@@ -30,7 +30,7 @@ export async function generateMetadata({ params }: PageProps<"/policy/[iso2]">):
   if (!c) return { title: `${name} Policy Review`, description: `${name} has not been reviewed yet.` };
   return {
     title: `${name} Policy Review`,
-    description: `Utility-Scale ${VERDICT_LABEL[segmentVerdict(c, "utility").verdict]}, C&I ${VERDICT_LABEL[segmentVerdict(c, "ci").verdict]}. ${c.summary ?? ""}`,
+    description: `Utility-Scale ${VERDICT_LABEL[segmentVerdict(c, "utility").verdict]}, Commercial & Industrial ${VERDICT_LABEL[segmentVerdict(c, "ci").verdict]}. ${c.summary ?? ""}`,
   };
 }
 
@@ -149,7 +149,7 @@ async function Content({ params }: { params: PageProps<"/policy/[iso2]">["params
       name: r.name,
       ask: r.ask,
       gate: r.gate,
-      scope: r.utility.rating === "not_rated" && r.ci.rating === "not_rated" ? "Both" : r.utility.rating === "not_rated" ? "Utility-Scale" : "C&I",
+      scope: r.utility.rating === "not_rated" && r.ci.rating === "not_rated" ? "Both" : r.utility.rating === "not_rated" ? "Utility-Scale" : "Commercial & Industrial",
     }));
   const fr = freshness(c.lastReviewed, DATA_AS_OF);
   return (
@@ -161,14 +161,14 @@ async function Content({ params }: { params: PageProps<"/policy/[iso2]">["params
         lede={c.summary}
         stats={[
           { label: "Utility-Scale", value: <VerdictValue v={segmentVerdict(c, "utility").verdict} /> },
-          { label: "C&I", value: <VerdictValue v={segmentVerdict(c, "ci").verdict} /> },
+          { label: "Commercial & Industrial", value: <VerdictValue v={segmentVerdict(c, "ci").verdict} /> },
           { label: "Policy Changes Recorded", value: <span className="tabular">{c.events.length}</span> },
           { label: "Last Reviewed", value: formatDate(c.lastReviewed ?? "") },
         ]}
       >
         <p className="flex flex-wrap items-center gap-3 text-sm text-hero-ink/75">
           <FreshnessBadge value={fr} />
-          {c.basis === "desk" && <span>Desk review of published legal guides and official documents</span>}
+          {c.basis === "desk" && <span>Based on published legal guides, official documents and news reports</span>}
         </p>
       </CountryHero>
 
@@ -185,12 +185,12 @@ async function Content({ params }: { params: PageProps<"/policy/[iso2]">["params
             Investment Assessment
           </h2>
           <p className="mt-2 mb-6 max-w-2xl text-[15px] text-soft">
-            {name} across six dimensions of renewable investment readiness, rated separately for utility-scale and C&amp;I. Open a dimension to read the reasoning, confidence and sources.
+            {name} across six dimensions of renewable investment readiness, rated separately for utility-scale and commercial &amp; industrial. Open a dimension to read the reasoning, confidence and sources.
           </p>
           <AssessmentMatrix
             rows={matrix}
             utility={{ label: "Utility-Scale", verdict: VERDICT_LABEL[segmentVerdict(c, "utility").verdict], verdictColor: VERDICT_STYLE[segmentVerdict(c, "utility").verdict].dot }}
-            ci={{ label: "C&I", verdict: VERDICT_LABEL[segmentVerdict(c, "ci").verdict], verdictColor: VERDICT_STYLE[segmentVerdict(c, "ci").verdict].dot }}
+            ci={{ label: "Commercial & Industrial", verdict: VERDICT_LABEL[segmentVerdict(c, "ci").verdict], verdictColor: VERDICT_STYLE[segmentVerdict(c, "ci").verdict].dot }}
           />
         </section>
 

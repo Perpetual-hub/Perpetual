@@ -40,8 +40,8 @@ const CHECK: Record<string, [string, string]> = {
 
 const EARNS: Record<string, [string, string, string]> = {
   access: [
-    "A working route is in force, with implementing rules, and deals are closing through it. For C&I, both on-site and at least one off-site route work.",
-    "A route exists but is irregular, capped, a pilot, or missing its implementing rules. For C&I, on-site only.",
+    "A working route is in force, with implementing rules, and deals are closing through it. For commercial & industrial, both on-site and at least one off-site route work.",
+    "A route exists but is irregular, capped, a pilot, or missing its implementing rules. For commercial & industrial, on-site only.",
     "No working route for new private projects, or procurement is frozen.",
   ],
   terms: [
@@ -88,7 +88,7 @@ export default function PolicyMethodPage() {
         photo={HERO_PHOTOS.method}
         eyebrow="Method"
         title="How a Policy Review Is Built"
-        lede="Each reviewed country gets a verdict for utility-scale and C&I deals. Ready, Workable or Difficult, worked out by a fixed rule from six assessment dimensions, each rated with a reason, a confidence level and a source."
+        lede="Each reviewed country gets a verdict for utility-scale and commercial & industrial deals. Ready, Workable or Difficult, worked out by a fixed rule from six assessment dimensions, each rated with a reason, a confidence level and a source."
       />
 
       {/* At a glance */}
@@ -116,7 +116,7 @@ export default function PolicyMethodPage() {
               Investment Assessment
             </h2>
             <p className="max-w-xl text-lg leading-relaxed text-soft lg:justify-self-end">
-              Every country is assessed on the same six dimensions, each framed as the question an investment committee asks, separately for utility-scale and for C&amp;I, meaning rooftop, on-site and corporate PPAs. Choose one to see how it is rated.
+              Every country is assessed on the same six dimensions, each framed as the question an investment committee asks, separately for utility-scale and for commercial &amp; industrial, meaning rooftop, on-site and corporate PPAs. Choose one to see how it is rated.
             </p>
           </div>
           <MethodExplorer check={CHECK} earns={EARNS} />
@@ -359,7 +359,7 @@ export default function PolicyMethodPage() {
             <div className="rounded-[16px] bg-[#0b5cad] p-7 text-white md:p-9">
               <h3 className="font-display text-2xl font-light tracking-[-0.02em] text-white">How the Current Reviews Were Made</h3>
               <p className="mt-4 text-[15px] leading-relaxed text-white/85">
-                The reviews published so far are desk reviews. They rest on law firm briefings, regulator and ministry documents, development bank reports, the Climate Policy Database and news reports in local languages, translated into English. We only use sources whose publishers allow automated reading. Without a primary source, a rating is held to medium confidence at most. Each country page lists its research gaps, the dimensions its sources could not yet settle, and every reason is written in our own words.
+                The reviews published so far are built from published sources. They rest on law firm briefings, regulator and ministry documents, development bank reports, the Climate Policy Database and news reports in local languages, translated into English. We only use sources whose publishers allow automated reading. Without a primary source, a rating is held to medium confidence at most. Each country page lists its research gaps, the dimensions its sources could not yet settle, and every reason is written in our own words.
               </p>
             </div>
           </div>

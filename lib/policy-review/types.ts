@@ -15,7 +15,7 @@ export const GATES: QuestionId[] = ["access", "ownership"];
 
 export const SEGMENTS = [
   { id: "utility", label: "Utility-Scale" },
-  { id: "ci", label: "C&I" },
+  { id: "ci", label: "Commercial & Industrial" },
 ] as const;
 export type SegmentId = (typeof SEGMENTS)[number]["id"];
 

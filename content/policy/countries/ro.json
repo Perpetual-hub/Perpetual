@@ -99,7 +99,7 @@
       },
       "direction": {
         "value": "stable",
-        "reason": "No change for C&I buyers was found in the sources reviewed.",
+        "reason": "No change for commercial & industrial buyers was found in the sources reviewed.",
         "sources": []
       }
     }
@@ -220,5 +220,5 @@
       "published": "2026-03-10"
     }
   ],
-  "gaps": "Corporate buying routes, buyer credit and connection times were not covered by the sources reviewed, so C&I is not reviewed. Earlier changes to green certificate support were not covered either."
+  "gaps": "Corporate buying routes, buyer credit and connection times were not covered by the sources reviewed, so commercial & industrial is not reviewed. Earlier changes to green certificate support were not covered either."
 }

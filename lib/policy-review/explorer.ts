@@ -55,7 +55,7 @@ export const STATUS_HELP: Record<EventStatus, string> = {
 /** Statuses that no longer apply. */
 export const ENDED: EventStatus[] = ["suspended", "expired", "repealed"];
 
-export const SCOPE_LABEL: Record<Scope, string> = { utility: "Utility-Scale", ci: "C&I", both: "Both" };
+export const SCOPE_LABEL: Record<Scope, string> = { utility: "Utility-Scale", ci: "Commercial & Industrial", both: "Both" };
 
 export const KIND_LABEL: Record<string, string> = {
   law: "Law",

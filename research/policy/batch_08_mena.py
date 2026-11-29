@@ -79,7 +79,7 @@ c("MA",
   C=[("N",None,None,[]),("N",None,None,[]),("N",None,None,[]),
      ("M","l","Foreign exchange controls apply.",["tgmatr"]),
      ("N",None,None,[]),("N",None,None,[])],
-  Cd=("s","No change for C&I buyers was found.",[]),
+  Cd=("s","No change for commercial & industrial buyers was found.",[]),
   gaps="Contract terms, ONEE's payment record, grid access and corporate buying rules were not covered by the sources reviewed.",
   sources=[MAC,MAF,MAE]),
 ]

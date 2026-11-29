@@ -72,7 +72,7 @@ export function StatusChip({ status }: { status: ExplorerEvent["status"] }) {
 function ScopeChip({ scope }: { scope: ExplorerEvent["scope"] }) {
   return (
     <span className="rounded-[5px] border border-line bg-white px-2 py-[3px] text-[13px] text-ink">
-      {scope === "both" ? "Utility-Scale and C&I" : SCOPE_LABEL[scope]}
+      {scope === "both" ? "Utility-Scale and Commercial & Industrial" : SCOPE_LABEL[scope]}
     </span>
   );
 }
@@ -239,7 +239,7 @@ function Cell({ label, className = "", children }: { label: string; className?: 
 function FilterGroup<T extends string>({ label, value, onChange, options }: { label: string; value: T; onChange: (v: T) => void; options: [T, string][] }) {
   return (
     <fieldset className="border-b border-line py-4">
-      <legend className="float-left mb-2 w-full text-[12px] font-semibold tracking-[0.06em] text-muted uppercase">{label}</legend>
+      <legend className="float-left mb-2 w-full text-[13px] font-semibold text-muted">{label}</legend>
       <div className="clear-left flex flex-wrap gap-x-4 gap-y-1 lg:flex-col">
         {options.map(([v, l]) => {
           const on = value === v;
@@ -371,7 +371,7 @@ export function PolicyExplorer({ markets, today }: { markets: ExplorerMarket[]; 
               options={[
                 ["all", "All Deal Types"],
                 ["utility", "Utility-Scale"],
-                ["ci", "C&I"],
+                ["ci", "Commercial & Industrial"],
               ]}
             />
             {view !== "pipeline" && (
@@ -447,10 +447,10 @@ export function PolicyExplorer({ markets, today }: { markets: ExplorerMarket[]; 
 
         {view === "markets" ? (
           <div className="border-t-2 border-[#0b1f3a]">
-            <div className={`hidden ${COLS} gap-x-6 border-b border-line px-3 py-3 text-[12px] font-semibold tracking-[0.06em] text-muted uppercase lg:grid`}>
+            <div className={`hidden ${COLS} gap-x-6 border-b border-line px-3 py-3 text-[13px] font-semibold text-muted lg:grid`}>
               <span>Market</span>
               <span>Utility-Scale</span>
-              <span>C&I</span>
+              <span>Commercial & Industrial</span>
               <span>Momentum</span>
               <span>Latest Update</span>
               <span className="text-right">Upcoming</span>
@@ -479,7 +479,7 @@ export function PolicyExplorer({ markets, today }: { markets: ExplorerMarket[]; 
                       <Cell label="Utility-Scale">
                         <VerdictDot verdict={m.utility} />
                       </Cell>
-                      <Cell label="C&I">
+                      <Cell label="Commercial & Industrial">
                         <VerdictDot verdict={m.ci} />
                       </Cell>
                       <Cell label="Momentum">

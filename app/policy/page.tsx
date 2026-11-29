@@ -11,7 +11,7 @@ import { getExplorerMarkets, getReviewRows } from "@/lib/policy-review/data";
 export const metadata: Metadata = {
   title: "Policy Review",
   description:
-    "How ready each market is for renewable investment. Every reviewed country gets a verdict for utility-scale and C&I deals, built from six assessment dimensions with reasons and sources.",
+    "How ready each market is for renewable investment. Every reviewed country gets a verdict for utility-scale and commercial & industrial deals, built from six assessment dimensions with reasons and sources.",
 };
 
 export default function PolicyPage() {
@@ -26,13 +26,13 @@ export default function PolicyPage() {
         photo={SECTION_PHOTOS.policy}
         eyebrow="Policy"
         title="How Ready Each Market Is for Renewable Investment"
-        lede="Country assessments of the policy and regulation behind renewable investment. Each reviewed market is rated Ready, Workable or Difficult for utility-scale and C&I deals, with the reasoning and sources behind every rating."
+        lede="Country assessments of the policy and regulation behind renewable investment. Each reviewed market is rated Ready, Workable or Difficult for utility-scale and commercial & industrial deals, with the reasoning and sources behind every rating."
         aside={
           <HeroStats
             stats={[
               { label: "Markets Reviewed", value: String(rows.length) },
               { label: "Ready for Utility-Scale", value: String(ready("utility")) },
-              { label: "Ready for C&I", value: String(ready("ci")) },
+              { label: "Ready for Commercial & Industrial", value: String(ready("ci")) },
               { label: "With an Active Red Flag", value: String(flagged) },
             ]}
           />

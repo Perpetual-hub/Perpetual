@@ -5,7 +5,7 @@ AP = lambda sid, t, url, pub: (sid, t, "Asian Power", url, pub, "s")
 N6 = [("N",None,None,[])]*6
 def C_own(rating, reason, src):
     return [("N",None,None,[]),("N",None,None,[]),("N",None,None,[]),(rating,"l",reason,src),("N",None,None,[]),("N",None,None,[])]
-STABLE = ("s","No change for C&I buyers was found in the sources reviewed.",[])
+STABLE = ("s","No change for commercial & industrial buyers was found in the sources reviewed.",[])
 
 AU1=SQ("sq_au_wa","Western Australia launches $4 billion renewable energy tenders under federal Capacity Investment Scheme","https://solarquarter.com/2025/08/29/western-australia-launches-4-billion-renewable-energy-tenders-under-federal-capacity-investment-scheme/","2025-08-29")
 AU2=SQ("sq_au_dnsp","Australia moves to cut rooftop solar curtailment with 20-year grid planning reform","https://solarquarter.com/2026/04/27/australia-moves-to-cut-rooftop-solar-curtailment-with-20-year-grid-planning-reform/","2026-04-27")

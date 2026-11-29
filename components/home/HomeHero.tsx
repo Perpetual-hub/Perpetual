@@ -134,7 +134,7 @@ export function HomeHero({ points, ages, policyCells, totalDeals, rail, policyRa
                   onChange={setDeal}
                   options={[
                     { id: "utility" as SegmentId, label: "Utility-Scale" },
-                    { id: "ci" as SegmentId, label: "C&I" },
+                    { id: "ci" as SegmentId, label: "Commercial & Industrial" },
                   ]}
                 />
               </div>
@@ -302,7 +302,7 @@ function PolicyList({ rows, deal }: { rows: { iso: string; name: string; verdict
     <div className="absolute inset-0 overflow-y-auto py-5">
       <div className="max-w-4xl">
         <p className="mb-3 text-xs text-hero-muted">
-          {rows.length} reviewed markets, {deal === "ci" ? "C&I" : "utility-scale"} verdicts.
+          {rows.length} reviewed markets, {deal === "ci" ? "commercial & industrial" : "utility-scale"} verdicts.
         </p>
         <ol className="divide-y divide-hero-line border-y border-hero-line">
           {rows.map((r) => (

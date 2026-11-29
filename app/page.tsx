@@ -145,20 +145,20 @@ export default function Home() {
           {
             n: "03",
             title: "Policy",
-            body: "Country assessments of how ready each market is for utility-scale and C&I renewable investment, with the reasoning and sources behind every verdict.",
+            body: "Country assessments of how ready each market is for utility-scale and commercial & industrial renewable investment, with the reasoning and sources behind every verdict.",
             href: "/policy",
             cta: "See the reviewed markets",
             photo: SECTION_PHOTOS.policy.src,
             tone: "blue",
             extra: (
               <div className="text-[15px]">
-                <div className="grid grid-cols-[minmax(0,1fr)_6rem_6rem] gap-3 sm:grid-cols-[minmax(0,1fr)_8.5rem_8.5rem] sm:gap-4 border-b border-white/25 pb-2.5 text-[12px] font-semibold tracking-[0.06em] text-white/65 uppercase">
+                <div className="grid grid-cols-[minmax(0,1fr)_6rem_6rem] gap-3 sm:grid-cols-[minmax(0,1fr)_8.5rem_8.5rem] sm:gap-4 border-b border-white/25 pb-2.5 text-[13px] font-semibold text-white/65">
                   <span>Market</span>
                   <span className="whitespace-nowrap">
                     <span className="sm:hidden">Utility</span>
                     <span className="hidden sm:inline">Utility-Scale</span>
                   </span>
-                  <span>C&amp;I</span>
+                  <span>Commercial &amp; Industrial</span>
                 </div>
                 <ol className="divide-y divide-white/15">
                   {topPolicy.map((p) => (

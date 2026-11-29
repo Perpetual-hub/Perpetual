@@ -33,7 +33,7 @@ export function SummaryCards({ markets, today }: { markets: ExplorerMarket[]; to
         <p className="text-sm text-muted">Markets Reviewed</p>
         <p className={`mt-3 ${big}`}>{markets.length}</p>
         <p className="mt-3 text-sm text-ink">
-          <b className="font-semibold text-[#167a41]">{ready("utility")}</b> Ready for utility-scale, <b className="font-semibold text-[#167a41]">{ready("ci")}</b> for C&I
+          <b className="font-semibold text-[#167a41]">{ready("utility")}</b> Ready for utility-scale, <b className="font-semibold text-[#167a41]">{ready("ci")}</b> for commercial & industrial
         </p>
       </div>
       <div className={card}>

@@ -94,7 +94,7 @@
       },
       "direction": {
         "value": "stable",
-        "reason": "No change for C&I buyers was found in the sources reviewed.",
+        "reason": "No change for commercial & industrial buyers was found in the sources reviewed.",
         "sources": []
       }
     }
@@ -213,5 +213,5 @@
       "published": "2026-04-23"
     }
   ],
-  "gaps": "Corporate PPA practice, grid connection and onshore wind siting rules were not covered by the sources reviewed, so C&I is not reviewed."
+  "gaps": "Corporate PPA practice, grid connection and onshore wind siting rules were not covered by the sources reviewed, so commercial & industrial is not reviewed."
 }

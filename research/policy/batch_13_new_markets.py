@@ -11,7 +11,7 @@ COUNTRIES = [
      ("U","m","Capital controls remain in place, and companies struggle to repay external debt, reach the foreign exchange market and repatriate funds.",["tgarin","tgartr"]), N(),
      ("M","l","The sources read give a 30% renewable target for 2030 but say little on how often rules change.",["tgarre"])], ST,
     [("M","l","A state soft credit line helps companies buy solar panels, but the sources read do not describe the rooftop export rules.",["cpdar"]), N(), N(),
-     ("U","m","The same capital controls apply to C&I projects.",["tgarin","tgartr"]), N(), N()], ST,
+     ("U","m","The same capital controls apply to commercial & industrial projects.",["tgarin","tgartr"]), N(), N()], ST,
     [TG("ar","Argentina","argentina","renewable-energy","renewable energy","2025-08-01"),
      TG("ar","Argentina","argentina","investment-climate-statement","investment climate statement","2025-08-01"),
      TG("ar","Argentina","argentina","trade-financing","trade financing","2025-08-01"),
@@ -50,7 +50,7 @@ COUNTRIES = [
      CPD("ca","Canada")],
     events=[("2024-12","law","positive","Clean Electricity Regulations finalised",["utility","ci"],["cpdca"]),
             ("2022-12","plan","positive","Quebec scraps a planned tender and moves to a 4 GW wind plan",["utility"],["rew_ca"])],
-    gaps="Provincial rules differ widely. Contract terms, foreign ownership, grid queues and C&I buying routes were not covered by the sources read."),
+    gaps="Provincial rules differ widely. Contract terms, foreign ownership, grid queues and commercial & industrial buying routes were not covered by the sources read."),
 
   c("DO", "The Dominican Republic has a renewable incentives law, a 30% renewable target for 2030 and tenders that now require battery storage, but investors cite weak implementation of laws.",
     [("S","m","Law 57-07 sets incentives for renewables, a 600 MW renewable tender with storage ran in 2026, and new projects must include battery storage.",["tgdore","mer_do"]), N(), N(),
@@ -142,7 +142,7 @@ COUNTRIES = [
      ("sq_np","Nepal to roll out green energy policy framework, eyes 500 MW solar by 2035",SQ,"https://solarquarter.com/2026/01/28/nepal-to-roll-out-green-energy-policy-framework-eyes-500-mw-solar-by-2035/","2026-01-28","s")],
     events=[("2026-01","plan","positive","Government prepares a green energy policy and legal framework",["utility","ci"],["sq_np"],{"status":"proposed"}),
             ("2024-11","auction","positive","Nepal Electricity Authority holds a 960 MW solar auction",["utility"],["mer_np1"])],
-    gaps="Contract terms, foreign ownership, currency rules, grid access and C&I buying routes were not covered by the sources read."),
+    gaps="Contract terms, foreign ownership, currency rules, grid access and commercial & industrial buying routes were not covered by the sources read."),
 
   c("RS", "Serbia now buys wind and solar through auctions with 15 year contracts for difference and targets 45% renewable power by 2030, though coal still makes about 60% of its electricity.",
     [("S","m","Serbia runs renewable auctions with 15 year contracts for difference. The second round in late 2024 offered 300 MW of wind and 124.8 MW of solar.",["sq_rs"]),
@@ -154,5 +154,5 @@ COUNTRIES = [
      TG("rs","Serbia","serbia","trade-financing","trade financing","2026-01-14"),
      ("sq_rs","Serbia launches second renewable energy auction with EBRD backing to boost green power",SQ,"https://solarquarter.com/2024/11/28/serbia-launches-second-renewable-energy-auction-with-ebrd-backing-to-boost-green-power/","2024-11-28","s")],
     events=[("2024-11","auction","positive","Second renewable auction offers 300 MW of wind and 124.8 MW of solar under 15 year contracts for difference",["utility"],["sq_rs"])],
-    gaps="The state utility's payment record, grid connection times and C&I buying routes were not covered by the sources read."),
+    gaps="The state utility's payment record, grid connection times and commercial & industrial buying routes were not covered by the sources read."),
 ]

@@ -63,7 +63,7 @@ export function MethodExplorer({ check, earns }: { check: Record<string, [string
           <div className="flex flex-wrap items-center justify-between gap-4">
             <p className="font-medium text-[#0b1f3a]">What We Check</p>
             <div role="radiogroup" aria-label="Deal type" className="inline-flex rounded-full border border-line p-1">
-              {["Utility-Scale", "C&I"].map((l, i) => (
+              {["Utility-Scale", "Commercial & Industrial"].map((l, i) => (
                 <button
                   key={l}
                   type="button"

@@ -96,7 +96,7 @@
       },
       "direction": {
         "value": "stable",
-        "reason": "No change for C&I buyers was found in the sources reviewed.",
+        "reason": "No change for commercial & industrial buyers was found in the sources reviewed.",
         "sources": []
       }
     }
@@ -272,5 +272,5 @@
       "published": "2026-04-23"
     }
   ],
-  "gaps": "Supply auction terms, PPA length, buyer credit and curtailment compensation were not covered by the sources reviewed. C&I routes were not covered."
+  "gaps": "Supply auction terms, PPA length, buyer credit and curtailment compensation were not covered by the sources reviewed. Commercial & industrial routes were not covered."
 }

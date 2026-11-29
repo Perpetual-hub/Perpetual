@@ -43,7 +43,9 @@ export function VerdictCards({ c, num }: { c: CountryReview; num: Map<string, nu
             <p className="text-sm text-soft">{SEGMENT_LABEL[id]}</p>
             <div className="mt-3 flex flex-wrap items-center gap-3">
               <VerdictBadge verdict={v.verdict} size="lg" />
-              <DirectionArrow value={s.direction.value} reason={s.direction.reason} />
+              <span className="translate-y-[3px]">
+                <DirectionArrow value={s.direction.value} reason={s.direction.reason} />
+              </span>
             </div>
             {s.direction.reason && (
               <p className="mt-4 text-[15px] leading-relaxed text-ink/85">
