@@ -53,7 +53,11 @@ export default function Home() {
     .sort((a, b) => b.gw - a.gw);
 
   const topPolicy = [...reviewRows]
-    .sort((a, b) => VERDICT_CODE[b.segments.utility.verdict] - VERDICT_CODE[a.segments.utility.verdict] || a.name.localeCompare(b.name))
+    .sort(
+      (a, b) =>
+        VERDICT_CODE[b.segments.utility.verdict] + VERDICT_CODE[b.segments.ci.verdict] - VERDICT_CODE[a.segments.utility.verdict] - VERDICT_CODE[a.segments.ci.verdict] ||
+        a.name.localeCompare(b.name),
+    )
     .slice(0, 5);
   const leaders = [...getCountryStatsRows()].sort((a, b) => b.renewableMW - a.renewableMW).slice(0, 5);
   const leaderMax = leaders[0]?.renewableMW ?? 1;
@@ -147,18 +151,28 @@ export default function Home() {
             photo: SECTION_PHOTOS.policy.src,
             tone: "blue",
             extra: (
-              <ol className="divide-y divide-white/20 border-t border-white/20 text-[15px]">
-                {topPolicy.map((p) => (
-                  <li key={p.iso2}>
-                    <Link href={`/policy/${p.iso2.toLowerCase()}`} className="flex justify-between gap-6 py-3 hover:underline">
-                      <span>{p.name}</span>
-                      <span>
-                        Utility-Scale {VERDICT_LABEL[p.segments.utility.verdict]}, C&amp;I {VERDICT_LABEL[p.segments.ci.verdict]}
-                      </span>
-                    </Link>
-                  </li>
-                ))}
-              </ol>
+              <div className="text-[15px]">
+                <div className="grid grid-cols-[minmax(0,1fr)_6rem_6rem] gap-3 sm:grid-cols-[minmax(0,1fr)_8.5rem_8.5rem] sm:gap-4 border-b border-white/25 pb-2.5 text-[12px] font-semibold tracking-[0.06em] text-white/65 uppercase">
+                  <span>Market</span>
+                  <span className="whitespace-nowrap">
+                    <span className="sm:hidden">Utility</span>
+                    <span className="hidden sm:inline">Utility-Scale</span>
+                  </span>
+                  <span>C&amp;I</span>
+                </div>
+                <ol className="divide-y divide-white/15">
+                  {topPolicy.map((p) => (
+                    <li key={p.iso2}>
+                      <Link href={`/policy/${p.iso2.toLowerCase()}`} className="grid grid-cols-[minmax(0,1fr)_6rem_6rem] items-center gap-3 sm:grid-cols-[minmax(0,1fr)_8.5rem_8.5rem] sm:gap-4 py-3 hover:bg-white/5">
+                        <span className="truncate font-medium">{p.name}</span>
+                        <HomeVerdict v={p.segments.utility.verdict} />
+                        <HomeVerdict v={p.segments.ci.verdict} />
+                      </Link>
+                    </li>
+                  ))}
+                </ol>
+                <p className="mt-4 text-[13px] text-white/65">{reviewRows.length} markets reviewed. Showing the five strongest across both deal types.</p>
+              </div>
             ),
           },
           {
@@ -225,3 +239,14 @@ export default function Home() {
   );
 }
 
+const HOME_DOT = { ready: "#6ee7a0", workable: "#f8c66a", difficult: "#ff9b8c", not_reviewed: "rgba(255,255,255,0.4)" } as const;
+
+/** A verdict on the blue home card, as a dot and its word. */
+function HomeVerdict({ v }: { v: keyof typeof HOME_DOT }) {
+  return (
+    <span className={`inline-flex items-center gap-2 whitespace-nowrap ${v === "not_reviewed" ? "text-white/60" : "text-white"}`}>
+      <span className="size-2.5 shrink-0 rounded-full" style={{ background: HOME_DOT[v] }} aria-hidden />
+      {VERDICT_LABEL[v]}
+    </span>
+  );
+}
