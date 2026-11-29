@@ -14,7 +14,6 @@ import {
   isPipeline,
   momentumLabel,
 } from "@/lib/policy-review/explorer";
-import { VerdictTag } from "./PolicyOverview";
 
 const MONTHS = ["Jan", "Feb", "Mar", "Apr", "May", "Jun", "Jul", "Aug", "Sep", "Oct", "Nov", "Dec"];
 const GREEN = "#1f9d55";
@@ -40,7 +39,7 @@ const EFFECT = {
 export function EffectChip({ effect }: { effect: ExplorerEvent["effect"] }) {
   const m = EFFECT[effect];
   return (
-    <span className="inline-flex w-[6.5rem] items-center justify-center gap-1 rounded-[5px] py-1 text-[13px] font-semibold text-white" style={{ background: m.bg }}>
+    <span className="inline-flex items-center gap-1 px-1 py-[3px] text-[13px] font-semibold" style={{ color: m.bg }}>
       <m.Icon className="size-3.5" strokeWidth={2.5} aria-hidden />
       {m.label}
     </span>
@@ -71,7 +70,11 @@ export function StatusChip({ status }: { status: ExplorerEvent["status"] }) {
 }
 
 function ScopeChip({ scope }: { scope: ExplorerEvent["scope"] }) {
-  return <span className="rounded-[5px] border border-line bg-white px-2 py-[3px] text-[13px] text-ink">{scope === "both" ? "Utility-Scale and C&I" : SCOPE_LABEL[scope]}</span>;
+  return (
+    <span className="rounded-[5px] border border-line bg-white px-2 py-[3px] text-[13px] text-ink">
+      {scope === "both" ? "Utility-Scale and C&I" : SCOPE_LABEL[scope]}
+    </span>
+  );
 }
 
 /** Upcoming order: measures with a due date, soonest first, then the rest by most recent announcement. */
@@ -98,9 +101,16 @@ export function EventCard({ e, today, country }: { e: ExplorerEvent; today: stri
     >
       <div className="text-sm">
         <p className="font-medium text-ink">{when(e.date, e.precision)}</p>
-        {e.expected && <p className="mt-0.5 text-[13px] text-[#0b5cad]">{e.expected > today ? "Due" : "Effective"} {when(e.expected, e.expected.endsWith("-12-31") ? "year" : "day")}</p>}
+        {e.expected && (
+          <p className="mt-0.5 text-[13px] text-[#0b5cad]">
+            {e.expected > today ? "Due" : "Effective"} {when(e.expected, e.expected.endsWith("-12-31") ? "year" : "day")}
+          </p>
+        )}
         {country && (
-          <Link href={`/policy/${country.iso2.toLowerCase()}`} className="mt-1 inline-flex items-center gap-1.5 text-[13px] font-medium text-brand-blue hover:underline">
+          <Link
+            href={`/policy/${country.iso2.toLowerCase()}`}
+            className="mt-1 inline-flex items-center gap-1.5 text-[13px] font-medium text-brand-blue hover:underline"
+          >
             <span aria-hidden>{flag(country.iso2)}</span>
             {country.name}
           </Link>
@@ -144,7 +154,9 @@ export function CountryTimeline({ events, today }: { events: ExplorerEvent[]; to
         <section>
           <h4 className="mb-3 flex items-center gap-3 font-display text-xl font-light text-[#0b1f3a]">
             Upcoming
-            <span className="rounded-full border border-dashed border-[#0b5cad] px-2.5 py-0.5 font-sans text-[13px] font-medium text-[#0b5cad]">{pipeline.length}</span>
+            <span className="rounded-full border border-dashed border-[#0b5cad] px-2.5 py-0.5 font-sans text-[13px] font-medium text-[#0b5cad]">
+              {pipeline.length}
+            </span>
           </h4>
           <div className="space-y-3">
             {pipeline.map((e, i) => (
@@ -173,7 +185,11 @@ export function CountryTimeline({ events, today }: { events: ExplorerEvent[]; to
 
 export function Momentum({ m }: { m: ExplorerMarket["momentum"] }) {
   const { label } = momentumLabel(m);
-  const st = { Improving: { c: "#1f9d55", I: ArrowUpRight }, Stable: { c: "#56667c", I: ArrowRight }, Worsening: { c: "#d63c2f", I: ArrowDownRight } }[label];
+  const st = {
+    Improving: { c: "#1f9d55", I: ArrowUpRight },
+    Stable: { c: "#56667c", I: ArrowRight },
+    Worsening: { c: "#d63c2f", I: ArrowDownRight },
+  }[label];
   return (
     <span className="inline-flex h-7 items-center gap-1.5 text-[14px] font-medium" style={{ color: st.c }}>
       <st.I className="size-4" strokeWidth={2.2} aria-hidden />
@@ -184,22 +200,64 @@ export function Momentum({ m }: { m: ExplorerMarket["momentum"] }) {
 
 const selectCls = "h-10 rounded-[6px] border border-line bg-white pr-8 pl-3 text-sm text-ink focus:outline-2 focus:outline-brand-blue";
 
-function Segmented<T extends string>({ value, onChange, options, label }: { value: T; onChange: (v: T) => void; options: [T, string][]; label: string }) {
+const COLS = "lg:grid-cols-[minmax(0,1.1fr)_9.25rem_9.25rem_7.5rem_minmax(0,2fr)_5rem_1.25rem]";
+
+const DOT: Record<ExplorerMarket["utility"], string> = {
+  ready: "#1f9d55",
+  workable: "#e9a23b",
+  difficult: "#d63c2f",
+  not_reviewed: "#a8b3c2",
+};
+const VERDICT_WORD: Record<ExplorerMarket["utility"], string> = {
+  ready: "Ready",
+  workable: "Workable",
+  difficult: "Difficult",
+  not_reviewed: "Not Yet Reviewed",
+};
+
+/** Verdict as a coloured dot and its word, in the plain style of a policy database. */
+function VerdictDot({ verdict }: { verdict: ExplorerMarket["utility"] }) {
   return (
-    <div role="radiogroup" aria-label={label} className="inline-flex rounded-full border border-line bg-white p-1">
-      {options.map(([v, l]) => (
-        <button
-          key={v}
-          type="button"
-          role="radio"
-          aria-checked={value === v}
-          onClick={() => onChange(v)}
-          className={`rounded-full px-3.5 py-1.5 text-sm font-medium whitespace-nowrap ${value === v ? "bg-[#0b1f3a] text-white" : "text-muted hover:text-ink"}`}
-        >
-          {l}
-        </button>
-      ))}
-    </div>
+    <span
+      className={`inline-flex h-7 items-center gap-2 text-[14px] whitespace-nowrap ${verdict === "not_reviewed" ? "text-muted" : "font-medium text-[#0b1f3a]"}`}
+    >
+      <span className="size-2.5 shrink-0 rounded-full" style={{ background: DOT[verdict] }} aria-hidden />
+      {VERDICT_WORD[verdict]}
+    </span>
+  );
+}
+
+function Cell({ label, className = "", children }: { label: string; className?: string; children: React.ReactNode }) {
+  return (
+    <span className={`flex flex-col gap-1 ${className}`}>
+      <span className="text-[12px] text-muted lg:hidden">{label}</span>
+      {children}
+    </span>
+  );
+}
+
+function FilterGroup<T extends string>({ label, value, onChange, options }: { label: string; value: T; onChange: (v: T) => void; options: [T, string][] }) {
+  return (
+    <fieldset className="border-b border-line py-4">
+      <legend className="float-left mb-2 w-full text-[12px] font-semibold tracking-[0.06em] text-muted uppercase">{label}</legend>
+      <div className="clear-left flex flex-wrap gap-x-4 gap-y-1 lg:flex-col">
+        {options.map(([v, l]) => {
+          const on = value === v;
+          return (
+            <label
+              key={v}
+              className={`flex cursor-pointer items-center gap-2.5 py-1 text-[14px] ${on ? "font-medium text-[#0b1f3a]" : "text-ink/80 hover:text-ink"}`}
+            >
+              <input type="radio" name={label} checked={on} onChange={() => onChange(v)} className="sr-only" />
+              <span className={`grid size-4 shrink-0 place-items-center rounded-full border ${on ? "border-[#0b5cad]" : "border-[#b8c3d1]"}`} aria-hidden>
+                {on && <span className="size-2 rounded-full bg-[#0b5cad]" />}
+              </span>
+              {l}
+            </label>
+          );
+        })}
+      </div>
+    </fieldset>
   );
 }
 
@@ -217,6 +275,7 @@ export function PolicyExplorer({ markets, today }: { markets: ExplorerMarket[]; 
   const [sort, setSort] = useState<"latest" | "name" | "momentum" | "pipeline">("name");
   const [open, setOpen] = useState<Set<string>>(new Set());
   const [limit, setLimit] = useState(30);
+  const [showFilters, setShowFilters] = useState(false);
   const regions = useMemo(() => [...new Set(markets.map((m) => m.region).filter(Boolean) as string[])].sort(), [markets]);
 
   const keepEvent = (e: ExplorerEvent) =>
@@ -228,7 +287,11 @@ export function PolicyExplorer({ markets, today }: { markets: ExplorerMarket[]; 
     const needle = q.trim().toLowerCase();
     return markets
       .filter((m) => region === "all" || m.region === region)
-      .map((m) => ({ ...m, shown: m.events.filter(keepEvent), pipe: m.events.filter((e) => isPipeline(e, today)).length }))
+      .map((m) => ({
+        ...m,
+        shown: m.events.filter(keepEvent),
+        pipe: m.events.filter((e) => isPipeline(e, today)).length,
+      }))
       .filter((m) => !needle || m.name.toLowerCase().includes(needle) || m.shown.some((e) => e.title.toLowerCase().includes(needle)))
       .filter((m) => (effect === "all" && status === "all") || m.shown.length > 0);
     // eslint-disable-next-line react-hooks/exhaustive-deps
@@ -257,11 +320,90 @@ export function PolicyExplorer({ markets, today }: { markets: ExplorerMarket[]; 
       return n;
     });
 
+  const active = [region !== "all", scope !== "all", effect !== "all", status !== "all", q.trim() !== ""].filter(Boolean).length;
+  const clear = () => {
+    setQ("");
+    setRegion("all");
+    setScope("all");
+    setEffect("all");
+    setStatus("all");
+  };
+  const count = view === "markets" ? sorted.length : feed.length;
+  const noun = view === "markets" ? (count === 1 ? "market" : "markets") : count === 1 ? "policy change" : "policy changes";
+
   return (
-    <div>
-      {/* Views */}
-      <div className="flex flex-wrap items-end justify-between gap-4 border-b border-line">
-        <div role="tablist" aria-label="View" className="flex gap-6">
+    <div className="grid gap-8 lg:grid-cols-[15rem_minmax(0,1fr)] lg:gap-10">
+      {/* Filters */}
+      <aside aria-label="Filters" className="lg:sticky lg:top-24 lg:self-start">
+        <div className="flex items-baseline justify-between border-b-2 border-[#0b1f3a] pb-3">
+          <button
+            type="button"
+            onClick={() => setShowFilters((x) => !x)}
+            aria-expanded={showFilters}
+            className="flex items-center gap-2 text-[15px] font-semibold text-[#0b1f3a] lg:pointer-events-none"
+          >
+            Filter
+            <ChevronDown className={`size-4 transition-transform lg:hidden ${showFilters ? "rotate-180" : ""}`} aria-hidden />
+          </button>
+          {active > 0 && (
+            <button type="button" onClick={clear} className="text-[13px] font-medium text-brand-blue hover:underline">
+              Clear all ({active})
+            </button>
+          )}
+        </div>
+        <div className={`${showFilters ? "block" : "hidden"} lg:block`}>
+          <label className="relative mt-4 block">
+            <span className="sr-only">Search markets or policies</span>
+            <Search className="pointer-events-none absolute top-1/2 left-3 size-4 -translate-y-1/2 text-muted" aria-hidden />
+            <input value={q} onChange={(e) => setQ(e.target.value)} placeholder="Search" className={`${selectCls} w-full pl-9`} />
+          </label>
+          <div className="mt-2 grid gap-x-6 sm:grid-cols-2 lg:grid-cols-1">
+            <FilterGroup
+              label="Region"
+              value={region}
+              onChange={setRegion}
+              options={[["all", "All Regions"], ...regions.map((r) => [r, r] as [string, string])]}
+            />
+            <FilterGroup
+              label="Deal Type"
+              value={scope}
+              onChange={setScope}
+              options={[
+                ["all", "All Deal Types"],
+                ["utility", "Utility-Scale"],
+                ["ci", "C&I"],
+              ]}
+            />
+            {view !== "pipeline" && (
+              <FilterGroup
+                label="Status"
+                value={status}
+                onChange={setStatus}
+                options={[
+                  ["all", "All Statuses"],
+                  ["active", "Active"],
+                  ["pipeline", "Upcoming"],
+                ]}
+              />
+            )}
+            <FilterGroup
+              label="Effect"
+              value={effect}
+              onChange={setEffect}
+              options={[
+                ["all", "Any Effect"],
+                ["positive", "Positive"],
+                ["mixed", "Mixed"],
+                ["negative", "Negative"],
+              ]}
+            />
+          </div>
+        </div>
+      </aside>
+
+      <div className="min-w-0">
+        {/* Views */}
+        <div role="tablist" aria-label="View" className="flex gap-7 border-b border-line">
           {(
             [
               ["markets", "Markets"],
@@ -284,142 +426,131 @@ export function PolicyExplorer({ markets, today }: { markets: ExplorerMarket[]; 
             </button>
           ))}
         </div>
-      </div>
 
-      {/* Filters */}
-      <div className="mt-5 grid gap-3 rounded-[12px] border border-line bg-white p-4 md:grid-cols-[minmax(0,1.4fr)_repeat(3,minmax(0,1fr))]">
-        <label className="relative block">
-          <span className="sr-only">Search markets or policies</span>
-          <Search className="pointer-events-none absolute top-1/2 left-3 size-4 -translate-y-1/2 text-muted" aria-hidden />
-          <input value={q} onChange={(e) => setQ(e.target.value)} placeholder="Search a market or a policy" className={`${selectCls} w-full pl-9`} />
-        </label>
-        <select aria-label="Region" value={region} onChange={(e) => setRegion(e.target.value)} className={selectCls}>
-          <option value="all">All regions</option>
-          {regions.map((r) => (
-            <option key={r}>{r}</option>
-          ))}
-        </select>
-        <select aria-label="Effect" value={effect} onChange={(e) => setEffect(e.target.value as typeof effect)} className={selectCls}>
-          <option value="all">Any effect</option>
-          <option value="positive">Positive</option>
-          <option value="mixed">Mixed</option>
-          <option value="negative">Negative</option>
-        </select>
+        {/* Result bar */}
+        <div className="flex flex-wrap items-center justify-between gap-3 py-5">
+          <p className="text-[15px] text-ink" aria-live="polite">
+            <b className="font-semibold text-[#0b1f3a]">{count}</b> {noun}
+          </p>
+          {view === "markets" && (
+            <label className="flex items-center gap-2 text-[14px] text-muted">
+              Sort by
+              <select aria-label="Sort" value={sort} onChange={(e) => setSort(e.target.value as typeof sort)} className={`${selectCls} h-9`}>
+                <option value="name">Name, A to Z</option>
+                <option value="latest">Latest update</option>
+                <option value="momentum">Strongest momentum</option>
+                <option value="pipeline">Most upcoming</option>
+              </select>
+            </label>
+          )}
+        </div>
+
         {view === "markets" ? (
-          <select aria-label="Sort" value={sort} onChange={(e) => setSort(e.target.value as typeof sort)} className={selectCls}>
-            <option value="name">A to Z</option>
-            <option value="latest">Latest update first</option>
-            <option value="momentum">Strongest momentum</option>
-            <option value="pipeline">Most upcoming</option>
-          </select>
-        ) : (
-          <span />
-        )}
-        <div className="flex flex-wrap gap-3 md:col-span-4">
-          <Segmented label="Scope" value={scope} onChange={setScope} options={[["all", "All Scopes"], ["utility", "Utility-Scale"], ["ci", "C&I"]]} />
-          {view !== "pipeline" && (
-            <Segmented label="Status" value={status} onChange={setStatus} options={[["all", "All Statuses"], ["active", "Active"], ["pipeline", "Upcoming"]]} />
-          )}
-        </div>
-      </div>
-
-      {view === "markets" ? (
-        <div className="mt-6">
-          <div className="hidden grid-cols-[minmax(0,1.2fr)_8.5rem_8.5rem_8rem_minmax(0,2.2fr)_7.5rem_1.25rem] gap-x-6 px-5 pb-3 text-[13px] font-medium text-muted lg:grid">
-            <span>Market</span>
-            <span>Utility-Scale</span>
-            <span>C&I</span>
-            <span>Momentum</span>
-            <span>Latest Update</span>
-            <span>Upcoming</span>
-            <span />
-          </div>
-          <ul className="space-y-2">
-            {sorted.map((m) => {
-              const isOpen = open.has(m.iso2);
-              return (
-                <li key={m.iso2} className={`overflow-hidden rounded-[12px] border bg-white ${isOpen ? "border-[#0b5cad]/40 shadow-sm" : "border-line"}`}>
-                  <button
-                    type="button"
-                    aria-expanded={isOpen}
-                    onClick={() => toggle(m.iso2)}
-                    className="grid w-full grid-cols-2 items-center gap-x-6 gap-y-3 px-5 py-4 text-left hover:bg-[#f7f9fc] lg:grid-cols-[minmax(0,1.2fr)_8.5rem_8.5rem_8rem_minmax(0,2.2fr)_7.5rem_1.25rem] lg:min-h-[76px]"
-                  >
-                    <span className="col-span-2 flex items-center gap-3 lg:col-span-1">
-                      <span aria-hidden className="text-[20px] leading-none">
-                        {flag(m.iso2)}
+          <div className="border-t-2 border-[#0b1f3a]">
+            <div className={`hidden ${COLS} gap-x-6 border-b border-line px-3 py-3 text-[12px] font-semibold tracking-[0.06em] text-muted uppercase lg:grid`}>
+              <span>Market</span>
+              <span>Utility-Scale</span>
+              <span>C&I</span>
+              <span>Momentum</span>
+              <span>Latest Update</span>
+              <span className="text-right">Upcoming</span>
+              <span />
+            </div>
+            <ul>
+              {sorted.map((m) => {
+                const isOpen = open.has(m.iso2);
+                return (
+                  <li key={m.iso2} className="border-b border-line">
+                    <button
+                      type="button"
+                      aria-expanded={isOpen}
+                      onClick={() => toggle(m.iso2)}
+                      className={`grid w-full grid-cols-2 items-center gap-x-6 gap-y-3 px-3 py-4 text-left transition-colors ${COLS} ${isOpen ? "bg-[#f3f7fc]" : "hover:bg-[#f7f9fc]"}`}
+                    >
+                      <span className="col-span-2 flex items-center gap-3 lg:col-span-1">
+                        <span aria-hidden className="text-[20px] leading-none">
+                          {flag(m.iso2)}
+                        </span>
+                        <span className="min-w-0">
+                          <span className="block text-[15px] leading-tight font-semibold text-[#0b1f3a]">{m.name}</span>
+                          <span className="mt-0.5 block text-[13px] text-muted">{m.region}</span>
+                        </span>
                       </span>
-                      <span>
-                        <span className="block text-[15px] leading-tight font-medium text-[#0b1f3a]">{m.name}</span>
-                        <span className="mt-0.5 block text-[13px] text-muted">{m.region}</span>
+                      <Cell label="Utility-Scale">
+                        <VerdictDot verdict={m.utility} />
+                      </Cell>
+                      <Cell label="C&I">
+                        <VerdictDot verdict={m.ci} />
+                      </Cell>
+                      <Cell label="Momentum">
+                        <Momentum m={m.momentum} />
+                      </Cell>
+                      <Cell label="Upcoming" className="lg:order-last lg:items-end">
+                        {m.pipe > 0 ? (
+                          <span
+                            className="inline-flex size-7 items-center justify-center rounded-full border border-dashed border-[#0b5cad] text-[13px] font-semibold text-[#0b5cad]"
+                            title={`${m.pipe} upcoming`}
+                          >
+                            {m.pipe}
+                          </span>
+                        ) : (
+                          <span className="inline-flex h-7 items-center text-[14px] text-muted">None</span>
+                        )}
+                      </Cell>
+                      <span className="col-span-2 min-w-0 lg:col-span-1">
+                        {m.latest ? (
+                          <>
+                            <span className="block text-[12px] text-muted">{when(m.latest.date, m.latest.precision)}</span>
+                            <span className="mt-0.5 line-clamp-2 text-[14px] leading-snug text-ink">{m.latest.title}</span>
+                          </>
+                        ) : (
+                          <span className="text-[14px] text-muted">No dated change yet</span>
+                        )}
                       </span>
-                    </span>
-                    <span className="flex flex-col gap-1">
-                      <span className="text-xs text-muted lg:hidden">Utility-Scale</span>
-                      <VerdictTag verdict={m.utility} className="inline-flex h-7 w-full max-w-[8.5rem] items-center justify-center px-2" />
-                    </span>
-                    <span className="flex flex-col gap-1">
-                      <span className="text-xs text-muted lg:hidden">C&I</span>
-                      <VerdictTag verdict={m.ci} className="inline-flex h-7 w-full max-w-[8.5rem] items-center justify-center px-2" />
-                    </span>
-                    <span className="flex flex-col gap-1">
-                      <span className="text-xs text-muted lg:hidden">Momentum</span>
-                      <Momentum m={m.momentum} />
-                    </span>
-                    <span className="order-last col-span-2 min-w-0 lg:order-none lg:col-span-1">
-                      {m.latest ? (
-                        <>
-                          <span className="block text-[12px] text-muted">{when(m.latest.date, m.latest.precision)}</span>
-                          <span className="mt-0.5 line-clamp-2 text-[14px] leading-snug text-ink">{m.latest.title}</span>
-                        </>
-                      ) : (
-                        <span className="text-[14px] text-muted">No dated change yet</span>
-                      )}
-                    </span>
-                    <span className="flex flex-col gap-1">
-                      <span className="text-xs text-muted lg:hidden">Upcoming</span>
-                      {m.pipe > 0 ? (
-                        <span className="inline-flex h-7 w-fit items-center rounded-full border border-dashed border-[#0b5cad] px-3 text-[13px] font-medium whitespace-nowrap text-[#0b5cad]">{m.pipe} upcoming</span>
-                      ) : (
-                        <span className="inline-flex h-7 items-center text-[14px] text-muted">None</span>
-                      )}
-                    </span>
-                    <ChevronDown className={`hidden size-5 justify-self-end lg:order-last text-muted transition-transform lg:block ${isOpen ? "rotate-180" : ""}`} aria-hidden />
-                  </button>
-                  {isOpen && (
-                    <div className="border-t border-line bg-[#fafbfd] px-4 py-6 md:px-6">
-                      <CountryTimeline events={m.shown} today={today} />
-                      <div className="mt-6">
-                        <Link href={`/policy/${m.iso2.toLowerCase()}`} className="text-sm font-medium text-brand-blue hover:underline">
-                          Open the full {m.name} review, with ratings, red flags and sources
-                        </Link>
+                      <ChevronDown
+                        className={`hidden size-5 justify-self-end text-muted transition-transform lg:order-last lg:block ${isOpen ? "rotate-180" : ""}`}
+                        aria-hidden
+                      />
+                    </button>
+                    {isOpen && (
+                      <div className="border-t border-line bg-[#fafbfd] px-3 py-6 md:px-6">
+                        <CountryTimeline events={m.shown} today={today} />
+                        <div className="mt-6">
+                          <Link href={`/policy/${m.iso2.toLowerCase()}`} className="text-sm font-medium text-brand-blue hover:underline">
+                            Open the full {m.name} review, with ratings, red flags and sources
+                          </Link>
+                        </div>
                       </div>
-                    </div>
-                  )}
-                </li>
-              );
-            })}
-          </ul>
-          {!sorted.length && <p className="mt-6 text-[15px] text-soft">No markets match these filters.</p>}
-        </div>
-      ) : (
-        <div className="mt-6 space-y-3">
-          {view === "pipeline" && (
-            <p className="text-[15px] text-soft">
-              Measures that are upcoming, announced or proposed. Those with a due date come first, soonest at the top. Dashed cards are not yet in effect.
-            </p>
-          )}
-          {feed.slice(0, limit).map(({ e, m }, i) => (
-            <EventCard key={`${m.iso2}-${i}`} e={e} today={today} country={{ name: m.name, iso2: m.iso2 }} />
-          ))}
-          {!feed.length && <p className="text-[15px] text-soft">No policy changes match these filters.</p>}
-          {feed.length > limit && (
-            <button type="button" onClick={() => setLimit((n) => n + 30)} className="mt-2 rounded-full border border-line bg-white px-5 py-2 text-sm font-medium text-[#0b1f3a] hover:border-brand-blue">
-              Show more ({feed.length - limit} left)
-            </button>
-          )}
-        </div>
-      )}
+                    )}
+                  </li>
+                );
+              })}
+            </ul>
+            {!sorted.length && <p className="py-8 text-[15px] text-soft">No markets match these filters.</p>}
+          </div>
+        ) : (
+          <div className="space-y-3">
+            {view === "pipeline" && (
+              <p className="pb-2 text-[15px] text-soft">
+                Measures that are upcoming, announced or proposed. Those with a due date come first, soonest at the top. Dashed cards are not yet in effect.
+              </p>
+            )}
+            {feed.slice(0, limit).map(({ e, m }, i) => (
+              <EventCard key={`${m.iso2}-${i}`} e={e} today={today} country={{ name: m.name, iso2: m.iso2 }} />
+            ))}
+            {!feed.length && <p className="text-[15px] text-soft">No policy changes match these filters.</p>}
+            {feed.length > limit && (
+              <button
+                type="button"
+                onClick={() => setLimit((n) => n + 30)}
+                className="mt-2 rounded-full border border-line bg-white px-5 py-2 text-sm font-medium text-[#0b1f3a] hover:border-brand-blue"
+              >
+                Show more ({feed.length - limit} left)
+              </button>
+            )}
+          </div>
+        )}
+      </div>
     </div>
   );
 }
