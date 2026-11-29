@@ -139,7 +139,7 @@
       "sources": [
         "eb_jp_recycle"
       ],
-      "status": "draft",
+      "status": "proposed",
       "detail": "Recycling of end-of-life panels is not required today. The draft would start with large commercial operators."
     },
     {
@@ -154,6 +154,21 @@
       "sources": [
         "l5jp"
       ]
+    },
+    {
+      "date": "2025-01-01",
+      "precision": "year",
+      "kind": "other",
+      "effect": "positive",
+      "title": "Clean Energy Investment Subsidy Programme for Corporate Decarbonised Electricity Use",
+      "segments": [
+        "ci"
+      ],
+      "sources": [
+        "cpdjp"
+      ],
+      "status": "active",
+      "detail": "A 210 billion yen clean energy investment subsidy programme, aligned with GX 2040 Vision, announced in December 2025 to support companies that switch to fully decarbonised electricity, providing capital cost support over five years from fiscal year 2026 to."
     },
     {
       "date": "2023-05-01",
@@ -215,6 +230,15 @@
       "accessed": "2026-11-28",
       "kind": "secondary",
       "published": "2026-02-04"
+    },
+    {
+      "id": "cpdjp",
+      "title": "Climate Policy Database 2025, Japan",
+      "publisher": "Climate Policy Database (NewClimate Institute)",
+      "url": "https://doi.org/10.5281/zenodo.7774109",
+      "accessed": "2026-11-28",
+      "kind": "secondary",
+      "published": "2026-04-23"
     }
   ],
   "gaps": "Buyer credit and grid connection times were not covered by the sources reviewed."

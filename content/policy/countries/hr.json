@@ -1,0 +1,175 @@
+{
+  "country": "HR",
+  "status": "reviewed",
+  "basis": "desk",
+  "lastReviewed": "2026-11-28",
+  "reviewer": "Perpetual",
+  "summary": "Croatia's renewable growth is led by rooftop solar on homes and factories, backed by national incentives, and an updated energy strategy to 2030 was adopted in 2025.",
+  "segments": {
+    "utility": {
+      "ratings": {
+        "access": {
+          "rating": "not_rated",
+          "sources": []
+        },
+        "terms": {
+          "rating": "not_rated",
+          "sources": []
+        },
+        "buyer": {
+          "rating": "not_rated",
+          "sources": []
+        },
+        "ownership": {
+          "rating": "supportive",
+          "sources": [
+            "tghrin",
+            "tghrtr"
+          ],
+          "confidence": "medium",
+          "reason": "As an EU and eurozone member Croatia has no separate exchange controls, and the guide calls it an attractive destination for foreign investment."
+        },
+        "build": {
+          "rating": "mixed",
+          "sources": [
+            "tghren"
+          ],
+          "confidence": "low",
+          "reason": "The government plans about 1.4 billion dollars of grid spending to connect 2,500 MW more renewables by 2030."
+        },
+        "stability": {
+          "rating": "supportive",
+          "sources": [
+            "tghren"
+          ],
+          "confidence": "low",
+          "reason": "An updated Energy Strategy to 2030, with an outlook to 2050, was adopted in March 2025."
+        }
+      },
+      "direction": {
+        "value": "stable",
+        "reason": "First review, no rating change yet.",
+        "sources": []
+      }
+    },
+    "ci": {
+      "ratings": {
+        "access": {
+          "rating": "supportive",
+          "sources": [
+            "tghren"
+          ],
+          "confidence": "medium",
+          "reason": "About 90% of new capacity in 2024 came from rooftop solar on homes and industrial sites, backed by the national environmental fund."
+        },
+        "terms": {
+          "rating": "not_rated",
+          "sources": []
+        },
+        "buyer": {
+          "rating": "not_rated",
+          "sources": []
+        },
+        "ownership": {
+          "rating": "supportive",
+          "sources": [
+            "tghrin",
+            "tghrtr"
+          ],
+          "confidence": "medium",
+          "reason": "The same EU rules apply."
+        },
+        "build": {
+          "rating": "not_rated",
+          "sources": []
+        },
+        "stability": {
+          "rating": "supportive",
+          "sources": [
+            "tghren"
+          ],
+          "confidence": "low",
+          "reason": "The same strategy applies."
+        }
+      },
+      "direction": {
+        "value": "stable",
+        "reason": "First review, no rating change yet.",
+        "sources": []
+      }
+    }
+  },
+  "redFlags": [],
+  "events": [
+    {
+      "date": "2026-09-01",
+      "precision": "month",
+      "kind": "other",
+      "effect": "mixed",
+      "status": "active",
+      "title": "Croatia's 38 million euro household renewable subsidy call closes two days after opening",
+      "segments": [
+        "ci"
+      ],
+      "sources": [
+        "sq_hr"
+      ],
+      "detail": "The call received 9,320 applications, mostly for rooftop solar. Standard households could get up to 50% of costs and energy poor households up to 70%."
+    },
+    {
+      "date": "2025-03-01",
+      "precision": "month",
+      "kind": "plan",
+      "effect": "positive",
+      "status": "active",
+      "title": "Updated Energy Strategy to 2030 with an outlook to 2050",
+      "segments": [
+        "utility",
+        "ci"
+      ],
+      "sources": [
+        "tghren"
+      ]
+    }
+  ],
+  "log": [],
+  "sources": [
+    {
+      "id": "tghren",
+      "title": "Croatia Country Commercial Guide, energy",
+      "publisher": "US International Trade Administration",
+      "url": "https://www.trade.gov/country-commercial-guides/croatia-energy",
+      "accessed": "2026-11-28",
+      "kind": "secondary",
+      "published": "2025-08-20"
+    },
+    {
+      "id": "tghrin",
+      "title": "Croatia Country Commercial Guide, investment climate statement",
+      "publisher": "US International Trade Administration",
+      "url": "https://www.trade.gov/country-commercial-guides/croatia-investment-climate-statement",
+      "accessed": "2026-11-28",
+      "kind": "secondary",
+      "published": "2025-08-20"
+    },
+    {
+      "id": "tghrtr",
+      "title": "Croatia Country Commercial Guide, trade financing",
+      "publisher": "US International Trade Administration",
+      "url": "https://www.trade.gov/country-commercial-guides/croatia-trade-financing",
+      "accessed": "2026-11-28",
+      "kind": "secondary",
+      "published": "2025-08-20"
+    },
+    {
+      "id": "sq_hr",
+      "title": "Croatia closes €38 million renewable energy subsidy scheme after 9320 applications",
+      "publisher": "SolarQuarter",
+      "url": "https://solarquarter.com/2026/09/21/croatia-closes-e38-million-renewable-energy-subsidy-scheme-after-9320-applications/",
+      "accessed": "2026-11-28",
+      "kind": "secondary",
+      "published": "2026-09-21"
+    }
+  ],
+  "gaps": "Utility-scale support schemes, contract terms and grid queues were not covered by the sources read."
+}

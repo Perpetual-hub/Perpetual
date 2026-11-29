@@ -55,8 +55,9 @@ export default function DisclosurePage() {
         <div className="min-w-0 space-y-24">
           <p className="max-w-3xl rounded-[var(--radius)] border border-line bg-surface-2 px-5 py-4 text-sm leading-relaxed text-ink">
             <strong>Where the data comes from.</strong> Capacity statistics come from IRENA, projections from the US Energy
-            Information Administration, and deals from the World Bank and from lenders&rsquo; own published (IATI) data. Every
-            record links to its source. The rules below describe how every record is handled.
+            Information Administration, and deals from the World Bank and from lenders&rsquo; own published (IATI) data. Policy
+            timelines also draw on the Climate Policy Database by NewClimate Institute, Wageningen University and Research and
+            PBL, used under CC BY 4.0 (DOI 10.5281/zenodo.7774109). Every record links to its source. The rules below describe how every record is handled.
           </p>
 
           {/* Coverage */}

@@ -1,0 +1,142 @@
+{
+  "country": "CA",
+  "status": "reviewed",
+  "basis": "desk",
+  "lastReviewed": "2026-11-28",
+  "reviewer": "Perpetual",
+  "summary": "Canada's provinces buy new renewable power through utility calls, and federal Clean Electricity Regulations set a path to a net zero grid by 2050.",
+  "segments": {
+    "utility": {
+      "ratings": {
+        "access": {
+          "rating": "supportive",
+          "sources": [
+            "rew_ca"
+          ],
+          "confidence": "low",
+          "reason": "Provincial utilities buy new renewable power through competitive calls, and Quebec moved to a 4 GW wind plan in 2022."
+        },
+        "terms": {
+          "rating": "not_rated",
+          "sources": []
+        },
+        "buyer": {
+          "rating": "not_rated",
+          "sources": []
+        },
+        "ownership": {
+          "rating": "not_rated",
+          "sources": []
+        },
+        "build": {
+          "rating": "not_rated",
+          "sources": []
+        },
+        "stability": {
+          "rating": "supportive",
+          "sources": [
+            "cpdca"
+          ],
+          "confidence": "medium",
+          "reason": "The federal Clean Electricity Regulations, finalised in December 2024, set an emissions path toward a net zero grid by 2050."
+        }
+      },
+      "direction": {
+        "value": "stable",
+        "reason": "First review, no rating change yet.",
+        "sources": []
+      }
+    },
+    "ci": {
+      "ratings": {
+        "access": {
+          "rating": "not_rated",
+          "sources": []
+        },
+        "terms": {
+          "rating": "not_rated",
+          "sources": []
+        },
+        "buyer": {
+          "rating": "not_rated",
+          "sources": []
+        },
+        "ownership": {
+          "rating": "not_rated",
+          "sources": []
+        },
+        "build": {
+          "rating": "not_rated",
+          "sources": []
+        },
+        "stability": {
+          "rating": "supportive",
+          "sources": [
+            "cpdca"
+          ],
+          "confidence": "medium",
+          "reason": "The same federal regulations apply."
+        }
+      },
+      "direction": {
+        "value": "stable",
+        "reason": "First review, no rating change yet.",
+        "sources": []
+      }
+    }
+  },
+  "redFlags": [],
+  "events": [
+    {
+      "date": "2024-12-01",
+      "precision": "month",
+      "kind": "law",
+      "effect": "positive",
+      "status": "active",
+      "title": "Clean Electricity Regulations finalised",
+      "segments": [
+        "utility",
+        "ci"
+      ],
+      "sources": [
+        "cpdca"
+      ]
+    },
+    {
+      "date": "2022-12-01",
+      "precision": "month",
+      "kind": "plan",
+      "effect": "positive",
+      "status": "active",
+      "title": "Quebec scraps a planned tender and moves to a 4 GW wind plan",
+      "segments": [
+        "utility"
+      ],
+      "sources": [
+        "rew_ca"
+      ]
+    }
+  ],
+  "log": [],
+  "sources": [
+    {
+      "id": "rew_ca",
+      "title": "Tender is scrapped as Hydro-Québec now aims for more wind energy capacity",
+      "publisher": "Renewable Energy World",
+      "url": "https://www.renewableenergyworld.com/wind-power/tender-is-scrapped-as-hydro-quebec-now-aims-for-more-wind-energy-capacity/",
+      "accessed": "2026-11-28",
+      "kind": "secondary",
+      "published": "2022-12-20"
+    },
+    {
+      "id": "cpdca",
+      "title": "Climate Policy Database 2025, Canada",
+      "publisher": "Climate Policy Database (NewClimate Institute)",
+      "url": "https://doi.org/10.5281/zenodo.7774109",
+      "accessed": "2026-11-28",
+      "kind": "secondary",
+      "published": "2026-04-23"
+    }
+  ],
+  "gaps": "Provincial rules differ widely. Contract terms, foreign ownership, grid queues and C&I buying routes were not covered by the sources read."
+}

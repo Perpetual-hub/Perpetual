@@ -124,7 +124,7 @@
       "sources": [
         "sq_br_curt"
       ],
-      "status": "consultation"
+      "status": "proposed"
     },
     {
       "date": "2025-06-27",
@@ -165,6 +165,22 @@
       "sources": [
         "tgbrpo"
       ]
+    },
+    {
+      "date": "2024-01-01",
+      "precision": "year",
+      "kind": "plan",
+      "effect": "positive",
+      "title": "National Energy Transition Policy (PNTE)",
+      "segments": [
+        "utility",
+        "ci"
+      ],
+      "sources": [
+        "cpdbr"
+      ],
+      "status": "active",
+      "detail": "Policy framework guiding Brazil’s overall energy transition strategy towards a ‘low-carbon’ economy, coordinating national laws and initiatives to consolidate efforts and contribute to its greenhouse gas neutrality target."
     },
     {
       "date": "2022-01-07",
@@ -245,6 +261,15 @@
       "published": "2022-01-07",
       "language": "Portuguese",
       "originalTitle": "Lei institui marco legal da micro e minigeração de energia"
+    },
+    {
+      "id": "cpdbr",
+      "title": "Climate Policy Database 2025, Brazil",
+      "publisher": "Climate Policy Database (NewClimate Institute)",
+      "url": "https://doi.org/10.5281/zenodo.7774109",
+      "accessed": "2026-11-28",
+      "kind": "secondary",
+      "published": "2026-04-23"
     }
   ],
   "gaps": "Free market PPA terms, buyer credit and the details of curtailment compensation rules were not covered by the sources reviewed."

@@ -164,7 +164,7 @@
       "sources": [
         "sq"
       ],
-      "status": "draft"
+      "status": "proposed"
     },
     {
       "date": "2025-05-01",
@@ -220,6 +220,22 @@
       ]
     },
     {
+      "date": "2024-01-01",
+      "precision": "year",
+      "kind": "law",
+      "effect": "positive",
+      "title": "Law on electricity",
+      "segments": [
+        "utility",
+        "ci"
+      ],
+      "sources": [
+        "cpdvn"
+      ],
+      "status": "active",
+      "detail": "The electricity law is a comprehensive legal framework aiming to promote the development, management and operation of the electricity sector."
+    },
+    {
       "date": "2023-05-01",
       "precision": "month",
       "kind": "plan",
@@ -232,6 +248,21 @@
       "sources": [
         "sq_vn_pdp8"
       ]
+    },
+    {
+      "date": "2023-01-01",
+      "precision": "year",
+      "kind": "tariff",
+      "effect": "negative",
+      "title": "Decision 21 sets a price ceiling for transitional solar and wind projects",
+      "segments": [
+        "utility"
+      ],
+      "sources": [
+        "cpdvn"
+      ],
+      "status": "active",
+      "detail": "Under the Ministry of Industry and Trade's Decision 21 dated January 7, 2023 that came into force the same day, the maximum purchase price for transitional solar power projects is now VND1,185-1,508 (5.0-6.4 U.S."
     }
   ],
   "log": [],
@@ -352,6 +383,15 @@
       "accessed": "2026-11-28",
       "kind": "secondary",
       "published": "2024-11-05"
+    },
+    {
+      "id": "cpdvn",
+      "title": "Climate Policy Database 2025, Viet Nam",
+      "publisher": "Climate Policy Database (NewClimate Institute)",
+      "url": "https://doi.org/10.5281/zenodo.7774109",
+      "accessed": "2026-11-28",
+      "kind": "secondary",
+      "published": "2026-04-23"
     }
   ],
   "gaps": "Curtailment and termination terms in new EVN contracts, payment security, foreign ownership caps and the practical speed of currency conversion were not confirmed from sources we could read."

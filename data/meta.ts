@@ -1,10 +1,19 @@
 // Dataset metadata. Bump DATA_VERSION and add a changelog entry whenever /data changes.
-export const DATA_VERSION = "2026.11.9";
+export const DATA_VERSION = "2026.11.10";
 
 /** The date the dataset was last compiled. "Last 30 days" style stats are measured from here. */
 export const DATA_AS_OF = "2026-11-29";
 
 export const changelog: { version: string; date: string; changes: string[] }[] = [
+  {
+    version: "2026.11.10",
+    date: "2026-11-29",
+    changes: [
+      "Ten more policy markets reviewed (Argentina, Bangladesh, Canada, Croatia, Dominican Republic, Ghana, Namibia, Nepal, Nigeria and Serbia), for 77 in total.",
+      "81 policy changes added from the Climate Policy Database (CC BY 4.0), including plans, laws and targets that have reached their end date.",
+      "Policy statuses are now Active, Upcoming, Announced, Proposed, Suspended, Expired or Repealed. Momentum reads Improving, Stable or Worsening.",
+    ],
+  },
   {
     version: "2026.11.9",
     date: "2026-11-29",

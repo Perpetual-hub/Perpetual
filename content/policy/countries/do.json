@@ -1,0 +1,153 @@
+{
+  "country": "DO",
+  "status": "reviewed",
+  "basis": "desk",
+  "lastReviewed": "2026-11-28",
+  "reviewer": "Perpetual",
+  "summary": "The Dominican Republic has a renewable incentives law, a 30% renewable target for 2030 and tenders that now require battery storage, but investors cite weak implementation of laws.",
+  "segments": {
+    "utility": {
+      "ratings": {
+        "access": {
+          "rating": "supportive",
+          "sources": [
+            "tgdore",
+            "mer_do"
+          ],
+          "confidence": "medium",
+          "reason": "Law 57-07 sets incentives for renewables, a 600 MW renewable tender with storage ran in 2026, and new projects must include battery storage."
+        },
+        "terms": {
+          "rating": "not_rated",
+          "sources": []
+        },
+        "buyer": {
+          "rating": "not_rated",
+          "sources": []
+        },
+        "ownership": {
+          "rating": "supportive",
+          "sources": [
+            "tgdoin"
+          ],
+          "confidence": "low",
+          "reason": "CAFTA-DR protects foreign investors and gives access to dispute resolution, though investors cite poor implementation of laws."
+        },
+        "build": {
+          "rating": "mixed",
+          "sources": [
+            "tgdore"
+          ],
+          "confidence": "low",
+          "reason": "The government plans to spend 450 million dollars on transmission lines and substations between 2025 and 2028."
+        },
+        "stability": {
+          "rating": "mixed",
+          "sources": [
+            "tgdore"
+          ],
+          "confidence": "medium",
+          "reason": "The 30% target for 2030 is in law, but the 2012 fiscal reform removed the income tax exemption on renewable power sales."
+        }
+      },
+      "direction": {
+        "value": "stable",
+        "reason": "First review, no rating change yet.",
+        "sources": []
+      }
+    },
+    "ci": {
+      "ratings": {
+        "access": {
+          "rating": "mixed",
+          "sources": [
+            "tgdore"
+          ],
+          "confidence": "low",
+          "reason": "Small self producers keep import duty exemptions, but their tax incentive was cut in 2012."
+        },
+        "terms": {
+          "rating": "not_rated",
+          "sources": []
+        },
+        "buyer": {
+          "rating": "not_rated",
+          "sources": []
+        },
+        "ownership": {
+          "rating": "supportive",
+          "sources": [
+            "tgdoin"
+          ],
+          "confidence": "low",
+          "reason": "The same investor protections apply."
+        },
+        "build": {
+          "rating": "not_rated",
+          "sources": []
+        },
+        "stability": {
+          "rating": "mixed",
+          "sources": [
+            "tgdore"
+          ],
+          "confidence": "medium",
+          "reason": "Incentives for small self producers were reduced in 2012."
+        }
+      },
+      "direction": {
+        "value": "stable",
+        "reason": "First review, no rating change yet.",
+        "sources": []
+      }
+    }
+  },
+  "redFlags": [],
+  "events": [
+    {
+      "date": "2026-04-01",
+      "precision": "month",
+      "kind": "auction",
+      "effect": "positive",
+      "status": "active",
+      "title": "Dominican Republic issues a 600 MW renewable tender with battery storage",
+      "segments": [
+        "utility"
+      ],
+      "sources": [
+        "mer_do"
+      ]
+    }
+  ],
+  "log": [],
+  "sources": [
+    {
+      "id": "tgdore",
+      "title": "Dominican Republic Country Commercial Guide, renewable energy",
+      "publisher": "US International Trade Administration",
+      "url": "https://www.trade.gov/country-commercial-guides/dominican-republic-renewable-energy",
+      "accessed": "2026-11-28",
+      "kind": "secondary",
+      "published": "2026-02-25"
+    },
+    {
+      "id": "tgdoin",
+      "title": "Dominican Republic Country Commercial Guide, investment climate statement",
+      "publisher": "US International Trade Administration",
+      "url": "https://www.trade.gov/country-commercial-guides/dominican-republic-investment-climate-statement",
+      "accessed": "2026-11-28",
+      "kind": "secondary",
+      "published": "2026-03-17"
+    },
+    {
+      "id": "mer_do",
+      "title": "Dominican Republic issues 600 MW renewable tender with battery storage",
+      "publisher": "Mercom",
+      "url": "https://www.mercomindia.com/dominican-republic-issues-600-mw-renewable-tender-with-battery-storage/",
+      "accessed": "2026-11-28",
+      "kind": "secondary",
+      "published": "2026-04-14"
+    }
+  ],
+  "gaps": "Contract terms, the distributors' payment record and grid connection times were not covered by the sources read."
+}

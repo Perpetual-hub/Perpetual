@@ -201,9 +201,9 @@ async function Content({ params }: { params: PageProps<"/policy/[iso2]">["params
 
         <section aria-labelledby="timeline-h">
           <h2 id="timeline-h" className="font-display text-[2rem] leading-tight font-light tracking-[-0.03em] text-[#0b1f3a]">
-            Policy Timeline and Pipeline
+            Policy Timeline and Upcoming Measures
           </h2>
-          <p className="mt-2 mb-8 max-w-2xl text-[15px] text-soft">Measures in the pipeline first, then dated changes year by year, each with its status, effect, scope and source.</p>
+          <p className="mt-2 mb-8 max-w-2xl text-[15px] text-soft">Upcoming measures first, then dated changes year by year, each with its status, effect, scope and source.</p>
           <CountryTimeline events={getExplorerMarkets(() => undefined).find((m) => m.iso2 === iso)?.events ?? []} today={DATA_AS_OF} />
         </section>
 

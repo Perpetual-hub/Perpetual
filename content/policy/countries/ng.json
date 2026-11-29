@@ -1,0 +1,259 @@
+{
+  "country": "NG",
+  "status": "reviewed",
+  "basis": "desk",
+  "lastReviewed": "2026-11-28",
+  "reviewer": "Perpetual",
+  "summary": "Nigeria's 2023 Electricity Act opened the sector to state markets and renewables, and recent federal programmes back private solar mini grids, while the national grid is being restructured.",
+  "segments": {
+    "utility": {
+      "ratings": {
+        "access": {
+          "rating": "mixed",
+          "sources": [
+            "cpdng"
+          ],
+          "confidence": "low",
+          "reason": "The 2023 Electricity Act requires the regulator to support renewable energy, but the sources read describe little grid connected procurement."
+        },
+        "terms": {
+          "rating": "not_rated",
+          "sources": []
+        },
+        "buyer": {
+          "rating": "not_rated",
+          "sources": []
+        },
+        "ownership": {
+          "rating": "mixed",
+          "sources": [
+            "tgngtr"
+          ],
+          "confidence": "low",
+          "reason": "Export proceeds must be repatriated within 90 days, and Nigeria ran multiple exchange rates for many years."
+        },
+        "build": {
+          "rating": "mixed",
+          "sources": [
+            "sq_ng3"
+          ],
+          "confidence": "low",
+          "reason": "The government is splitting grid asset management from system operation to reduce frequent grid failures."
+        },
+        "stability": {
+          "rating": "mixed",
+          "sources": [
+            "sq_ng4"
+          ],
+          "confidence": "low",
+          "reason": "A target of 30% renewable power within 30 GW by 2030 was restated in 2022."
+        }
+      },
+      "direction": {
+        "value": "stable",
+        "reason": "First review, no rating change yet.",
+        "sources": []
+      }
+    },
+    "ci": {
+      "ratings": {
+        "access": {
+          "rating": "supportive",
+          "sources": [
+            "sq_ng1",
+            "sq_ng2"
+          ],
+          "confidence": "medium",
+          "reason": "Federal programmes back private solar mini grids, including a 750 million dollar plan for 1,350 mini grids and a 300 million dollar fund for distributed renewables."
+        },
+        "terms": {
+          "rating": "not_rated",
+          "sources": []
+        },
+        "buyer": {
+          "rating": "not_rated",
+          "sources": []
+        },
+        "ownership": {
+          "rating": "mixed",
+          "sources": [
+            "tgngtr"
+          ],
+          "confidence": "low",
+          "reason": "The same currency rules apply."
+        },
+        "build": {
+          "rating": "not_rated",
+          "sources": []
+        },
+        "stability": {
+          "rating": "not_rated",
+          "sources": []
+        }
+      },
+      "direction": {
+        "value": "stable",
+        "reason": "First review, no rating change yet.",
+        "sources": []
+      }
+    }
+  },
+  "redFlags": [],
+  "events": [
+    {
+      "date": "2026-11-01",
+      "precision": "month",
+      "kind": "other",
+      "effect": "positive",
+      "status": "active",
+      "title": "Sovereign investment authority launches a 300 million dollar fund for mini grids and standalone solar",
+      "segments": [
+        "ci"
+      ],
+      "sources": [
+        "sq_ng2"
+      ]
+    },
+    {
+      "date": "2026-10-01",
+      "precision": "month",
+      "kind": "plan",
+      "effect": "positive",
+      "status": "upcoming",
+      "title": "Three small hydropower pilots move toward financial close, led by the 100 MW Ikere Gorge hybrid",
+      "segments": [
+        "utility"
+      ],
+      "sources": [
+        "enn_ng"
+      ],
+      "expected": "2027-06-30"
+    },
+    {
+      "date": "2026-03-23",
+      "precision": "day",
+      "kind": "grid",
+      "effect": "positive",
+      "status": "announced",
+      "title": "Committee set up to create the Grid Asset Management Company",
+      "segments": [
+        "utility",
+        "ci"
+      ],
+      "sources": [
+        "sq_ng3"
+      ]
+    },
+    {
+      "date": "2026-03-01",
+      "precision": "month",
+      "kind": "plan",
+      "effect": "positive",
+      "status": "active",
+      "title": "750 million dollar plan for 1,350 solar mini grids",
+      "segments": [
+        "ci"
+      ],
+      "sources": [
+        "sq_ng1"
+      ]
+    },
+    {
+      "date": "2023-01-01",
+      "precision": "year",
+      "kind": "law",
+      "effect": "positive",
+      "status": "active",
+      "title": "Electricity Act",
+      "segments": [
+        "utility",
+        "ci"
+      ],
+      "sources": [
+        "cpdng"
+      ]
+    },
+    {
+      "date": "2022-08-01",
+      "precision": "month",
+      "kind": "plan",
+      "effect": "positive",
+      "status": "active",
+      "title": "Government restates its target of 30% renewable power by 2030",
+      "segments": [
+        "utility",
+        "ci"
+      ],
+      "sources": [
+        "sq_ng4"
+      ]
+    }
+  ],
+  "log": [],
+  "sources": [
+    {
+      "id": "tgngtr",
+      "title": "Nigeria Country Commercial Guide, trade financing",
+      "publisher": "US International Trade Administration",
+      "url": "https://www.trade.gov/country-commercial-guides/nigeria-trade-financing",
+      "accessed": "2026-11-28",
+      "kind": "secondary",
+      "published": "2025-09-05"
+    },
+    {
+      "id": "sq_ng1",
+      "title": "Nigeria launches $750 million plan to install 1,350 solar mini-grids for rural electrification",
+      "publisher": "SolarQuarter",
+      "url": "https://solarquarter.com/2026/03/09/nigeria-launches-750-million-plan-to-install-1350-solar-mini-grids-for-rural-electrification/",
+      "accessed": "2026-11-28",
+      "kind": "secondary",
+      "published": "2026-03-09"
+    },
+    {
+      "id": "sq_ng2",
+      "title": "Nigeria launches $300 million renewable energy fund to expand mini-grids and solar access",
+      "publisher": "SolarQuarter",
+      "url": "https://solarquarter.com/2026/11/12/nigeria-launches-300-million-renewable-energy-fund-to-expand-mini-grids-and-solar-access/",
+      "accessed": "2026-11-28",
+      "kind": "secondary",
+      "published": "2026-11-12"
+    },
+    {
+      "id": "sq_ng3",
+      "title": "Nigeria launches GAMCO to unlock 1600 MW and strengthen national power grid",
+      "publisher": "SolarQuarter",
+      "url": "https://solarquarter.com/2026/03/23/nigeria-launches-gamco-to-unlock-1600-mw-and-strengthen-national-power-grid/",
+      "accessed": "2026-11-28",
+      "kind": "secondary",
+      "published": "2026-03-23"
+    },
+    {
+      "id": "sq_ng4",
+      "title": "Nigeria reiterates commitment to 2030 renewable energy target",
+      "publisher": "SolarQuarter",
+      "url": "https://solarquarter.com/2022/08/02/nigeria-reiterates-commitment-to-2030-renewable-energy-target/",
+      "accessed": "2026-11-28",
+      "kind": "secondary",
+      "published": "2022-08-02"
+    },
+    {
+      "id": "enn_ng",
+      "title": "Nigeria small hydropower policy and the Ikere Gorge pilot",
+      "publisher": "Energy News Network",
+      "url": "https://energy-news-network.com/industry-news/nigeria-small-hydropower-policy-ikere-gorge/",
+      "accessed": "2026-11-28",
+      "kind": "secondary",
+      "published": "2026-10-30"
+    },
+    {
+      "id": "cpdng",
+      "title": "Climate Policy Database 2025, Nigeria",
+      "publisher": "Climate Policy Database (NewClimate Institute)",
+      "url": "https://doi.org/10.5281/zenodo.7774109",
+      "accessed": "2026-11-28",
+      "kind": "secondary",
+      "published": "2026-04-23"
+    }
+  ],
+  "gaps": "Contract terms, distribution company payment records and grid connection rules were not covered by the sources read."
+}

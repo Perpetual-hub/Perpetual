@@ -138,6 +138,21 @@
       "sources": [
         "sq_eg_h2tax"
       ]
+    },
+    {
+      "date": "2022-01-01",
+      "precision": "year",
+      "kind": "decree",
+      "effect": "positive",
+      "title": "Prime Ministerial Decree 104 of 2022 on investment incentives",
+      "segments": [
+        "utility"
+      ],
+      "sources": [
+        "cpdeg"
+      ],
+      "status": "active",
+      "detail": "Promote investment incentives under articles 11 of Egypt's Investment Law No. 72/2017 and 10 of its Executive Regulations issued by Prime Ministerial Decree no. 2310/2017 including renewable energy projects, agriculture, livestock."
     }
   ],
   "log": [],
@@ -185,6 +200,15 @@
       "accessed": "2026-11-28",
       "kind": "secondary",
       "published": "2023-11-10"
+    },
+    {
+      "id": "cpdeg",
+      "title": "Climate Policy Database 2025, Egypt",
+      "publisher": "Climate Policy Database (NewClimate Institute)",
+      "url": "https://doi.org/10.5281/zenodo.7774109",
+      "accessed": "2026-11-28",
+      "kind": "secondary",
+      "published": "2026-04-23"
     }
   ],
   "gaps": "EETC's payment record, currency conversion delays and grid connection times were not covered in detail by the sources reviewed."

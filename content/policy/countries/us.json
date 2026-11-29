@@ -143,6 +143,21 @@
       ]
     },
     {
+      "date": "2024-01-01",
+      "precision": "year",
+      "kind": "grid",
+      "effect": "positive",
+      "title": "Coordinated Interagency Transmission Authorizations and Permits Program",
+      "segments": [
+        "utility"
+      ],
+      "sources": [
+        "cpdus"
+      ],
+      "status": "active",
+      "detail": "This program sets a 2-year timeline for the federal permitting process for transmission infrastructure, making the process more efficient without sacrificing the quality of environmental reviews."
+    },
+    {
       "date": "2023-12-01",
       "precision": "month",
       "kind": "court",
@@ -198,6 +213,15 @@
       "accessed": "2026-11-28",
       "kind": "secondary",
       "published": "2024-03-25"
+    },
+    {
+      "id": "cpdus",
+      "title": "Climate Policy Database 2025, United States of America",
+      "publisher": "Climate Policy Database (NewClimate Institute)",
+      "url": "https://doi.org/10.5281/zenodo.7774109",
+      "accessed": "2026-11-28",
+      "kind": "secondary",
+      "published": "2026-04-23"
     }
   ],
   "gaps": "Buyer credit, state by state rules and the exact credit deadlines were not covered in detail by the sources reviewed."

@@ -166,6 +166,22 @@
       ]
     },
     {
+      "date": "2026-01-01",
+      "precision": "year",
+      "kind": "plan",
+      "effect": "positive",
+      "title": "National Energy Plan",
+      "segments": [
+        "utility",
+        "ci"
+      ],
+      "sources": [
+        "cpdth"
+      ],
+      "status": "announced",
+      "detail": "This plan, still in its consultation phase as of February 2026, aims to consolidate Thailand's energy policy and foster the development of renewables."
+    },
+    {
       "date": "2025-10-27",
       "precision": "day",
       "kind": "plan",
@@ -192,6 +208,21 @@
       ]
     },
     {
+      "date": "2024-01-01",
+      "precision": "year",
+      "kind": "plan",
+      "effect": "positive",
+      "title": "Power Development Plan (PDP)",
+      "segments": [
+        "utility"
+      ],
+      "sources": [
+        "cpdth"
+      ],
+      "status": "proposed",
+      "detail": "Thailand's Power Development Plan (PDP) 2024, part of the National Energy Plan, has experienced significant delays and, as of February 2026, has still not been finalized."
+    },
+    {
       "date": "2023-07-25",
       "precision": "day",
       "kind": "decree",
@@ -204,7 +235,7 @@
       "sources": [
         "tg"
       ],
-      "status": "draft"
+      "status": "proposed"
     },
     {
       "date": "2022-11-01",
@@ -311,6 +342,15 @@
       "accessed": "2026-11-28",
       "kind": "secondary",
       "published": "2026-09-11"
+    },
+    {
+      "id": "cpdth",
+      "title": "Climate Policy Database 2025, Thailand",
+      "publisher": "Climate Policy Database (NewClimate Institute)",
+      "url": "https://doi.org/10.5281/zenodo.7774109",
+      "accessed": "2026-11-28",
+      "kind": "secondary",
+      "published": "2026-04-23"
     }
   ],
   "gaps": "EGAT payment record, curtailment compensation and the final third-party access charge were not established. Foreign ownership rules for licence holders need confirmation from the final ERC regulation."

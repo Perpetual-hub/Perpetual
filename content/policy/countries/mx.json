@@ -152,6 +152,128 @@
       "sources": [
         "tgmxre"
       ]
+    },
+    {
+      "date": "2025-01-01",
+      "precision": "year",
+      "kind": "plan",
+      "effect": "positive",
+      "title": "The National Development Plan (PND)",
+      "segments": [
+        "utility"
+      ],
+      "sources": [
+        "cpdmx"
+      ],
+      "status": "active",
+      "detail": "The Plan Nacional de Desarrollo (PND) 2025–2030 (published April 2025) is a five-year plan that includes, 51 projects to add 22,674 MW of clean energy capacity by 2030, targeting 45% clean energy in the national mix."
+    },
+    {
+      "date": "2025-01-01",
+      "precision": "year",
+      "kind": "law",
+      "effect": "negative",
+      "title": "Electricity Sector Law",
+      "segments": [
+        "utility",
+        "ci"
+      ],
+      "sources": [
+        "cpdmx"
+      ],
+      "status": "active",
+      "detail": "The Electricity Sector Law (2025), part of Mexico’s New Energy Regulations, strengthens state control over electricity generation, transmission, and commercialization."
+    },
+    {
+      "date": "2025-01-01",
+      "precision": "year",
+      "kind": "plan",
+      "effect": "positive",
+      "title": "National Electricity System Development Plan (PLADESE)",
+      "segments": [
+        "utility"
+      ],
+      "sources": [
+        "cpdmx"
+      ],
+      "status": "active",
+      "detail": "Mexico’s PLADESE 2025–2039 is a federal roadmap to add 24,954 MW of new clean capacity by 2030, with 19,954 MW from renewables and 5,000 MW from energy storage. It aims for 38.5% clean energy generation by 2030."
+    },
+    {
+      "date": "2024-01-01",
+      "precision": "year",
+      "kind": "law",
+      "effect": "mixed",
+      "title": "Energy Transition Law reaches its end date",
+      "segments": [
+        "utility",
+        "ci"
+      ],
+      "sources": [
+        "cpdmx"
+      ],
+      "status": "expired",
+      "detail": "Minimum share of clean energies in power generation of 25 % by 2018, 30 % by 2021, 35 % by 2024 (as stipulated in the Climate Change Act). To qualify as clean energy, the resources should have emissions of below 100 kg/MWh (including CCS)."
+    },
+    {
+      "date": "2024-01-01",
+      "precision": "year",
+      "kind": "plan",
+      "effect": "mixed",
+      "title": "Special Programme for Energy Transition reaches its end date",
+      "segments": [
+        "utility"
+      ],
+      "sources": [
+        "cpdmx"
+      ],
+      "status": "expired",
+      "detail": "The Special Programme for Energy Transition (2019, 2024) includes measures to achieve the goal to have 35% of the country's electricity coming from clean sources, in line with the Energy Transition Law."
+    },
+    {
+      "date": "2024-01-01",
+      "precision": "year",
+      "kind": "plan",
+      "effect": "mixed",
+      "title": "National Strategy for the Electricity Sector 2024-2030",
+      "segments": [
+        "utility"
+      ],
+      "sources": [
+        "cpdmx"
+      ],
+      "status": "active",
+      "detail": "The National Strategy for the Electricity Sector 2024-2030 in Mexico was announced by President Claudia Sheinbaum on November 6, 2024, as part of the National Energy Plan derived from the constitutional reform on energy published on October 31, 2024."
+    },
+    {
+      "date": "2023-01-01",
+      "precision": "year",
+      "kind": "plan",
+      "effect": "positive",
+      "title": "Sonora Plan",
+      "segments": [
+        "utility"
+      ],
+      "sources": [
+        "cpdmx"
+      ],
+      "status": "active",
+      "detail": "Mexico has announced a plan to deploy renewable energy and low-carbon investments in the north of the country."
+    },
+    {
+      "date": "2022-01-01",
+      "precision": "year",
+      "kind": "plan",
+      "effect": "positive",
+      "title": "Program for the development of the national electric system (PRODESEN)",
+      "segments": [
+        "utility"
+      ],
+      "sources": [
+        "cpdmx"
+      ],
+      "status": "active",
+      "detail": "This policy sets out clean energy targets up to 2036, including 25.5% for solar, and 12.8% for wind. The main difference between Prodesen 2022-2036 and its previous editions lies in the growth forecasts for renewable energies in the energy matrix."
     }
   ],
   "log": [],
@@ -203,6 +325,15 @@
       "published": "2025-11",
       "language": "Spanish",
       "originalTitle": "Reglamento de la Ley del Sector Eléctrico"
+    },
+    {
+      "id": "cpdmx",
+      "title": "Climate Policy Database 2025, Mexico",
+      "publisher": "Climate Policy Database (NewClimate Institute)",
+      "url": "https://doi.org/10.5281/zenodo.7774109",
+      "accessed": "2026-11-28",
+      "kind": "secondary",
+      "published": "2026-04-23"
     }
   ],
   "gaps": "Contract terms with CFE, buyer credit and the status of earlier private contracts were not covered by the sources reviewed."

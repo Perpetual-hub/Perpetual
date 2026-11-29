@@ -1,0 +1,166 @@
+{
+  "country": "NA",
+  "status": "reviewed",
+  "basis": "desk",
+  "lastReviewed": "2026-11-28",
+  "reviewer": "Perpetual",
+  "summary": "Namibia buys from independent producers through NamPower tenders and lets private generators sell directly to large users, with net metering since 2017.",
+  "segments": {
+    "utility": {
+      "ratings": {
+        "access": {
+          "rating": "supportive",
+          "sources": [
+            "tgnaen",
+            "sq_na1"
+          ],
+          "confidence": "medium",
+          "reason": "NamPower buys from independent producers through its IPP programme, and in November 2025 invited bids for six 20 MW solar plants."
+        },
+        "terms": {
+          "rating": "not_rated",
+          "sources": []
+        },
+        "buyer": {
+          "rating": "not_rated",
+          "sources": []
+        },
+        "ownership": {
+          "rating": "mixed",
+          "sources": [
+            "tgnain",
+            "sq_na1"
+          ],
+          "confidence": "medium",
+          "reason": "The Foreign Investment Act gives equal treatment and the right to remit profits, but NamPower's 2025 solar tender requires at least 39% Namibian ownership."
+        },
+        "build": {
+          "rating": "not_rated",
+          "sources": []
+        },
+        "stability": {
+          "rating": "not_rated",
+          "sources": []
+        }
+      },
+      "direction": {
+        "value": "stable",
+        "reason": "First review, no rating change yet.",
+        "sources": []
+      }
+    },
+    "ci": {
+      "ratings": {
+        "access": {
+          "rating": "supportive",
+          "sources": [
+            "tgnaen",
+            "sq_na2"
+          ],
+          "confidence": "medium",
+          "reason": "Under the Modified Single Buyer framework private generators can sell directly to large users over the grid, and net metering has applied since 2017."
+        },
+        "terms": {
+          "rating": "not_rated",
+          "sources": []
+        },
+        "buyer": {
+          "rating": "not_rated",
+          "sources": []
+        },
+        "ownership": {
+          "rating": "supportive",
+          "sources": [
+            "tgnain"
+          ],
+          "confidence": "medium",
+          "reason": "The Foreign Investment Act gives equal treatment, fair compensation on expropriation and the right to remit profits."
+        },
+        "build": {
+          "rating": "not_rated",
+          "sources": []
+        },
+        "stability": {
+          "rating": "not_rated",
+          "sources": []
+        }
+      },
+      "direction": {
+        "value": "stable",
+        "reason": "First review, no rating change yet.",
+        "sources": []
+      }
+    }
+  },
+  "redFlags": [],
+  "events": [
+    {
+      "date": "2025-11-01",
+      "precision": "month",
+      "kind": "auction",
+      "effect": "mixed",
+      "status": "active",
+      "title": "NamPower invites bids for six 20 MW solar plants, with a 39% local ownership minimum",
+      "segments": [
+        "utility"
+      ],
+      "sources": [
+        "sq_na1"
+      ]
+    },
+    {
+      "date": "2025-10-01",
+      "precision": "month",
+      "kind": "grid",
+      "effect": "positive",
+      "status": "active",
+      "title": "First solar wheeling project under the Modified Single Buyer framework starts supplying a mine",
+      "segments": [
+        "ci"
+      ],
+      "sources": [
+        "sq_na2"
+      ]
+    }
+  ],
+  "log": [],
+  "sources": [
+    {
+      "id": "tgnaen",
+      "title": "Namibia Country Commercial Guide, energy",
+      "publisher": "US International Trade Administration",
+      "url": "https://www.trade.gov/country-commercial-guides/namibia-energy",
+      "accessed": "2026-11-28",
+      "kind": "secondary",
+      "published": "2024-02-29"
+    },
+    {
+      "id": "tgnain",
+      "title": "Namibia Country Commercial Guide, investment climate statement",
+      "publisher": "US International Trade Administration",
+      "url": "https://www.trade.gov/country-commercial-guides/namibia-investment-climate-statement",
+      "accessed": "2026-11-28",
+      "kind": "secondary",
+      "published": "2022-10-03"
+    },
+    {
+      "id": "sq_na1",
+      "title": "Namibia begins 120 MW solar push as NamPower invites international bids under new IPP framework",
+      "publisher": "SolarQuarter",
+      "url": "https://solarquarter.com/2025/11/22/namibia-begins-120-mw-solar-push-nampower-invites-international-bids-under-new-ipp-framework-to-boost-national-energy-security/",
+      "accessed": "2026-11-28",
+      "kind": "secondary",
+      "published": "2025-11-22"
+    },
+    {
+      "id": "sq_na2",
+      "title": "Namibia commissions first solar wheeling project under national grid framework",
+      "publisher": "SolarQuarter",
+      "url": "https://solarquarter.com/2025/10/25/namibia-commissions-first-solar-wheeling-project-under-national-grid-framework/",
+      "accessed": "2026-11-28",
+      "kind": "secondary",
+      "published": "2025-10-25"
+    }
+  ],
+  "gaps": "Contract terms, NamPower's payment record, grid capacity and how often rules change were not covered by the sources read."
+}

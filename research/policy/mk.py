@@ -28,11 +28,13 @@ def seg(rs, d):
     return {"ratings": dict(zip(Q, [rating(x) for x in rs])), "direction": {"value": D[d[0]], "reason": d[1], "sources": d[2]}}
 
 def ev(x):
-    d, k, e, ti, sg, so = x
+    d, k, e, ti, sg, so = x[:6]
     # "2025" or "2025-04" mark a year or month; stored as the first day with its precision.
     prec = "year" if len(d) == 4 else "month" if len(d) == 7 else "day"
     date = d + "-01-01" if prec == "year" else d + "-01" if prec == "month" else d
-    return {"date": date, "precision": prec, "kind": k, "effect": e, "title": ti, "segments": sg, "sources": so}
+    out = {"date": date, "precision": prec, "kind": k, "effect": e, "status": "active", "title": ti, "segments": sg, "sources": so}
+    out.update(x[6] if len(x) > 6 else {})
+    return out
 
 def c(iso, summary, U, Ud, C, Cd, sources, flags=(), events=(), gaps=None, status="reviewed"):
     srcs = []

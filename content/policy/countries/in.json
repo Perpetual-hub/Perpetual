@@ -183,7 +183,7 @@
       "sources": [
         "in_rebid"
       ],
-      "status": "draft",
+      "status": "proposed",
       "detail": "Virtual PPAs would let companies underwrite projects and receive renewable energy certificates without taking physical delivery of power."
     },
     {
@@ -214,6 +214,36 @@
       ]
     },
     {
+      "date": "2024-01-01",
+      "precision": "year",
+      "kind": "other",
+      "effect": "positive",
+      "title": "Prime Minister Solar Home, Free Electricity Scheme",
+      "segments": [
+        "ci"
+      ],
+      "sources": [
+        "cpdin"
+      ],
+      "status": "active",
+      "detail": "The PM Surya Ghar, Muft Bijli Yojana program aims to provide solar rooftop systems to 10 million households by March 2027. The plan offers subsidies of up to 60% for systems up to 2kW and 40% for 2-3kW systems."
+    },
+    {
+      "date": "2024-01-01",
+      "precision": "year",
+      "kind": "other",
+      "effect": "positive",
+      "title": "The Viability Gap Funding (VGF) scheme for implementation of Offshore Wind Energy Projects",
+      "segments": [
+        "utility"
+      ],
+      "sources": [
+        "cpdin"
+      ],
+      "status": "active",
+      "detail": "The Viability Gap Funding (VGF) scheme for implementation of Offshore Wind Energy Projects aims to install 1 GW of capacity by 2030-31. The scheme provides Rs 7,453 crore ($890 million) in funding for offshore wind energy projects to achieve this goal."
+    },
+    {
       "date": "2023-01-01",
       "precision": "month",
       "kind": "plan",
@@ -225,6 +255,51 @@
       "sources": [
         "sq_in_nghm"
       ]
+    },
+    {
+      "date": "2023-01-01",
+      "precision": "year",
+      "kind": "plan",
+      "effect": "positive",
+      "title": "National Electricity Plan",
+      "segments": [
+        "utility"
+      ],
+      "sources": [
+        "cpdin"
+      ],
+      "status": "active",
+      "detail": "This plan highlights that India is planning to add considerable solar and wind capacity by 2031-32, of 333GW and 134GW, respectively. Coal will also continue to play a significant role in the country’s energy mix."
+    },
+    {
+      "date": "2023-01-01",
+      "precision": "year",
+      "kind": "other",
+      "effect": "positive",
+      "title": "Viability Gap Funding for development of Battery Energy Storage Systems (BESS)",
+      "segments": [
+        "utility"
+      ],
+      "sources": [
+        "cpdin"
+      ],
+      "status": "active",
+      "detail": "The Viability Gap Funding (VGF) scheme for Battery Energy Storage Systems (BESS) sets a goal to develop 4,000 MWh of BESS projects by 2030-31, offering up to 40% of the capital cost as financial support."
+    },
+    {
+      "date": "2023-01-01",
+      "precision": "year",
+      "kind": "plan",
+      "effect": "positive",
+      "title": "National Framework for Promoting Energy Storage Systems",
+      "segments": [
+        "utility"
+      ],
+      "sources": [
+        "cpdin"
+      ],
+      "status": "active",
+      "detail": "The National Framework for Promoting Energy Storage Systems aims to support renewable energy dispatch, grid stability, peak shifting, and decarbonization."
     },
     {
       "date": "2022-02-01",
@@ -239,6 +314,70 @@
         "et_in_h2"
       ],
       "expected": "2030-12-31"
+    },
+    {
+      "date": "2022-01-01",
+      "precision": "year",
+      "kind": "plan",
+      "effect": "mixed",
+      "title": "National Solar Mission (Phase I and II) reaches its end date",
+      "segments": [
+        "utility",
+        "ci"
+      ],
+      "sources": [
+        "cpdin"
+      ],
+      "status": "expired",
+      "detail": "The original targets of the National Solar Mission, one of India’s major renewable energy-related policies launched in 2010, was scaled up in 2015 to 100 GW solar, 60 GW wind, 10 GW biomass, 5 GW small-scale hydro Original target, 20,000 MW of Solar power by."
+    },
+    {
+      "date": "2022-01-01",
+      "precision": "year",
+      "kind": "plan",
+      "effect": "mixed",
+      "title": "Renewable Energy Target to 2022 reaches its end date",
+      "segments": [
+        "utility",
+        "ci"
+      ],
+      "sources": [
+        "cpdin"
+      ],
+      "status": "expired",
+      "detail": "Renewable energy target of 175 GW to be achieved by 2022 (solar PV, 100 GW, wind, 60 GW, biomass, 10 GW, and small hydropower, 5 GW)."
+    },
+    {
+      "date": "2022-01-01",
+      "precision": "year",
+      "kind": "other",
+      "effect": "positive",
+      "title": "Long Term growth trajectory of Renewable Purchase Obligations (RPOs)",
+      "segments": [
+        "utility",
+        "ci"
+      ],
+      "sources": [
+        "cpdin"
+      ],
+      "status": "active",
+      "detail": "The Ministry of Power (MoP) has issued renewable purchase obligation (RPO) and energy storage obligation trajectory till 2029-30."
+    },
+    {
+      "date": "2022-01-01",
+      "precision": "year",
+      "kind": "other",
+      "effect": "positive",
+      "title": "Renewable Energy Certificates Regulations",
+      "segments": [
+        "utility",
+        "ci"
+      ],
+      "sources": [
+        "cpdin"
+      ],
+      "status": "active",
+      "detail": "The Renewable Energy Certificates Regulations, 2022, came into effect on Dec. 6, 2022, in India, aiming to restructure the local renewable energy certificate (REC) mechanism."
     }
   ],
   "log": [],
@@ -340,6 +479,15 @@
       "accessed": "2026-11-28",
       "kind": "secondary",
       "published": "2026-04-15"
+    },
+    {
+      "id": "cpdin",
+      "title": "Climate Policy Database 2025, India",
+      "publisher": "Climate Policy Database (NewClimate Institute)",
+      "url": "https://doi.org/10.5281/zenodo.7774109",
+      "accessed": "2026-11-28",
+      "kind": "secondary",
+      "published": "2026-04-23"
     }
   ],
   "gaps": "PPA terms, curtailment compensation and state-level open access rules were not covered by the sources reviewed."

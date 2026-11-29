@@ -105,6 +105,36 @@
       "sources": [
         "sq_kz_auc"
       ]
+    },
+    {
+      "date": "2024-01-01",
+      "precision": "year",
+      "kind": "law",
+      "effect": "mixed",
+      "title": "Renewable energy support law target of 5% by 2024 reaches its end date",
+      "segments": [
+        "utility"
+      ],
+      "sources": [
+        "cpdkz"
+      ],
+      "status": "expired",
+      "detail": "increase renewable energy share in Kazakhstan’s energy balance to 5% by 2024"
+    },
+    {
+      "date": "2024-01-01",
+      "precision": "year",
+      "kind": "plan",
+      "effect": "positive",
+      "title": "Energy Sector Development Plan through 2035",
+      "segments": [
+        "utility"
+      ],
+      "sources": [
+        "cpdkz"
+      ],
+      "status": "active",
+      "detail": "Plan guiding Kazakhstan's energy sector in the medium-term, outlining the development of an additional 26 GW of installed capacity in Kazakhstan by 2035, including 8.4 GW of renewable energy and 2.4 GW of nuclear."
     }
   ],
   "log": [],
@@ -135,6 +165,15 @@
       "accessed": "2026-11-28",
       "kind": "secondary",
       "published": "2026-03-10"
+    },
+    {
+      "id": "cpdkz",
+      "title": "Climate Policy Database 2025, Kazakhstan",
+      "publisher": "Climate Policy Database (NewClimate Institute)",
+      "url": "https://doi.org/10.5281/zenodo.7774109",
+      "accessed": "2026-11-28",
+      "kind": "secondary",
+      "published": "2026-04-23"
     }
   ],
   "gaps": "PPA terms, buyer credit and grid access were not covered by the sources reviewed."

@@ -98,19 +98,6 @@
   "redFlags": [],
   "events": [
     {
-      "date": "2025-12-09",
-      "precision": "day",
-      "kind": "auction",
-      "effect": "positive",
-      "title": "YEKA wind competitions award 1,150 MW at 3.50 euro cents per kWh",
-      "segments": [
-        "utility"
-      ],
-      "sources": [
-        "fb_tr_yeka"
-      ]
-    },
-    {
       "date": "2026-07-01",
       "precision": "month",
       "kind": "plan",
@@ -125,6 +112,141 @@
       ],
       "status": "announced",
       "expected": "2035-12-31"
+    },
+    {
+      "date": "2025-12-09",
+      "precision": "day",
+      "kind": "auction",
+      "effect": "positive",
+      "title": "YEKA wind competitions award 1,150 MW at 3.50 euro cents per kWh",
+      "segments": [
+        "utility"
+      ],
+      "sources": [
+        "fb_tr_yeka"
+      ]
+    },
+    {
+      "date": "2024-01-01",
+      "precision": "year",
+      "kind": "grid",
+      "effect": "positive",
+      "title": "Grid Upgrade Plan",
+      "segments": [
+        "utility"
+      ],
+      "sources": [
+        "cpdtr"
+      ],
+      "status": "active",
+      "detail": "The $1 billion grid upgrade plan for Turkey was announced in November 2024, with the Climate Investment Funds (CIF) approving an initial $70 million investment to modernize the country's power grid."
+    },
+    {
+      "date": "2024-01-01",
+      "precision": "year",
+      "kind": "plan",
+      "effect": "positive",
+      "title": "Roadmap for Renewable Energy to 2035",
+      "segments": [
+        "utility"
+      ],
+      "sources": [
+        "cpdtr"
+      ],
+      "status": "active",
+      "detail": "Turkey unveiled its Renewable Energy Roadmap for 2035 on October 21, 2024, outlining ambitious plans to quadruple its wind and solar capacity to 120 GW by 2035."
+    },
+    {
+      "date": "2023-01-01",
+      "precision": "year",
+      "kind": "law",
+      "effect": "mixed",
+      "title": "Renewable Energy Law (Act 5346) target period reaches its end date",
+      "segments": [
+        "utility",
+        "ci"
+      ],
+      "sources": [
+        "cpdtr"
+      ],
+      "status": "expired",
+      "detail": "The share of renewable energy in total electricity generation shall be increased up to 30% by 2023 The Renewable Energy Law also set in place feed-in tariffs between 2005-2015, 0.073 USD/kWh for wind and hydro, 0.105 USD/kWh for geothermal, 0.133 USD/kWh for."
+    },
+    {
+      "date": "2023-01-01",
+      "precision": "year",
+      "kind": "plan",
+      "effect": "mixed",
+      "title": "Renewable Energy Action Plan reaches its end date",
+      "segments": [
+        "utility"
+      ],
+      "sources": [
+        "cpdtr"
+      ],
+      "status": "expired",
+      "detail": "61GW of renewable capacity by 2023"
+    },
+    {
+      "date": "2023-01-01",
+      "precision": "year",
+      "kind": "plan",
+      "effect": "mixed",
+      "title": "Energy ministry strategic plan 2019 to 2023 reaches its end date",
+      "segments": [
+        "utility"
+      ],
+      "sources": [
+        "cpdtr"
+      ],
+      "status": "expired",
+      "detail": "The aim of the Plan is increasing the share of renewables and domestic sources in the installed capacity 59 % to 65 % by 2023."
+    },
+    {
+      "date": "2023-01-01",
+      "precision": "year",
+      "kind": "tariff",
+      "effect": "positive",
+      "title": "Decree 7189, Feed-in tariff subsidies to incentivise renewable energy",
+      "segments": [
+        "utility"
+      ],
+      "sources": [
+        "cpdtr"
+      ],
+      "status": "active",
+      "detail": "Turkey introduces new feed-in tariff subsidy for renewable energy projects, offering $0.05 to $0.08 USD per kWh, with higher rates for solar and wind projects with battery storage."
+    },
+    {
+      "date": "2022-01-01",
+      "precision": "year",
+      "kind": "plan",
+      "effect": "positive",
+      "title": "National Energy Plan 2023-2035",
+      "segments": [
+        "utility"
+      ],
+      "sources": [
+        "cpdtr"
+      ],
+      "status": "active",
+      "detail": "Turkey plans to substantially increase its renewable energy capacity by 2035, with significant expansions in solar, wind, and hydro power. Renewables are expected to comprise 64.7% of total installed capacity, with new installations favoring renewable sources."
+    },
+    {
+      "date": "2022-01-01",
+      "precision": "year",
+      "kind": "decree",
+      "effect": "positive",
+      "title": "Regulation 31761 Amending the Planned Areas Zoning Regulation",
+      "segments": [
+        "utility",
+        "ci"
+      ],
+      "sources": [
+        "cpdtr"
+      ],
+      "status": "active",
+      "detail": "The Regulation Amending the Planned Areas Zoning Regulation was published in the Official Gazette on February 25, 2022, in Turkey, introducing significant changes to promote sustainability and combat climate change."
     }
   ],
   "log": [],
@@ -157,6 +279,15 @@
       "accessed": "2026-11-28",
       "kind": "secondary",
       "published": "2026-01-29"
+    },
+    {
+      "id": "cpdtr",
+      "title": "Climate Policy Database 2025, Turkey",
+      "publisher": "Climate Policy Database (NewClimate Institute)",
+      "url": "https://doi.org/10.5281/zenodo.7774109",
+      "accessed": "2026-11-28",
+      "kind": "secondary",
+      "published": "2026-04-23"
     }
   ],
   "gaps": "Buyer credit, connection times and corporate PPA rules were not covered by the sources reviewed."

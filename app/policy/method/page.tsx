@@ -8,7 +8,7 @@ import { MethodExplorer } from "@/components/policy-review/MethodExplorer";
 export const metadata: Metadata = {
   title: "Policy Review Method",
   description:
-    "How Perpetual reviews a country's policy for renewable investment. Six investor questions, three ratings, a fixed verdict rule, three red flags and a direction of travel, each with reasons and sources.",
+    "How Perpetual reviews a country's policy for renewable investment. Six investor questions, three ratings, a fixed verdict rule, three red flags, a policy status and a direction of travel, each with reasons and sources.",
 };
 
 const CHECK: Record<string, [string, string]> = {
@@ -241,15 +241,15 @@ export default function PolicyMethodPage() {
               Where It Is Heading
             </h2>
             <p className="max-w-xl text-lg leading-relaxed text-soft lg:justify-self-end">
-              Each deal type gets an arrow from the last 12 months of dated policy events and changes formally published with a start date. Rumours and speeches do not count.
+              Every market gets an arrow from its dated policy changes in the last 24 months. Only changes that are active count. Upcoming, announced and proposed measures are shown but do not move the arrow, and rumours and speeches are left out.
             </p>
           </div>
           <div className="mt-12 grid gap-4 md:grid-cols-3">
             {(
               [
-                [ArrowUpRight, "Improving", "A rating moved up, or a published change will clearly help a gate question.", "#1f9d55", "#e8f6ee"],
-                [ArrowRight, "Stable", "No rating moved and nothing published will change one.", "#56667c", "#eef2f6"],
-                [ArrowDownRight, "Worsening", "A rating moved down, or a formally published proposal would hurt existing or new projects.", "#d63c2f", "#fcebe9"],
+                [ArrowUpRight, "Improving", "Positive changes outnumber negative ones by at least two to one.", "#1f9d55", "#e8f6ee"],
+                [ArrowRight, "Stable", "Changes are balanced or mixed, or there were none in the window.", "#56667c", "#eef2f6"],
+                [ArrowDownRight, "Worsening", "Negative changes outnumber positive ones by at least two to one.", "#d63c2f", "#fcebe9"],
               ] as const
             ).map(([Icon, t, d, c, bg]) => (
               <div key={t} className="rounded-[16px] p-7" style={{ background: bg }}>
@@ -257,6 +257,29 @@ export default function PolicyMethodPage() {
                 <p className="mt-6 font-display text-3xl font-light tracking-[-0.03em]" style={{ color: c }}>
                   {t}
                 </p>
+                <p className="mt-3 text-[15px] leading-relaxed text-ink/85">{d}</p>
+              </div>
+            ))}
+          </div>
+          <p className="mt-6 max-w-3xl text-[15px] leading-relaxed text-soft">
+            Country pages also give each deal type the reviewer&apos;s own direction, judged from whether a rating moved or a published change will move one.
+          </p>
+
+          <h3 className="mt-16 font-display text-2xl font-light tracking-[-0.02em] text-[#0b1f3a]">Policy Status</h3>
+          <div className="mt-6 grid gap-3 sm:grid-cols-2 lg:grid-cols-4">
+            {(
+              [
+                ["Active", "Currently in effect.", "border-[#1f9d55]/40 bg-[#e8f6ee] text-[#14683a]"],
+                ["Upcoming", "Officially adopted but not yet effective.", "border-dashed border-[#0b5cad] bg-white text-[#0b5cad]"],
+                ["Announced", "Publicly announced but not yet formally adopted.", "border-dashed border-[#0b5cad]/60 bg-white text-[#2f6fb3]"],
+                ["Proposed", "Under development or consultation.", "border-dashed border-[#9a5a2b] bg-white text-[#8a4b1f]"],
+                ["Suspended", "Temporarily inactive.", "border-line bg-[#edf1f6] text-[#56667c]"],
+                ["Expired", "Reached the end of its validity.", "border-line bg-[#edf1f6] text-[#56667c]"],
+                ["Repealed", "Formally revoked or withdrawn.", "border-line bg-[#edf1f6] text-[#56667c]"],
+              ] as const
+            ).map(([t, d, cls]) => (
+              <div key={t} className="rounded-[12px] border border-line bg-[var(--home-paper)] p-5">
+                <span className={`inline-block rounded-[5px] border px-2 py-[3px] text-[13px] font-medium ${cls}`}>{t}</span>
                 <p className="mt-3 text-[15px] leading-relaxed text-ink/85">{d}</p>
               </div>
             ))}
@@ -326,7 +349,7 @@ export default function PolicyMethodPage() {
                 </div>
                 <div className="rounded-[12px] bg-surface p-5">
                   <p className="font-medium text-ink">Secondary Sources</p>
-                  <p className="mt-2 text-[15px] leading-relaxed text-ink/85">Published legal guides, development bank reports and established trade press.</p>
+                  <p className="mt-2 text-[15px] leading-relaxed text-ink/85">Published legal guides, policy databases, development bank reports, established trade press and news reports.</p>
                 </div>
               </div>
               <p className="mt-5 text-[15px] leading-relaxed text-soft">
@@ -336,7 +359,7 @@ export default function PolicyMethodPage() {
             <div className="rounded-[16px] bg-[#0b5cad] p-7 text-white md:p-9">
               <h3 className="font-display text-2xl font-light tracking-[-0.02em] text-white">How the Current Reviews Were Made</h3>
               <p className="mt-4 text-[15px] leading-relaxed text-white/85">
-                The reviews published so far are desk reviews. They rest on law firm briefings, regulator and ministry documents, development bank reports and established trade press. We only use sources whose publishers allow automated reading. Without a primary source, a rating is held to medium confidence at most. Each country page lists what its sources could not establish, and every reason is written in our own words.
+                The reviews published so far are desk reviews. They rest on law firm briefings, regulator and ministry documents, development bank reports, the Climate Policy Database and news reports in local languages, translated into English. We only use sources whose publishers allow automated reading. Without a primary source, a rating is held to medium confidence at most. Each country page lists what its sources could not establish, and every reason is written in our own words.
               </p>
             </div>
           </div>

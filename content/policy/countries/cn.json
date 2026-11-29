@@ -132,6 +132,51 @@
       "sources": [
         "ndrc_cn_136"
       ]
+    },
+    {
+      "date": "2025-01-01",
+      "precision": "year",
+      "kind": "plan",
+      "effect": "mixed",
+      "title": "NEA Renewable Energy Target reaches its end date",
+      "segments": [
+        "utility"
+      ],
+      "sources": [
+        "cpdcn"
+      ],
+      "status": "expired",
+      "detail": "The National Energy Administration set out a new RE installed capacity target in March 2021, aiming to make Hydro, Solar, Wind and Biomass take up 50% of installed capacity by 2025. These targets were superseded by China's latest NDC."
+    },
+    {
+      "date": "2024-01-01",
+      "precision": "year",
+      "kind": "tariff",
+      "effect": "positive",
+      "title": "Renewable Energy Electricity Subsidy for 2024",
+      "segments": [
+        "utility"
+      ],
+      "sources": [
+        "cpdcn"
+      ],
+      "status": "active",
+      "detail": "The Chinese government announced subsidies for renewable electricity generation from wind, solar, and biomass for local public utilities and power generation companies in 2024, with the decision made on June 20, 2024."
+    },
+    {
+      "date": "2022-01-01",
+      "precision": "year",
+      "kind": "plan",
+      "effect": "positive",
+      "title": "14 FYP Modern Energy system Planning",
+      "segments": [
+        "utility"
+      ],
+      "sources": [
+        "cpdcn"
+      ],
+      "status": "active",
+      "detail": "14FYP for energy sector, About 39% non-fossil power generation 2025, Energy production capacity of 4.6 billion tonnes coal equivalent (coal I think, to double check), 200 million tonnes oil, 230 billion cubic metres gas by 2025, Electricity generation 30% of."
     }
   ],
   "log": [],
@@ -173,6 +218,15 @@
       "published": "2025-02-09",
       "language": "Chinese",
       "originalTitle": "关于深化新能源上网电价市场化改革 促进新能源高质量发展的通知"
+    },
+    {
+      "id": "cpdcn",
+      "title": "Climate Policy Database 2025, China",
+      "publisher": "Climate Policy Database (NewClimate Institute)",
+      "url": "https://doi.org/10.5281/zenodo.7774109",
+      "accessed": "2026-11-28",
+      "kind": "secondary",
+      "published": "2026-04-23"
     }
   ],
   "gaps": "Foreign ownership rules for generation, buyer credit, curtailment levels and corporate green power trading were not covered by the sources reviewed."

@@ -1,0 +1,215 @@
+{
+  "country": "AR",
+  "status": "reviewed",
+  "basis": "desk",
+  "lastReviewed": "2026-11-28",
+  "reviewer": "Perpetual",
+  "summary": "Argentina has strong wind and solar resources and renewables reached 16% of power in 2024. Capital controls still make it hard for companies to reach foreign exchange and send money home.",
+  "segments": {
+    "utility": {
+      "ratings": {
+        "access": {
+          "rating": "mixed",
+          "sources": [
+            "tgarre",
+            "rew_ar"
+          ],
+          "confidence": "low",
+          "reason": "Federal tenders continue, for storage and for the large Comahue hydro plants, but the sources read describe no regular wind or solar round."
+        },
+        "terms": {
+          "rating": "not_rated",
+          "sources": []
+        },
+        "buyer": {
+          "rating": "not_rated",
+          "sources": []
+        },
+        "ownership": {
+          "rating": "unsupportive",
+          "sources": [
+            "tgarin",
+            "tgartr"
+          ],
+          "confidence": "medium",
+          "reason": "Capital controls remain in place, and companies struggle to repay external debt, reach the foreign exchange market and repatriate funds."
+        },
+        "build": {
+          "rating": "not_rated",
+          "sources": []
+        },
+        "stability": {
+          "rating": "mixed",
+          "sources": [
+            "tgarre"
+          ],
+          "confidence": "low",
+          "reason": "The sources read give a 30% renewable target for 2030 but say little on how often rules change."
+        }
+      },
+      "direction": {
+        "value": "stable",
+        "reason": "First review, no rating change yet.",
+        "sources": []
+      }
+    },
+    "ci": {
+      "ratings": {
+        "access": {
+          "rating": "mixed",
+          "sources": [
+            "cpdar"
+          ],
+          "confidence": "low",
+          "reason": "A state soft credit line helps companies buy solar panels, but the sources read do not describe the rooftop export rules."
+        },
+        "terms": {
+          "rating": "not_rated",
+          "sources": []
+        },
+        "buyer": {
+          "rating": "not_rated",
+          "sources": []
+        },
+        "ownership": {
+          "rating": "unsupportive",
+          "sources": [
+            "tgarin",
+            "tgartr"
+          ],
+          "confidence": "medium",
+          "reason": "The same capital controls apply to C&I projects."
+        },
+        "build": {
+          "rating": "not_rated",
+          "sources": []
+        },
+        "stability": {
+          "rating": "not_rated",
+          "sources": []
+        }
+      },
+      "direction": {
+        "value": "stable",
+        "reason": "First review, no rating change yet.",
+        "sources": []
+      }
+    }
+  },
+  "redFlags": [
+    {
+      "type": "money_exit",
+      "status": "active",
+      "segments": [
+        "utility",
+        "ci"
+      ],
+      "reason": "Capital controls limit access to foreign exchange and the repatriation of funds.",
+      "sources": [
+        "tgarin"
+      ]
+    }
+  ],
+  "events": [
+    {
+      "date": "2025-02-01",
+      "precision": "month",
+      "kind": "auction",
+      "effect": "positive",
+      "status": "active",
+      "title": "Argentina launches a 500 MW battery storage tender",
+      "segments": [
+        "utility"
+      ],
+      "sources": [
+        "mer_ar"
+      ]
+    },
+    {
+      "date": "2024-10-01",
+      "precision": "month",
+      "kind": "decree",
+      "effect": "mixed",
+      "status": "active",
+      "title": "Decree extends the Comahue hydro concessions and orders a public tender for four large plants",
+      "segments": [
+        "utility"
+      ],
+      "sources": [
+        "rew_ar"
+      ]
+    },
+    {
+      "date": "2023-01-01",
+      "precision": "year",
+      "kind": "other",
+      "effect": "positive",
+      "status": "active",
+      "title": "Soft credit line for solar panels",
+      "segments": [
+        "ci"
+      ],
+      "sources": [
+        "cpdar"
+      ]
+    }
+  ],
+  "log": [],
+  "sources": [
+    {
+      "id": "tgarre",
+      "title": "Argentina Country Commercial Guide, renewable energy",
+      "publisher": "US International Trade Administration",
+      "url": "https://www.trade.gov/country-commercial-guides/argentina-renewable-energy",
+      "accessed": "2026-11-28",
+      "kind": "secondary",
+      "published": "2025-08-01"
+    },
+    {
+      "id": "tgarin",
+      "title": "Argentina Country Commercial Guide, investment climate statement",
+      "publisher": "US International Trade Administration",
+      "url": "https://www.trade.gov/country-commercial-guides/argentina-investment-climate-statement",
+      "accessed": "2026-11-28",
+      "kind": "secondary",
+      "published": "2025-08-01"
+    },
+    {
+      "id": "tgartr",
+      "title": "Argentina Country Commercial Guide, trade financing",
+      "publisher": "US International Trade Administration",
+      "url": "https://www.trade.gov/country-commercial-guides/argentina-trade-financing",
+      "accessed": "2026-11-28",
+      "kind": "secondary",
+      "published": "2025-08-01"
+    },
+    {
+      "id": "rew_ar",
+      "title": "Argentina seeks public tender for four large hydro projects",
+      "publisher": "Renewable Energy World",
+      "url": "https://www.renewableenergyworld.com/news/argentina-seeks-public-tender-for-four-large-hydro-projects/",
+      "accessed": "2026-11-28",
+      "kind": "secondary",
+      "published": "2024-10-14"
+    },
+    {
+      "id": "mer_ar",
+      "title": "Argentina launches 500 MW battery energy storage tender",
+      "publisher": "Mercom",
+      "url": "https://www.mercomindia.com/argentina-launches-500-mw-battery-energy-storage-tender/",
+      "accessed": "2026-11-28",
+      "kind": "secondary",
+      "published": "2025-02-25"
+    },
+    {
+      "id": "cpdar",
+      "title": "Climate Policy Database 2025, Argentina",
+      "publisher": "Climate Policy Database (NewClimate Institute)",
+      "url": "https://doi.org/10.5281/zenodo.7774109",
+      "accessed": "2026-11-28",
+      "kind": "secondary",
+      "published": "2026-04-23"
+    }
+  ],
+  "gaps": "Contract terms, buyer payment record and grid connection times were not covered by the sources read."
+}

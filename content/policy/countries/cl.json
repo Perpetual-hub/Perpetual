@@ -104,6 +104,21 @@
   "redFlags": [],
   "events": [
     {
+      "date": "2025-01-01",
+      "precision": "year",
+      "kind": "plan",
+      "effect": "positive",
+      "title": "Decarbonisation Plan (Plan de Descarbonización)",
+      "segments": [
+        "utility"
+      ],
+      "sources": [
+        "cpdcl"
+      ],
+      "status": "active",
+      "detail": "This plan is the Ministry of Energy’s strategic roadmap to phase out coal-fired electricity generation by 2040, which supports Chile’s broader renewable electricity targets of an 80% renewables share by 2030 and a 100% share by 2050."
+    },
+    {
       "date": "2024-04-01",
       "precision": "month",
       "kind": "plan",
@@ -115,6 +130,52 @@
       "sources": [
         "sq_cl_h2"
       ]
+    },
+    {
+      "date": "2024-01-01",
+      "precision": "year",
+      "kind": "law",
+      "effect": "positive",
+      "title": "Energy Transition Law",
+      "segments": [
+        "utility"
+      ],
+      "sources": [
+        "cpdcl"
+      ],
+      "status": "active",
+      "detail": "Law that will serve as an intermediary step for the structural reforms needed for Chile’s energy transition and GHG neutrality target, such as addressing bottlenecks in the electricity system."
+    },
+    {
+      "date": "2023-01-01",
+      "precision": "year",
+      "kind": "plan",
+      "effect": "positive",
+      "title": "Initial Agenda for the Second Phase of the Energy Transition",
+      "segments": [
+        "utility",
+        "ci"
+      ],
+      "sources": [
+        "cpdcl"
+      ],
+      "status": "active",
+      "detail": "Chile's Initial Agenda for the Second Phase of the Energy Transition, launched by the Ministry of Energy in April 2023, outlines short and medium-term actions to advance the country's energy transition goals."
+    },
+    {
+      "date": "2023-01-01",
+      "precision": "year",
+      "kind": "plan",
+      "effect": "positive",
+      "title": "Long-Term Energy Planning (PELP) 2023-2027",
+      "segments": [
+        "utility"
+      ],
+      "sources": [
+        "cpdcl"
+      ],
+      "status": "active",
+      "detail": "The PELP 2023-2027 (Long-Term Energy Planning) for Chile was published in 2023 as an update to the country's energy planning process."
     },
     {
       "date": "2022-01-01",
@@ -130,6 +191,37 @@
         "cmscl",
         "tgclen"
       ]
+    },
+    {
+      "date": "2022-01-01",
+      "precision": "year",
+      "kind": "plan",
+      "effect": "positive",
+      "title": "Energy Transition, National Energy Policy",
+      "segments": [
+        "utility",
+        "ci"
+      ],
+      "sources": [
+        "cpdcl"
+      ],
+      "status": "active",
+      "detail": "This policy replaces Chile's previous renewable energy targets, setting a target of 80% for 2030 and 100% for 2050."
+    },
+    {
+      "date": "2022-01-01",
+      "precision": "year",
+      "kind": "law",
+      "effect": "positive",
+      "title": "Law 21.505 on Electrical Energy Storage and Electromobility",
+      "segments": [
+        "utility"
+      ],
+      "sources": [
+        "cpdcl"
+      ],
+      "status": "active",
+      "detail": "Law promoting both electric mobility and grid-scale energy storage deployment to support renewable energy integration. It allows stand-alone storage systems (i.e."
     }
   ],
   "log": [],
@@ -169,6 +261,15 @@
       "accessed": "2026-11-28",
       "kind": "secondary",
       "published": "2024-04-26"
+    },
+    {
+      "id": "cpdcl",
+      "title": "Climate Policy Database 2025, Chile",
+      "publisher": "Climate Policy Database (NewClimate Institute)",
+      "url": "https://doi.org/10.5281/zenodo.7774109",
+      "accessed": "2026-11-28",
+      "kind": "secondary",
+      "published": "2026-04-23"
     }
   ],
   "gaps": "Supply auction terms, PPA length, buyer credit and curtailment compensation were not covered by the sources reviewed. C&I routes were not covered."

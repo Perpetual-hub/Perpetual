@@ -103,30 +103,32 @@
   "redFlags": [],
   "events": [
     {
-      "date": "2024-12-01",
+      "date": "2026-07-01",
       "precision": "month",
-      "kind": "law",
-      "effect": "mixed",
-      "title": "Offshore wind rules amended to require financial security from licence holders",
+      "kind": "other",
+      "effect": "positive",
+      "title": "Developer Rating Scheme launched to build community trust",
       "segments": [
         "utility"
       ],
       "sources": [
-        "ap_au_osw"
+        "sq_au_rating"
       ]
     },
     {
-      "date": "2025-08-01",
+      "date": "2026-04-01",
       "precision": "month",
-      "kind": "auction",
+      "kind": "grid",
       "effect": "positive",
-      "title": "Two Capacity Investment Scheme tenders open in Western Australia",
+      "title": "Grid planning reform proposed to cut rooftop solar curtailment",
       "segments": [
-        "utility"
+        "ci"
       ],
       "sources": [
-        "sq_au_wa"
-      ]
+        "sq_au_dnsp"
+      ],
+      "status": "proposed",
+      "detail": "Network operators would publish a distribution network plan every five years with a 20-year outlook, replacing the annual planning report."
     },
     {
       "date": "2025-09-01",
@@ -143,32 +145,120 @@
       ]
     },
     {
-      "date": "2026-04-01",
+      "date": "2025-08-01",
       "precision": "month",
-      "kind": "grid",
+      "kind": "auction",
       "effect": "positive",
-      "title": "Grid planning reform proposed to cut rooftop solar curtailment",
-      "segments": [
-        "ci"
-      ],
-      "sources": [
-        "sq_au_dnsp"
-      ],
-      "status": "consultation",
-      "detail": "Network operators would publish a distribution network plan every five years with a 20-year outlook, replacing the annual planning report."
-    },
-    {
-      "date": "2026-07-01",
-      "precision": "month",
-      "kind": "other",
-      "effect": "positive",
-      "title": "Developer Rating Scheme launched to build community trust",
+      "title": "Two Capacity Investment Scheme tenders open in Western Australia",
       "segments": [
         "utility"
       ],
       "sources": [
-        "sq_au_rating"
+        "sq_au_wa"
       ]
+    },
+    {
+      "date": "2025-01-01",
+      "precision": "year",
+      "kind": "other",
+      "effect": "positive",
+      "title": "Cheaper Home Batteries Program",
+      "segments": [
+        "ci"
+      ],
+      "sources": [
+        "cpdau"
+      ],
+      "status": "active",
+      "detail": "The Cheaper Home Batteries Program is supporting Australian households and small businesses with a discount on the cost of installing small-scale battery systems."
+    },
+    {
+      "date": "2024-12-01",
+      "precision": "month",
+      "kind": "law",
+      "effect": "mixed",
+      "title": "Offshore wind rules amended to require financial security from licence holders",
+      "segments": [
+        "utility"
+      ],
+      "sources": [
+        "ap_au_osw"
+      ]
+    },
+    {
+      "date": "2023-01-01",
+      "precision": "year",
+      "kind": "auction",
+      "effect": "positive",
+      "title": "Capacity Investment Scheme",
+      "segments": [
+        "utility"
+      ],
+      "sources": [
+        "cpdau"
+      ],
+      "status": "active",
+      "detail": "The Capacity Investment Scheme (CIS) is a national initiative designed to promote investment in renewable energy sources like wind and solar, as well as clean, dispatchable options such as battery storage."
+    },
+    {
+      "date": "2023-01-01",
+      "precision": "year",
+      "kind": "other",
+      "effect": "positive",
+      "title": "Community solar incentives",
+      "segments": [
+        "ci"
+      ],
+      "sources": [
+        "cpdau"
+      ],
+      "status": "active",
+      "detail": "The government has instituted two mechanisms to support community solar projects."
+    },
+    {
+      "date": "2023-01-01",
+      "precision": "year",
+      "kind": "plan",
+      "effect": "positive",
+      "title": "National Consumer Energy Resources (CER) Roadmap",
+      "segments": [
+        "ci"
+      ],
+      "sources": [
+        "cpdau"
+      ],
+      "status": "active",
+      "detail": "In July 2024, the Energy and Climate Change Ministerial Council (ECMC) endorsed the National Consumer Energy Resources Roadmap (CER Roadmap) which sets out an overarching vision and Implementation Plan to unlock the benefits of CER for all Australians and the."
+    },
+    {
+      "date": "2022-01-01",
+      "precision": "year",
+      "kind": "law",
+      "effect": "positive",
+      "title": "Offshore Electricity Infrastructure Act",
+      "segments": [
+        "utility"
+      ],
+      "sources": [
+        "cpdau"
+      ],
+      "status": "active",
+      "detail": "The Act will enable the construction, operation and decommissioning of offshore electricity infrastructure. It outlines how and where these projects can operate."
+    },
+    {
+      "date": "2022-01-01",
+      "precision": "year",
+      "kind": "grid",
+      "effect": "positive",
+      "title": "Rewiring the Nation Program",
+      "segments": [
+        "utility"
+      ],
+      "sources": [
+        "cpdau"
+      ],
+      "status": "active",
+      "detail": "Rewiring the Nation is an Australian Government program to make clean energy more accessible and affordable for Australian consumers. It invests to modernise the electricity grid and deliver new and upgraded grid infrastructure."
     }
   ],
   "log": [],
@@ -217,6 +307,15 @@
       "accessed": "2026-11-28",
       "kind": "secondary",
       "published": "2026-07-24"
+    },
+    {
+      "id": "cpdau",
+      "title": "Climate Policy Database 2025, Australia",
+      "publisher": "Climate Policy Database (NewClimate Institute)",
+      "url": "https://doi.org/10.5281/zenodo.7774109",
+      "accessed": "2026-11-28",
+      "kind": "secondary",
+      "published": "2026-04-23"
     }
   ],
   "gaps": "Foreign investment review, contract terms under the scheme and connection times were not covered by the sources reviewed, so the ownership gate is not rated."

@@ -79,7 +79,7 @@ export const countryReview = z.object({
         kind: z.enum(["law", "decree", "circular", "plan", "auction", "tariff", "grid", "tax", "court", "other"]),
         effect: z.enum(["positive", "negative", "mixed"]),
         /** Where the measure stands. Anything not yet in force is part of the pipeline. */
-        status: z.enum(["in_force", "announced", "planned", "consultation", "draft", "repealed"]).default("in_force"),
+        status: z.enum(["active", "upcoming", "announced", "proposed", "suspended", "expired", "repealed"]).default("active"),
         title: z.string(),
         /** One or two plain sentences on what the measure does, from the cited source. */
         detail: z.string().optional(),

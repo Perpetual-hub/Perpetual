@@ -1,0 +1,152 @@
+{
+  "country": "NP",
+  "status": "reviewed",
+  "basis": "desk",
+  "lastReviewed": "2026-11-28",
+  "reviewer": "Perpetual",
+  "summary": "Nepal's power is mostly hydro, the state utility has started auctioning solar, and a green energy policy framework is being prepared.",
+  "segments": {
+    "utility": {
+      "ratings": {
+        "access": {
+          "rating": "supportive",
+          "sources": [
+            "mer_np1",
+            "mer_np2"
+          ],
+          "confidence": "low",
+          "reason": "The Nepal Electricity Authority ran solar auctions in 2024, reported at 960 MW offered and 800 MW awarded."
+        },
+        "terms": {
+          "rating": "not_rated",
+          "sources": []
+        },
+        "buyer": {
+          "rating": "not_rated",
+          "sources": []
+        },
+        "ownership": {
+          "rating": "not_rated",
+          "sources": []
+        },
+        "build": {
+          "rating": "not_rated",
+          "sources": []
+        },
+        "stability": {
+          "rating": "mixed",
+          "sources": [
+            "sq_np"
+          ],
+          "confidence": "low",
+          "reason": "A green energy policy and legal framework is being prepared, with 500 MW of solar targeted by 2035."
+        }
+      },
+      "direction": {
+        "value": "stable",
+        "reason": "First review, no rating change yet.",
+        "sources": []
+      }
+    },
+    "ci": {
+      "ratings": {
+        "access": {
+          "rating": "not_rated",
+          "sources": []
+        },
+        "terms": {
+          "rating": "not_rated",
+          "sources": []
+        },
+        "buyer": {
+          "rating": "not_rated",
+          "sources": []
+        },
+        "ownership": {
+          "rating": "not_rated",
+          "sources": []
+        },
+        "build": {
+          "rating": "not_rated",
+          "sources": []
+        },
+        "stability": {
+          "rating": "mixed",
+          "sources": [
+            "sq_np"
+          ],
+          "confidence": "low",
+          "reason": "The same framework is still being prepared."
+        }
+      },
+      "direction": {
+        "value": "stable",
+        "reason": "First review, no rating change yet.",
+        "sources": []
+      }
+    }
+  },
+  "redFlags": [],
+  "events": [
+    {
+      "date": "2026-01-01",
+      "precision": "month",
+      "kind": "plan",
+      "effect": "positive",
+      "status": "proposed",
+      "title": "Government prepares a green energy policy and legal framework",
+      "segments": [
+        "utility",
+        "ci"
+      ],
+      "sources": [
+        "sq_np"
+      ]
+    },
+    {
+      "date": "2024-11-01",
+      "precision": "month",
+      "kind": "auction",
+      "effect": "positive",
+      "status": "active",
+      "title": "Nepal Electricity Authority holds a 960 MW solar auction",
+      "segments": [
+        "utility"
+      ],
+      "sources": [
+        "mer_np1"
+      ]
+    }
+  ],
+  "log": [],
+  "sources": [
+    {
+      "id": "mer_np1",
+      "title": "Nepal 960 MW solar auction",
+      "publisher": "Mercom",
+      "url": "https://www.mercomindia.com/nepal-960-mw-solar-auction/",
+      "accessed": "2026-11-28",
+      "kind": "secondary",
+      "published": "2024-11-12"
+    },
+    {
+      "id": "mer_np2",
+      "title": "Nepal Electricity Authority's 800 MW solar power projects auction result",
+      "publisher": "Mercom",
+      "url": "https://www.mercomindia.com/nepal-electricity-authoritys-800-mw-solar-power-projects-auction-result/",
+      "accessed": "2026-11-28",
+      "kind": "secondary",
+      "published": "2024-11-12"
+    },
+    {
+      "id": "sq_np",
+      "title": "Nepal to roll out green energy policy framework, eyes 500 MW solar by 2035",
+      "publisher": "SolarQuarter",
+      "url": "https://solarquarter.com/2026/01/28/nepal-to-roll-out-green-energy-policy-framework-eyes-500-mw-solar-by-2035/",
+      "accessed": "2026-11-28",
+      "kind": "secondary",
+      "published": "2026-01-28"
+    }
+  ],
+  "gaps": "Contract terms, foreign ownership, currency rules, grid access and C&I buying routes were not covered by the sources read."
+}

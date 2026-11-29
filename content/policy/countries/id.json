@@ -168,6 +168,36 @@
       ]
     },
     {
+      "date": "2025-01-01",
+      "precision": "year",
+      "kind": "plan",
+      "effect": "mixed",
+      "title": "Electricity Supply Business Plan (RUPTL) 2016-2025 reaches its end date",
+      "segments": [
+        "utility"
+      ],
+      "sources": [
+        "cpdid"
+      ],
+      "status": "expired",
+      "detail": "The RUPTL 2016–2025 continued the 10-year planning cycle, with updated projections for electricity demand, energy mix, and infrastructure development."
+    },
+    {
+      "date": "2025-01-01",
+      "precision": "year",
+      "kind": "plan",
+      "effect": "positive",
+      "title": "National Electricity Plan (RUKN) 2024-2060",
+      "segments": [
+        "utility"
+      ],
+      "sources": [
+        "cpdid"
+      ],
+      "status": "active",
+      "detail": "This plan contains national electricity policies, national electricity supply conditions, projections of national electricity demand and supply until 2060, and plans for the development of the national electricity supply system."
+    },
+    {
       "date": "2024-07-01",
       "precision": "month",
       "kind": "decree",
@@ -275,6 +305,15 @@
       "published": "2025",
       "language": "Indonesian",
       "originalTitle": "Menteri ESDM Umumkan RUPTL PLN 2025–2034, Serap Lebih dari 1,7 Juta Tenaga Kerja Baru"
+    },
+    {
+      "id": "cpdid",
+      "title": "Climate Policy Database 2025, Indonesia",
+      "publisher": "Climate Policy Database (NewClimate Institute)",
+      "url": "https://doi.org/10.5281/zenodo.7774109",
+      "accessed": "2026-11-28",
+      "kind": "secondary",
+      "published": "2026-04-23"
     }
   ],
   "gaps": "Corporate supply routes, PLN payment record, grid connection times and current foreign ownership limits for small plants were not established from public sources."

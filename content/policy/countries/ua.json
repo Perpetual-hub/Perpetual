@@ -125,11 +125,11 @@
   ],
   "events": [
     {
-      "date": "2022-02-01",
+      "date": "2025-08-01",
       "precision": "month",
       "kind": "other",
-      "effect": "negative",
-      "title": "Martial law currency controls restrict cross-border transfers",
+      "effect": "positive",
+      "title": "Central bank eases currency rules, allowing dividends accrued since 2023",
       "segments": [
         "utility",
         "ci"
@@ -139,11 +139,43 @@
       ]
     },
     {
-      "date": "2025-08-01",
+      "date": "2025-01-01",
+      "precision": "year",
+      "kind": "plan",
+      "effect": "positive",
+      "title": "National Energy and Climate Plan of Ukraine 2025-2030",
+      "segments": [
+        "utility",
+        "ci"
+      ],
+      "sources": [
+        "cpdua"
+      ],
+      "status": "active",
+      "detail": "Strategic framework outlining Ukraine’s climate and energy objectives for period 2025-2030 period, in line with EU principles."
+    },
+    {
+      "date": "2023-01-01",
+      "precision": "year",
+      "kind": "plan",
+      "effect": "positive",
+      "title": "Energy Strategy of Ukraine until 2050",
+      "segments": [
+        "utility",
+        "ci"
+      ],
+      "sources": [
+        "cpdua"
+      ],
+      "status": "active",
+      "detail": "Strategic framework guiding the long-term development of Ukraine’s energy system and the sector’s 2050 carbon neutrality target, prioritising decarbonisation, energy security, and integration with European energy market through measures such as renewable."
+    },
+    {
+      "date": "2022-02-01",
       "precision": "month",
       "kind": "other",
-      "effect": "positive",
-      "title": "Central bank eases currency rules, allowing dividends accrued since 2023",
+      "effect": "negative",
+      "title": "Martial law currency controls restrict cross-border transfers",
       "segments": [
         "utility",
         "ci"
@@ -172,6 +204,15 @@
       "accessed": "2026-11-28",
       "kind": "secondary",
       "published": "2026-05-11"
+    },
+    {
+      "id": "cpdua",
+      "title": "Climate Policy Database 2025, Ukraine",
+      "publisher": "Climate Policy Database (NewClimate Institute)",
+      "url": "https://doi.org/10.5281/zenodo.7774109",
+      "accessed": "2026-11-28",
+      "kind": "secondary",
+      "published": "2026-04-23"
     }
   ],
   "gaps": "The guaranteed buyer's payment record and earlier tariff reductions were not covered by the sources reviewed."

@@ -119,6 +119,37 @@
       "detail": "New power deals are to be bought through competitive auctions instead of direct negotiation. Investors are still waiting for the auction rules."
     },
     {
+      "date": "2025-01-01",
+      "precision": "year",
+      "kind": "plan",
+      "effect": "positive",
+      "title": "National Energy Compact 2025-2030",
+      "segments": [
+        "utility",
+        "ci"
+      ],
+      "sources": [
+        "cpdke"
+      ],
+      "status": "active",
+      "detail": "Strategic framework outlining Kenya’s aim to achieve 100% clean electricity and universal access to clean cooking by 2030, supporting energy sector transformation through renewable energy expansion, infrastructure upgrades, regulatory reform, institutional."
+    },
+    {
+      "date": "2025-01-01",
+      "precision": "year",
+      "kind": "plan",
+      "effect": "positive",
+      "title": "Least Cost Power Development Pathway (2024-2043)",
+      "segments": [
+        "utility"
+      ],
+      "sources": [
+        "cpdke"
+      ],
+      "status": "active",
+      "detail": "Long-term electricity sector planning framework that forecasts electricity demand and determines least-cost expansion of generation, transmission, and distribution capacity."
+    },
+    {
       "date": "2024-01-01",
       "precision": "year",
       "kind": "law",
@@ -183,6 +214,15 @@
       "accessed": "2026-11-28",
       "kind": "secondary",
       "published": "2023-09-06"
+    },
+    {
+      "id": "cpdke",
+      "title": "Climate Policy Database 2025, Kenya",
+      "publisher": "Climate Policy Database (NewClimate Institute)",
+      "url": "https://doi.org/10.5281/zenodo.7774109",
+      "accessed": "2026-11-28",
+      "kind": "secondary",
+      "published": "2026-04-23"
     }
   ],
   "gaps": "KPLC's payment record, the auction timetable and C&I buying routes were not covered by the sources reviewed."

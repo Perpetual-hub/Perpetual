@@ -1,0 +1,193 @@
+{
+  "country": "GH",
+  "status": "reviewed",
+  "basis": "desk",
+  "lastReviewed": "2026-11-28",
+  "reviewer": "Perpetual",
+  "summary": "Ghana reopened licences for private renewable generation in 2023 and is co developing up to 1.5 GW of solar for industry, but long payment delays to power producers remain a concern.",
+  "segments": {
+    "utility": {
+      "ratings": {
+        "access": {
+          "rating": "mixed",
+          "sources": [
+            "enn_gh",
+            "tgghen"
+          ],
+          "confidence": "medium",
+          "reason": "The government is co developing up to 1.5 GW of solar with storage and aggregating industrial demand for offtake, rather than running regular auctions."
+        },
+        "terms": {
+          "rating": "not_rated",
+          "sources": []
+        },
+        "buyer": {
+          "rating": "unsupportive",
+          "sources": [
+            "tgghen"
+          ],
+          "confidence": "medium",
+          "reason": "Long delays in payments to power producers are a significant concern, as subsidies are paid from the national budget."
+        },
+        "ownership": {
+          "rating": "supportive",
+          "sources": [
+            "tgghin",
+            "tgghtr"
+          ],
+          "confidence": "medium",
+          "reason": "Investment laws protect against expropriation and guarantee profit transfer, though companies report corruption in dealing with state bodies."
+        },
+        "build": {
+          "rating": "not_rated",
+          "sources": []
+        },
+        "stability": {
+          "rating": "not_rated",
+          "sources": []
+        }
+      },
+      "direction": {
+        "value": "stable",
+        "reason": "First review, no rating change yet.",
+        "sources": []
+      }
+    },
+    "ci": {
+      "ratings": {
+        "access": {
+          "rating": "supportive",
+          "sources": [
+            "tgghen"
+          ],
+          "confidence": "medium",
+          "reason": "In April 2023 Ghana lifted its 2020 moratorium on wholesale supply licences for renewable embedded generation, so companies can again build for private use."
+        },
+        "terms": {
+          "rating": "not_rated",
+          "sources": []
+        },
+        "buyer": {
+          "rating": "not_rated",
+          "sources": []
+        },
+        "ownership": {
+          "rating": "supportive",
+          "sources": [
+            "tgghin",
+            "tgghtr"
+          ],
+          "confidence": "medium",
+          "reason": "The same investment protections apply."
+        },
+        "build": {
+          "rating": "not_rated",
+          "sources": []
+        },
+        "stability": {
+          "rating": "not_rated",
+          "sources": []
+        }
+      },
+      "direction": {
+        "value": "stable",
+        "reason": "First review, no rating change yet.",
+        "sources": []
+      }
+    }
+  },
+  "redFlags": [],
+  "events": [
+    {
+      "date": "2026-04-10",
+      "precision": "day",
+      "kind": "plan",
+      "effect": "positive",
+      "status": "active",
+      "title": "Joint development agreement for up to 1.5 GW of solar with storage for industrial parks",
+      "segments": [
+        "utility"
+      ],
+      "sources": [
+        "enn_gh"
+      ]
+    },
+    {
+      "date": "2026-03-01",
+      "precision": "month",
+      "kind": "plan",
+      "effect": "positive",
+      "status": "announced",
+      "title": "Ghana starts procuring 200 MW of battery storage",
+      "segments": [
+        "utility"
+      ],
+      "sources": [
+        "sq_gh"
+      ]
+    },
+    {
+      "date": "2023-04-01",
+      "precision": "month",
+      "kind": "other",
+      "effect": "positive",
+      "status": "active",
+      "title": "Ghana lifts its moratorium on wholesale supply licences for renewable embedded generation",
+      "segments": [
+        "ci"
+      ],
+      "sources": [
+        "tgghen"
+      ]
+    }
+  ],
+  "log": [],
+  "sources": [
+    {
+      "id": "tgghen",
+      "title": "Ghana Country Commercial Guide, energy and renewables",
+      "publisher": "US International Trade Administration",
+      "url": "https://www.trade.gov/country-commercial-guides/ghana-energy-and-renewables",
+      "accessed": "2026-11-28",
+      "kind": "secondary",
+      "published": "2025-08-15"
+    },
+    {
+      "id": "tgghin",
+      "title": "Ghana Country Commercial Guide, investment climate statement",
+      "publisher": "US International Trade Administration",
+      "url": "https://www.trade.gov/country-commercial-guides/ghana-investment-climate-statement",
+      "accessed": "2026-11-28",
+      "kind": "secondary",
+      "published": "2025-01-06"
+    },
+    {
+      "id": "tgghtr",
+      "title": "Ghana Country Commercial Guide, trade financing",
+      "publisher": "US International Trade Administration",
+      "url": "https://www.trade.gov/country-commercial-guides/ghana-trade-financing",
+      "accessed": "2026-11-28",
+      "kind": "secondary",
+      "published": "2025-08-06"
+    },
+    {
+      "id": "enn_gh",
+      "title": "Ghana starts building the first 100MW of a 1.5GW solar programme for industry",
+      "publisher": "Energy News Network",
+      "url": "https://energy-news-network.com/industry-news/ghana-starts-building-the-first-100mw-of-a-1-5gw-solar-programme-for-industry/",
+      "accessed": "2026-11-28",
+      "kind": "secondary",
+      "published": "2026-08-02"
+    },
+    {
+      "id": "sq_gh",
+      "title": "Ghana moves ahead with 200 MW battery storage plan to strengthen power grid",
+      "publisher": "SolarQuarter",
+      "url": "https://solarquarter.com/2026/03/24/ghana-moves-ahead-with-200-mw-battery-storage-plan-to-strengthen-power-grid/",
+      "accessed": "2026-11-28",
+      "kind": "secondary",
+      "published": "2026-03-24"
+    }
+  ],
+  "gaps": "Contract terms, grid connection times and how often rules change were not covered by the sources read."
+}

@@ -7,7 +7,6 @@ import { HeroStats, PageHero } from "@/components/ui/PageHero";
 import { DATA_AS_OF, countryStats } from "@/lib/data";
 import { SECTION_PHOTOS } from "@/lib/hero-photos";
 import { getExplorerMarkets, getReviewRows } from "@/lib/policy-review/data";
-import { windowStart } from "@/lib/window";
 
 export const metadata: Metadata = {
   title: "Policy Review",
@@ -19,10 +18,7 @@ export default function PolicyPage() {
   const rows = getReviewRows();
   const ready = (s: "utility" | "ci") => rows.filter((r) => r.segments[s].verdict === "ready").length;
   const flagged = rows.filter((r) => r.activeFlags > 0).length;
-  const total = countryStats.all().length;
   const markets = getExplorerMarkets((iso) => countryStats.regionOf(iso));
-  const first = +windowStart(new Date(DATA_AS_OF)).slice(0, 4) + 1;
-  const years = Array.from({ length: +DATA_AS_OF.slice(0, 4) - first + 1 }, (_, i) => first + i);
 
   return (
     <>
@@ -62,11 +58,8 @@ export default function PolicyPage() {
             Every reviewed market with its current ratings, recent momentum and what is coming next. Open a market to see its policy timeline.
           </p>
           <Suspense fallback={<div className="skeleton h-96 rounded-[14px]" />}>
-            <PolicyExplorer markets={markets} today={DATA_AS_OF} years={years} />
+            <PolicyExplorer markets={markets} today={DATA_AS_OF} />
           </Suspense>
-          <p className="mt-6 max-w-3xl text-sm text-soft">
-            {rows.length} of {total} countries and territories reviewed so far. Changes follow the same five-year window as deals, and announced or planned measures stay visible until they take effect. Every change links to the report or official document it came from.
-          </p>
         </section>
 
         <section aria-labelledby="method-h" className="grid gap-8 border-t border-line pt-12 lg:grid-cols-[minmax(0,1.2fr)_minmax(0,1fr)] lg:items-end">

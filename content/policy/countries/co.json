@@ -124,6 +124,36 @@
         "tgcoen"
       ],
       "expected": "2030-12-31"
+    },
+    {
+      "date": "2022-01-01",
+      "precision": "year",
+      "kind": "plan",
+      "effect": "mixed",
+      "title": "Renewable energy target reaches its end date",
+      "segments": [
+        "utility"
+      ],
+      "sources": [
+        "cpdco"
+      ],
+      "status": "expired",
+      "detail": "Target announced by Colombia's Mines and Energy minister in July 3rd, 2019 to reach 1500 MW of installed capacity for Solar and Wind combined by 2022, from a current 50 MW. According to the CAT, this would equal a 9% of total electricity supply."
+    },
+    {
+      "date": "2022-01-01",
+      "precision": "year",
+      "kind": "other",
+      "effect": "positive",
+      "title": "Resolution 40715/2019, Wholesale Energy Market with RES",
+      "segments": [
+        "utility"
+      ],
+      "sources": [
+        "cpdco"
+      ],
+      "status": "active",
+      "detail": "To reach a more eco-friendly energy matrix, the Ministry of Mines and Energy approved resolution 40715 that stipulates that, as of 2023, at least 10% of electricity purchases of wholesalers of the Wholesale Energy Market destined to serve end users must come."
     }
   ],
   "log": [],
@@ -164,6 +194,15 @@
       "published": "2026-07-29",
       "language": "Spanish",
       "originalTitle": "Gobierno cierra histórica subasta de energías limpias y deja cerca de 7 gigavatios listos para garantizar el abastecimiento eléctrico de la próxima década"
+    },
+    {
+      "id": "cpdco",
+      "title": "Climate Policy Database 2025, Colombia",
+      "publisher": "Climate Policy Database (NewClimate Institute)",
+      "url": "https://doi.org/10.5281/zenodo.7774109",
+      "accessed": "2026-11-28",
+      "kind": "secondary",
+      "published": "2026-04-23"
     }
   ],
   "gaps": "Contract terms, buyer credit, connection times and corporate buying rules were not covered by the sources reviewed."

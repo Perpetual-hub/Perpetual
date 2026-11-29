@@ -139,6 +139,22 @@
       "sources": [
         "tg_pl_10h"
       ]
+    },
+    {
+      "date": "2022-01-01",
+      "precision": "year",
+      "kind": "plan",
+      "effect": "positive",
+      "title": "National Recovery Plan, green energy and efficiency",
+      "segments": [
+        "utility",
+        "ci"
+      ],
+      "sources": [
+        "cpdpl"
+      ],
+      "status": "active",
+      "detail": "The Polish National Recovery Plan (KPO) lays out steps to boost socioeconomic toughness, invest in renewable energy and energy conservation, safeguard the nation's digital transition, and promote green and intelligent mobility."
     }
   ],
   "log": [],
@@ -186,6 +202,15 @@
       "accessed": "2026-11-28",
       "kind": "secondary",
       "published": "2023-04-18"
+    },
+    {
+      "id": "cpdpl",
+      "title": "Climate Policy Database 2025, Poland",
+      "publisher": "Climate Policy Database (NewClimate Institute)",
+      "url": "https://doi.org/10.5281/zenodo.7774109",
+      "accessed": "2026-11-28",
+      "kind": "secondary",
+      "published": "2026-04-23"
     }
   ],
   "gaps": "Corporate PPA practice, grid connection and onshore wind siting rules were not covered by the sources reviewed, so C&I is not reviewed."

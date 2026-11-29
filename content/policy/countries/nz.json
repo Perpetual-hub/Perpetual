@@ -126,11 +126,11 @@
   "redFlags": [],
   "events": [
     {
-      "date": "2024-12-01",
+      "date": "2026-01-01",
       "precision": "month",
-      "kind": "law",
+      "kind": "plan",
       "effect": "positive",
-      "title": "Fast-track Approvals Act gives quicker consents to significant projects",
+      "title": "Updated national policy statement for renewable generation and networks",
       "segments": [
         "utility",
         "ci"
@@ -154,11 +154,11 @@
       ]
     },
     {
-      "date": "2026-01-01",
+      "date": "2024-12-01",
       "precision": "month",
-      "kind": "plan",
+      "kind": "law",
       "effect": "positive",
-      "title": "Updated national policy statement for renewable generation and networks",
+      "title": "Fast-track Approvals Act gives quicker consents to significant projects",
       "segments": [
         "utility",
         "ci"
@@ -166,6 +166,37 @@
       "sources": [
         "l5nz"
       ]
+    },
+    {
+      "date": "2024-01-01",
+      "precision": "year",
+      "kind": "plan",
+      "effect": "positive",
+      "title": "Energy Strategy",
+      "segments": [
+        "utility",
+        "ci"
+      ],
+      "sources": [
+        "cpdnz"
+      ],
+      "status": "active",
+      "detail": "In 2024, the government put forward the New Zealand Energy Strategy. It aims to meet the challenges of rising electricity demand and a higher share of variable renewable energy sources."
+    },
+    {
+      "date": "2023-01-01",
+      "precision": "year",
+      "kind": "other",
+      "effect": "positive",
+      "title": "Community Renewable Energy Fund",
+      "segments": [
+        "ci"
+      ],
+      "sources": [
+        "cpdnz"
+      ],
+      "status": "active",
+      "detail": "This program provides funding of up to $46 million for community-based renewable energy projects."
     }
   ],
   "log": [],
@@ -186,6 +217,15 @@
       "url": "https://www.trade.gov/country-commercial-guides/new-zealand-trade-financing",
       "accessed": "2026-11-28",
       "kind": "secondary"
+    },
+    {
+      "id": "cpdnz",
+      "title": "Climate Policy Database 2025, New Zealand",
+      "publisher": "Climate Policy Database (NewClimate Institute)",
+      "url": "https://doi.org/10.5281/zenodo.7774109",
+      "accessed": "2026-11-28",
+      "kind": "secondary",
+      "published": "2026-04-23"
     }
   ],
   "gaps": "Grid connection times and curtailment were not covered by the sources reviewed."

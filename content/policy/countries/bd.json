@@ -1,0 +1,210 @@
+{
+  "country": "BD",
+  "status": "reviewed",
+  "basis": "desk",
+  "lastReviewed": "2026-11-28",
+  "reviewer": "Perpetual",
+  "summary": "Private producers supply about half of Bangladesh's power and the state runs frequent solar tenders, but renewables are still under 5% of generation and the new targets sit in a draft policy.",
+  "segments": {
+    "utility": {
+      "ratings": {
+        "access": {
+          "rating": "supportive",
+          "sources": [
+            "tgbdpo",
+            "mer_bd"
+          ],
+          "confidence": "medium",
+          "reason": "Private power producers supply about half of installed capacity, and the power board runs repeated solar tenders, including 1.78 GW across 19 sites in January 2025."
+        },
+        "terms": {
+          "rating": "not_rated",
+          "sources": []
+        },
+        "buyer": {
+          "rating": "not_rated",
+          "sources": []
+        },
+        "ownership": {
+          "rating": "mixed",
+          "sources": [
+            "tgbdpo"
+          ],
+          "confidence": "low",
+          "reason": "The government encourages foreign investment in power through IPP arrangements and joint ventures, but the sources read do not cover profit transfer."
+        },
+        "build": {
+          "rating": "not_rated",
+          "sources": []
+        },
+        "stability": {
+          "rating": "mixed",
+          "sources": [
+            "tgbdpo",
+            "sq_bd2"
+          ],
+          "confidence": "low",
+          "reason": "Targets of 20% renewable power by 2030 and 30% by 2041 are in a draft policy, and IEEFA judged the 3,000 MW rooftop target for 2025 unrealistic."
+        }
+      },
+      "direction": {
+        "value": "stable",
+        "reason": "First review, no rating change yet.",
+        "sources": []
+      }
+    },
+    "ci": {
+      "ratings": {
+        "access": {
+          "rating": "supportive",
+          "sources": [
+            "sq_bd1"
+          ],
+          "confidence": "medium",
+          "reason": "A national rooftop programme lets private developers own rooftop systems and sell the power to the power board under a third party opex model."
+        },
+        "terms": {
+          "rating": "not_rated",
+          "sources": []
+        },
+        "buyer": {
+          "rating": "not_rated",
+          "sources": []
+        },
+        "ownership": {
+          "rating": "mixed",
+          "sources": [
+            "tgbdpo"
+          ],
+          "confidence": "low",
+          "reason": "As for utility-scale, profit transfer was not covered by the sources read."
+        },
+        "build": {
+          "rating": "not_rated",
+          "sources": []
+        },
+        "stability": {
+          "rating": "mixed",
+          "sources": [
+            "sq_bd2"
+          ],
+          "confidence": "low",
+          "reason": "The rooftop target was set with a short deadline that IEEFA judged unrealistic."
+        }
+      },
+      "direction": {
+        "value": "stable",
+        "reason": "First review, no rating change yet.",
+        "sources": []
+      }
+    }
+  },
+  "redFlags": [],
+  "events": [
+    {
+      "date": "2026-09-04",
+      "precision": "day",
+      "kind": "tariff",
+      "effect": "positive",
+      "status": "active",
+      "title": "Bangladesh announces an incentive for rooftop solar with storage",
+      "segments": [
+        "ci"
+      ],
+      "sources": [
+        "mer_bd3"
+      ]
+    },
+    {
+      "date": "2025-10-21",
+      "precision": "day",
+      "kind": "auction",
+      "effect": "positive",
+      "status": "active",
+      "title": "Power board tenders rooftop solar at 17 sites under the National Rooftop Solar Program 2025",
+      "segments": [
+        "ci"
+      ],
+      "sources": [
+        "sq_bd1"
+      ]
+    },
+    {
+      "date": "2025-08-01",
+      "precision": "month",
+      "kind": "plan",
+      "effect": "positive",
+      "status": "active",
+      "title": "Government sets a 3,000 MW rooftop solar target for December 2025",
+      "segments": [
+        "ci"
+      ],
+      "sources": [
+        "sq_bd2"
+      ]
+    },
+    {
+      "date": "2025-01-01",
+      "precision": "month",
+      "kind": "auction",
+      "effect": "positive",
+      "status": "active",
+      "title": "Bangladesh tenders 1.78 GW of solar at 19 locations",
+      "segments": [
+        "utility"
+      ],
+      "sources": [
+        "mer_bd"
+      ]
+    }
+  ],
+  "log": [],
+  "sources": [
+    {
+      "id": "tgbdpo",
+      "title": "Bangladesh Country Commercial Guide, power and energy",
+      "publisher": "US International Trade Administration",
+      "url": "https://www.trade.gov/country-commercial-guides/bangladesh-power-and-energy",
+      "accessed": "2026-11-28",
+      "kind": "secondary",
+      "published": "2026-03-19"
+    },
+    {
+      "id": "mer_bd",
+      "title": "Bangladesh tenders 1.78 GW solar projects at 19 locations",
+      "publisher": "Mercom",
+      "url": "https://www.mercomindia.com/bangladesh-tenders-1-78-gw-solar-projects-at-19-locations/",
+      "accessed": "2026-11-28",
+      "kind": "secondary",
+      "published": "2025-01-31"
+    },
+    {
+      "id": "sq_bd1",
+      "title": "Bangladesh issues major rooftop solar tender under national opex model",
+      "publisher": "SolarQuarter",
+      "url": "https://solarquarter.com/2025/10/27/bangladesh-issues-major-rooftop-solar-tender-under-national-opex-model/",
+      "accessed": "2026-11-28",
+      "kind": "secondary",
+      "published": "2025-10-27"
+    },
+    {
+      "id": "sq_bd2",
+      "title": "Rooftop solar target in Bangladesh faces delays due to limited capacity and strict deadlines",
+      "publisher": "SolarQuarter",
+      "url": "https://solarquarter.com/2025/08/18/rooftop-solar-target-in-bangladesh-faces-delays-due-to-limited-capacity-and-strict-deadlines/",
+      "accessed": "2026-11-28",
+      "kind": "secondary",
+      "published": "2025-08-18"
+    },
+    {
+      "id": "mer_bd3",
+      "title": "Bangladesh announces incentive for rooftop solar plus storage projects",
+      "publisher": "Mercom",
+      "url": "https://www.mercomindia.com/bangladesh-announces-incentive-for-rooftop-solar-plus-storage-projects/",
+      "accessed": "2026-11-28",
+      "kind": "secondary",
+      "published": "2026-09-04"
+    }
+  ],
+  "gaps": "Contract terms, the power board's payment record, currency rules and grid connection times were not covered by the sources read."
+}

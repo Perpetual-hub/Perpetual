@@ -137,7 +137,7 @@
       "sources": [
         "trib_ph_gea5"
       ],
-      "status": "planned",
+      "status": "upcoming",
       "expected": "2026-12-01",
       "detail": "GEA-5 offers 3,300 MW of fixed-bottom offshore wind for delivery between 2028 and 2030. It was suspended for two months in 2026 to address permitting and readiness."
     },
@@ -154,7 +154,7 @@
       "sources": [
         "sq_ph_erc"
       ],
-      "status": "consultation",
+      "status": "proposed",
       "detail": "The Energy Regulatory Commission examined proposals on storage, cost adjustments and retail competition at its open meeting on 12 November 2026."
     },
     {
@@ -208,6 +208,21 @@
       "sources": [
         "sq_ph_gea"
       ]
+    },
+    {
+      "date": "2025-01-01",
+      "precision": "year",
+      "kind": "plan",
+      "effect": "positive",
+      "title": "Power Development Plan (2023-2050)",
+      "segments": [
+        "utility"
+      ],
+      "sources": [
+        "cpdph"
+      ],
+      "status": "active",
+      "detail": "The Power Development Plan (PDP) 2023–2050 is the Philippines’ comprehensive roadmap for transforming its electric power sector."
     },
     {
       "date": "2022-11-15",
@@ -410,6 +425,15 @@
       "accessed": "2026-11-28",
       "kind": "secondary",
       "published": "2026-11-12"
+    },
+    {
+      "id": "cpdph",
+      "title": "Climate Policy Database 2025, Philippines",
+      "publisher": "Climate Policy Database (NewClimate Institute)",
+      "url": "https://doi.org/10.5281/zenodo.7774109",
+      "accessed": "2026-11-28",
+      "kind": "secondary",
+      "published": "2026-04-23"
     }
   ],
   "gaps": "Payment record of distribution utilities, curtailment compensation and C&I contract enforcement were not established from public sources."

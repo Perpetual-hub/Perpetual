@@ -1,13 +1,15 @@
 "use client";
 
-import { ArrowDown, ArrowUp, ChevronDown, ExternalLink, Minus, Search } from "lucide-react";
+import { ArrowDown, ArrowDownRight, ArrowRight, ArrowUp, ArrowUpRight, ChevronDown, ExternalLink, Minus, Search } from "lucide-react";
 import Link from "next/link";
 import { useMemo, useState } from "react";
 import {
   type ExplorerEvent,
   type ExplorerMarket,
+  ENDED,
   KIND_LABEL,
   SCOPE_LABEL,
+  STATUS_HELP,
   STATUS_LABEL,
   isPipeline,
   momentumLabel,
@@ -45,12 +47,25 @@ export function EffectChip({ effect }: { effect: ExplorerEvent["effect"] }) {
   );
 }
 
-export function StatusChip({ status, pipeline }: { status: ExplorerEvent["status"]; pipeline: boolean }) {
-  if (status === "repealed") return <span className="rounded-[5px] bg-[#edf1f6] px-2 py-1 text-[13px] font-medium text-[#56667c] line-through">{STATUS_LABEL[status]}</span>;
-  if (!pipeline) return <span className="rounded-[5px] bg-[#0b1f3a] px-2 py-1 text-[13px] font-medium text-white">{STATUS_LABEL[status]}</span>;
+const STATUS_STYLE: Record<ExplorerEvent["status"], string> = {
+  active: "border border-[#1f9d55]/40 bg-[#e8f6ee] text-[#14683a]",
+  upcoming: "border border-dashed border-[#0b5cad] bg-white text-[#0b5cad]",
+  announced: "border border-dashed border-[#0b5cad]/60 bg-white text-[#2f6fb3]",
+  proposed: "border border-dashed border-[#9a5a2b] bg-white text-[#8a4b1f]",
+  suspended: "border border-line bg-[#edf1f6] text-[#56667c]",
+  expired: "border border-line bg-[#edf1f6] text-[#56667c]",
+  repealed: "border border-line bg-[#edf1f6] text-[#56667c] line-through",
+};
+
+/** Status as shown: an adopted measure that takes effect later reads as Upcoming. */
+export function shownStatus(e: Pick<ExplorerEvent, "status" | "expected" | "date">, today: string): ExplorerEvent["status"] {
+  return e.status === "active" && ((e.expected ?? "") > today || e.date > today) ? "upcoming" : e.status;
+}
+
+export function StatusChip({ status }: { status: ExplorerEvent["status"] }) {
   return (
-    <span className="rounded-[5px] border border-dashed border-[#0b5cad] bg-white px-2 py-[3px] text-[13px] font-medium text-[#0b5cad]">
-      {status === "in_force" ? "Coming" : STATUS_LABEL[status]}
+    <span title={STATUS_HELP[status]} className={`rounded-[5px] px-2 py-[3px] text-[13px] font-medium ${STATUS_STYLE[status]}`}>
+      {STATUS_LABEL[status]}
     </span>
   );
 }
@@ -59,7 +74,7 @@ function ScopeChip({ scope }: { scope: ExplorerEvent["scope"] }) {
   return <span className="rounded-[5px] border border-line bg-white px-2 py-[3px] text-[13px] text-ink">{scope === "both" ? "Utility-Scale and C&I" : SCOPE_LABEL[scope]}</span>;
 }
 
-/** Pipeline order: measures with a due date, soonest first, then the rest by most recent announcement. */
+/** Upcoming order: measures with a due date, soonest first, then the rest by most recent announcement. */
 export function pipelineOrder(today: string) {
   return (a: ExplorerEvent, b: ExplorerEvent) => {
     const da = a.expected && a.expected > today ? a.expected : null;
@@ -93,7 +108,7 @@ export function EventCard({ e, today, country }: { e: ExplorerEvent; today: stri
       </div>
       <div className="min-w-0">
         <div className="flex flex-wrap items-center gap-1.5">
-          <StatusChip status={e.status} pipeline={pipe} />
+          <StatusChip status={shownStatus(e, today)} />
           <EffectChip effect={e.effect} />
           <ScopeChip scope={e.scope} />
           <span className="ml-1 text-[13px] text-muted">{KIND_LABEL[e.kind] ?? "Measure"}</span>
@@ -128,7 +143,7 @@ export function CountryTimeline({ events, today }: { events: ExplorerEvent[]; to
       {pipeline.length > 0 && (
         <section>
           <h4 className="mb-3 flex items-center gap-3 font-display text-xl font-light text-[#0b1f3a]">
-            Pipeline
+            Upcoming
             <span className="rounded-full border border-dashed border-[#0b5cad] px-2.5 py-0.5 font-sans text-[13px] font-medium text-[#0b5cad]">{pipeline.length}</span>
           </h4>
           <div className="space-y-3">
@@ -156,32 +171,13 @@ export function CountryTimeline({ events, today }: { events: ExplorerEvent[]; to
 
 /* ---------- Small pieces for the market list ---------- */
 
-function Momentum({ m }: { m: ExplorerMarket["momentum"] }) {
+export function Momentum({ m }: { m: ExplorerMarket["momentum"] }) {
   const { label } = momentumLabel(m);
-  const style = { Positive: { c: "#167a41", I: ArrowUp }, Negative: { c: "#a8261c", I: ArrowDown }, Mixed: { c: "#9a6100", I: Minus }, Quiet: { c: "#56667c", I: Minus } }[label];
+  const st = { Improving: { c: "#1f9d55", I: ArrowUpRight }, Stable: { c: "#56667c", I: ArrowRight }, Worsening: { c: "#d63c2f", I: ArrowDownRight } }[label];
   return (
-    <span className="inline-flex flex-col">
-      <span className="inline-flex items-center gap-1 text-sm font-semibold" style={{ color: style.c }}>
-        <style.I className="size-4" strokeWidth={2.5} aria-hidden />
-        {label}
-      </span>
-      <span className="tabular text-xs text-muted">
-        {m.positive} up, {m.negative} down{m.mixed ? `, ${m.mixed} mixed` : ""}
-      </span>
-    </span>
-  );
-}
-
-/** Five small squares, one per year, coloured by the net effect of that year's changes. */
-function YearStrip({ events, years, today }: { events: ExplorerEvent[]; years: number[]; today: string }) {
-  return (
-    <span className="mt-1.5 flex gap-1" aria-hidden>
-      {years.map((y) => {
-        const es = events.filter((e) => +e.date.slice(0, 4) === y && !isPipeline(e, today));
-        const net = es.filter((e) => e.effect === "positive").length - es.filter((e) => e.effect === "negative").length;
-        const bg = !es.length ? "#e9eef4" : net > 0 ? GREEN : net < 0 ? RED : AMBER;
-        return <span key={y} title={`${y}`} className="size-2.5 rounded-[2px]" style={{ background: bg }} />;
-      })}
+    <span className="inline-flex items-center gap-1.5 text-[15px] font-medium" style={{ color: st.c }}>
+      <st.I className="size-5" strokeWidth={2} aria-hidden />
+      {label}
     </span>
   );
 }
@@ -211,14 +207,14 @@ function Segmented<T extends string>({ value, onChange, options, label }: { valu
 
 type View = "markets" | "changes" | "pipeline";
 
-export function PolicyExplorer({ markets, today, years }: { markets: ExplorerMarket[]; today: string; years: number[] }) {
+export function PolicyExplorer({ markets, today }: { markets: ExplorerMarket[]; today: string }) {
   const [view, setView] = useState<View>("markets");
   const [q, setQ] = useState("");
   const [region, setRegion] = useState("all");
   const [scope, setScope] = useState<"all" | "utility" | "ci">("all");
   const [effect, setEffect] = useState<"all" | ExplorerEvent["effect"]>("all");
-  const [status, setStatus] = useState<"all" | "in_force" | "pipeline">("all");
-  const [sort, setSort] = useState<"latest" | "name" | "momentum" | "pipeline">("latest");
+  const [status, setStatus] = useState<"all" | "active" | "pipeline">("all");
+  const [sort, setSort] = useState<"latest" | "name" | "momentum" | "pipeline">("name");
   const [open, setOpen] = useState<Set<string>>(new Set());
   const [limit, setLimit] = useState(30);
   const regions = useMemo(() => [...new Set(markets.map((m) => m.region).filter(Boolean) as string[])].sort(), [markets]);
@@ -226,7 +222,7 @@ export function PolicyExplorer({ markets, today, years }: { markets: ExplorerMar
   const keepEvent = (e: ExplorerEvent) =>
     (scope === "all" || e.scope === scope || e.scope === "both") &&
     (effect === "all" || e.effect === effect) &&
-    (status === "all" || (status === "pipeline" ? isPipeline(e, today) : !isPipeline(e, today) && e.status !== "repealed"));
+    (status === "all" || (status === "pipeline" ? isPipeline(e, today) : !isPipeline(e, today) && !ENDED.includes(e.status)));
 
   const filtered = useMemo(() => {
     const needle = q.trim().toLowerCase();
@@ -270,7 +266,7 @@ export function PolicyExplorer({ markets, today, years }: { markets: ExplorerMar
             [
               ["markets", "Markets"],
               ["changes", "All Changes"],
-              ["pipeline", "Pipeline"],
+              ["pipeline", "Upcoming"],
             ] as [View, string][]
           ).map(([v, l]) => (
             <button
@@ -311,10 +307,10 @@ export function PolicyExplorer({ markets, today, years }: { markets: ExplorerMar
         </select>
         {view === "markets" ? (
           <select aria-label="Sort" value={sort} onChange={(e) => setSort(e.target.value as typeof sort)} className={selectCls}>
+            <option value="name">A to Z</option>
             <option value="latest">Latest update first</option>
-            <option value="name">Name</option>
             <option value="momentum">Strongest momentum</option>
-            <option value="pipeline">Most in pipeline</option>
+            <option value="pipeline">Most upcoming</option>
           </select>
         ) : (
           <span />
@@ -322,20 +318,20 @@ export function PolicyExplorer({ markets, today, years }: { markets: ExplorerMar
         <div className="flex flex-wrap gap-3 md:col-span-4">
           <Segmented label="Scope" value={scope} onChange={setScope} options={[["all", "All Scopes"], ["utility", "Utility-Scale"], ["ci", "C&I"]]} />
           {view !== "pipeline" && (
-            <Segmented label="Status" value={status} onChange={setStatus} options={[["all", "All Statuses"], ["in_force", "In Force"], ["pipeline", "Pipeline"]]} />
+            <Segmented label="Status" value={status} onChange={setStatus} options={[["all", "All Statuses"], ["active", "Active"], ["pipeline", "Upcoming"]]} />
           )}
         </div>
       </div>
 
       {view === "markets" ? (
         <div className="mt-6">
-          <div className="hidden grid-cols-[minmax(0,1.3fr)_7.5rem_7.5rem_9rem_minmax(0,2fr)_6rem_2rem] gap-4 px-4 pb-2 text-[13px] font-semibold text-ink lg:grid">
+          <div className="hidden grid-cols-[minmax(0,1.3fr)_7.5rem_7.5rem_8.5rem_minmax(0,2fr)_7rem_2rem] gap-4 px-4 pb-2 text-[13px] font-semibold text-ink lg:grid">
             <span>Market</span>
             <span>Utility-Scale</span>
             <span>C&I</span>
             <span>Momentum</span>
             <span>Latest Update</span>
-            <span>Pipeline</span>
+            <span>Upcoming</span>
             <span />
           </div>
           <ul className="space-y-2">
@@ -347,7 +343,7 @@ export function PolicyExplorer({ markets, today, years }: { markets: ExplorerMar
                     type="button"
                     aria-expanded={isOpen}
                     onClick={() => toggle(m.iso2)}
-                    className="grid w-full grid-cols-2 gap-x-4 gap-y-3 px-4 py-4 text-left hover:bg-[#f7f9fc] lg:grid-cols-[minmax(0,1.3fr)_7.5rem_7.5rem_9rem_minmax(0,2fr)_6rem_2rem] lg:items-center"
+                    className="grid w-full grid-cols-2 gap-x-4 gap-y-3 px-4 py-4 text-left hover:bg-[#f7f9fc] lg:grid-cols-[minmax(0,1.3fr)_7.5rem_7.5rem_8.5rem_minmax(0,2fr)_7rem_2rem] lg:items-center"
                   >
                     <span className="col-span-2 flex items-center gap-2.5 lg:col-span-1">
                       <span aria-hidden className="text-lg">
@@ -368,7 +364,6 @@ export function PolicyExplorer({ markets, today, years }: { markets: ExplorerMar
                     </span>
                     <span className="flex flex-col">
                       <Momentum m={m.momentum} />
-                      <YearStrip events={m.events} years={years} today={today} />
                     </span>
                     <span className="col-span-2 min-w-0 lg:col-span-1">
                       {m.latest ? (
@@ -382,9 +377,9 @@ export function PolicyExplorer({ markets, today, years }: { markets: ExplorerMar
                     </span>
                     <span>
                       {m.pipe > 0 ? (
-                        <span className="inline-flex items-center rounded-full border border-dashed border-[#0b5cad] px-2.5 py-0.5 text-[13px] font-medium text-[#0b5cad]">{m.pipe} coming</span>
+                        <span className="inline-flex items-center rounded-full border border-dashed border-[#0b5cad] px-2.5 py-0.5 text-[13px] font-medium text-[#0b5cad]">{m.pipe} upcoming</span>
                       ) : (
-                        <span className="text-[13px] text-muted">No pipeline</span>
+                        <span className="text-[13px] text-muted">None</span>
                       )}
                     </span>
                     <ChevronDown className={`hidden size-5 text-muted transition-transform lg:block ${isOpen ? "rotate-180" : ""}`} aria-hidden />
@@ -409,7 +404,7 @@ export function PolicyExplorer({ markets, today, years }: { markets: ExplorerMar
         <div className="mt-6 space-y-3">
           {view === "pipeline" && (
             <p className="text-[15px] text-soft">
-              Measures announced, planned, in draft or under consultation, and adopted measures that take effect later. Those with a due date come first, soonest at the top. Dashed cards are not yet in force.
+              Measures that are upcoming, announced or proposed. Those with a due date come first, soonest at the top. Dashed cards are not yet in effect.
             </p>
           )}
           {feed.slice(0, limit).map(({ e, m }, i) => (

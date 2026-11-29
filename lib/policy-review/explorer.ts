@@ -1,7 +1,7 @@
 // Shared types and helpers for the policy explorer. Safe to import on the client.
 import type { SegmentId, Verdict } from "./types";
 
-export type EventStatus = "in_force" | "announced" | "planned" | "consultation" | "draft" | "repealed";
+export type EventStatus = "active" | "upcoming" | "announced" | "proposed" | "suspended" | "expired" | "repealed";
 export type Effect = "positive" | "negative" | "mixed";
 export type Scope = "utility" | "ci" | "both";
 
@@ -33,13 +33,27 @@ export interface ExplorerMarket {
 }
 
 export const STATUS_LABEL: Record<EventStatus, string> = {
-  in_force: "In Force",
+  active: "Active",
+  upcoming: "Upcoming",
   announced: "Announced",
-  planned: "Planned",
-  consultation: "Under Consultation",
-  draft: "Draft",
+  proposed: "Proposed",
+  suspended: "Suspended",
+  expired: "Expired",
   repealed: "Repealed",
 };
+
+export const STATUS_HELP: Record<EventStatus, string> = {
+  active: "Currently in effect",
+  upcoming: "Officially adopted but not yet in effect",
+  announced: "Publicly announced but not yet formally adopted",
+  proposed: "Under development or consultation",
+  suspended: "Temporarily inactive",
+  expired: "Reached the end of its validity",
+  repealed: "Formally revoked or withdrawn",
+};
+
+/** Statuses that no longer apply. */
+export const ENDED: EventStatus[] = ["suspended", "expired", "repealed"];
 
 export const SCOPE_LABEL: Record<Scope, string> = { utility: "Utility-Scale", ci: "C&I", both: "Both" };
 
@@ -56,16 +70,19 @@ export const KIND_LABEL: Record<string, string> = {
   other: "Measure",
 };
 
-/** Not yet in force, or due to take effect after today: shown in the Pipeline. */
+/** Not yet in effect, or due to take effect after today: shown under Upcoming. */
 export function isPipeline(e: Pick<ExplorerEvent, "status" | "expected" | "date">, today: string): boolean {
-  if (e.status === "repealed") return false;
-  return e.status !== "in_force" || (e.expected ?? "") > today || e.date > today;
+  if (ENDED.includes(e.status)) return false;
+  return e.status !== "active" || (e.expected ?? "") > today || e.date > today;
 }
 
-export function momentumLabel(m: ExplorerMarket["momentum"]): { label: "Positive" | "Negative" | "Mixed" | "Quiet"; net: number } {
+/**
+ * Momentum from the active changes of the last 24 months. Improving when positive changes outnumber
+ * negative ones at least two to one, Worsening the other way round, otherwise Stable.
+ */
+export function momentumLabel(m: ExplorerMarket["momentum"]): { label: "Improving" | "Stable" | "Worsening"; net: number } {
   const net = m.positive - m.negative;
-  if (m.positive + m.negative + m.mixed === 0) return { label: "Quiet", net };
-  if (net >= 1 && m.positive >= m.negative * 2) return { label: "Positive", net };
-  if (net <= -1 && m.negative >= m.positive * 2) return { label: "Negative", net };
-  return { label: "Mixed", net };
+  if (net >= 1 && m.positive >= m.negative * 2) return { label: "Improving", net };
+  if (net <= -1 && m.negative >= m.positive * 2) return { label: "Worsening", net };
+  return { label: "Stable", net };
 }

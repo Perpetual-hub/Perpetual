@@ -108,6 +108,22 @@
   "redFlags": [],
   "events": [
     {
+      "date": "2024-01-01",
+      "precision": "year",
+      "kind": "law",
+      "effect": "positive",
+      "title": "Federal Act on a Secure Electricity Supply with Renewable Energies",
+      "segments": [
+        "utility",
+        "ci"
+      ],
+      "sources": [
+        "cpdch"
+      ],
+      "status": "active",
+      "detail": "The Federal Act on a Secure Electricity Supply from Renewable Energy Sources aims to rapidly expand renewable energy production, reduce energy import dependence, and achieve carbon neutrality by 2050."
+    },
+    {
       "date": "2023-06-01",
       "precision": "month",
       "kind": "law",
@@ -154,6 +170,15 @@
       "accessed": "2026-11-28",
       "kind": "secondary",
       "published": "2024-02-22"
+    },
+    {
+      "id": "cpdch",
+      "title": "Climate Policy Database 2025, Switzerland",
+      "publisher": "Climate Policy Database (NewClimate Institute)",
+      "url": "https://doi.org/10.5281/zenodo.7774109",
+      "accessed": "2026-11-28",
+      "kind": "secondary",
+      "published": "2026-04-23"
     }
   ],
   "gaps": "Foreign ownership rules and transfer of profits were not covered by the sources reviewed, so the ownership gate is not rated."

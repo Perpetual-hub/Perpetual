@@ -1,0 +1,148 @@
+{
+  "country": "RS",
+  "status": "reviewed",
+  "basis": "desk",
+  "lastReviewed": "2026-11-28",
+  "reviewer": "Perpetual",
+  "summary": "Serbia now buys wind and solar through auctions with 15 year contracts for difference and targets 45% renewable power by 2030, though coal still makes about 60% of its electricity.",
+  "segments": {
+    "utility": {
+      "ratings": {
+        "access": {
+          "rating": "supportive",
+          "sources": [
+            "sq_rs"
+          ],
+          "confidence": "medium",
+          "reason": "Serbia runs renewable auctions with 15 year contracts for difference. The second round in late 2024 offered 300 MW of wind and 124.8 MW of solar."
+        },
+        "terms": {
+          "rating": "supportive",
+          "sources": [
+            "sq_rs"
+          ],
+          "confidence": "medium",
+          "reason": "Contracts for difference give 15 years of stable revenue, with caps of 79 euros per MWh for wind and 72 for solar."
+        },
+        "buyer": {
+          "rating": "not_rated",
+          "sources": []
+        },
+        "ownership": {
+          "rating": "supportive",
+          "sources": [
+            "tgrstr"
+          ],
+          "confidence": "medium",
+          "reason": "There are no limits on paying for imports and companies may hold foreign currency accounts, though export proceeds must come home within 60 days."
+        },
+        "build": {
+          "rating": "not_rated",
+          "sources": []
+        },
+        "stability": {
+          "rating": "supportive",
+          "sources": [
+            "tgrsst"
+          ],
+          "confidence": "medium",
+          "reason": "Targets of 45% renewable power by 2030 and 73% by 2040 are set in the national energy and climate plan."
+        }
+      },
+      "direction": {
+        "value": "stable",
+        "reason": "First review, no rating change yet.",
+        "sources": []
+      }
+    },
+    "ci": {
+      "ratings": {
+        "access": {
+          "rating": "not_rated",
+          "sources": []
+        },
+        "terms": {
+          "rating": "not_rated",
+          "sources": []
+        },
+        "buyer": {
+          "rating": "not_rated",
+          "sources": []
+        },
+        "ownership": {
+          "rating": "supportive",
+          "sources": [
+            "tgrstr"
+          ],
+          "confidence": "medium",
+          "reason": "The same currency rules apply."
+        },
+        "build": {
+          "rating": "not_rated",
+          "sources": []
+        },
+        "stability": {
+          "rating": "supportive",
+          "sources": [
+            "tgrsst"
+          ],
+          "confidence": "medium",
+          "reason": "The same targets apply."
+        }
+      },
+      "direction": {
+        "value": "stable",
+        "reason": "First review, no rating change yet.",
+        "sources": []
+      }
+    }
+  },
+  "redFlags": [],
+  "events": [
+    {
+      "date": "2024-11-01",
+      "precision": "month",
+      "kind": "auction",
+      "effect": "positive",
+      "status": "active",
+      "title": "Second renewable auction offers 300 MW of wind and 124.8 MW of solar under 15 year contracts for difference",
+      "segments": [
+        "utility"
+      ],
+      "sources": [
+        "sq_rs"
+      ]
+    }
+  ],
+  "log": [],
+  "sources": [
+    {
+      "id": "tgrsst",
+      "title": "Serbia Country Commercial Guide, strategic technologies and energy",
+      "publisher": "US International Trade Administration",
+      "url": "https://www.trade.gov/country-commercial-guides/serbia-strategic-technologies-energy",
+      "accessed": "2026-11-28",
+      "kind": "secondary",
+      "published": "2026-01-14"
+    },
+    {
+      "id": "tgrstr",
+      "title": "Serbia Country Commercial Guide, trade financing",
+      "publisher": "US International Trade Administration",
+      "url": "https://www.trade.gov/country-commercial-guides/serbia-trade-financing",
+      "accessed": "2026-11-28",
+      "kind": "secondary",
+      "published": "2026-01-14"
+    },
+    {
+      "id": "sq_rs",
+      "title": "Serbia launches second renewable energy auction with EBRD backing to boost green power",
+      "publisher": "SolarQuarter",
+      "url": "https://solarquarter.com/2024/11/28/serbia-launches-second-renewable-energy-auction-with-ebrd-backing-to-boost-green-power/",
+      "accessed": "2026-11-28",
+      "kind": "secondary",
+      "published": "2024-11-28"
+    }
+  ],
+  "gaps": "The state utility's payment record, grid connection times and C&I buying routes were not covered by the sources read."
+}

@@ -135,7 +135,7 @@
       "sources": [
         "nrfkr"
       ],
-      "status": "draft"
+      "status": "proposed"
     },
     {
       "date": "2025-12-01",
@@ -149,7 +149,7 @@
       "sources": [
         "eb_kr_site"
       ],
-      "status": "draft",
+      "status": "proposed",
       "detail": "The government would pre-select offshore wind zones after screening fisheries, safety, ecology and security, then tender them."
     },
     {
@@ -164,6 +164,21 @@
       "sources": [
         "nrfkr"
       ]
+    },
+    {
+      "date": "2025-01-01",
+      "precision": "year",
+      "kind": "plan",
+      "effect": "positive",
+      "title": "11th Basic Energy Plan for Electricity Supply and Demand",
+      "segments": [
+        "utility"
+      ],
+      "sources": [
+        "cpdkr"
+      ],
+      "status": "active",
+      "detail": "This policy document outlines plans for the development of the Republic of Korea's power sector until 2038. It plans to reach 21.7% of renewables by 2030, and 33% by 2038."
     },
     {
       "date": "2024-08-01",
@@ -190,6 +205,21 @@
       "sources": [
         "eb_kr_sue"
       ]
+    },
+    {
+      "date": "2023-01-01",
+      "precision": "year",
+      "kind": "plan",
+      "effect": "positive",
+      "title": "10th Basic Energy Plan for Electricity Supply and Demand",
+      "segments": [
+        "utility"
+      ],
+      "sources": [
+        "cpdkr"
+      ],
+      "status": "expired",
+      "detail": "This policy document outlines plans for the development of the Republic of Korea's power sector until 2036. It plans to reach 21.6% of renewables by 2030, and 31% by 2036."
     },
     {
       "date": "2022-01-01",
@@ -275,6 +305,15 @@
       "accessed": "2026-11-28",
       "kind": "secondary",
       "published": "2026-10-12"
+    },
+    {
+      "id": "cpdkr",
+      "title": "Climate Policy Database 2025, Republic of Korea",
+      "publisher": "Climate Policy Database (NewClimate Institute)",
+      "url": "https://doi.org/10.5281/zenodo.7774109",
+      "accessed": "2026-11-28",
+      "kind": "secondary",
+      "published": "2026-04-23"
     }
   ],
   "gaps": "Foreign ownership rules for generation, KEPCO payment practice and curtailment compensation were not confirmed, so the ownership gate is not rated."

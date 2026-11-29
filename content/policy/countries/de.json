@@ -128,7 +128,7 @@
       "sources": [
         "bt_de_eeg27"
       ],
-      "status": "draft",
+      "status": "proposed",
       "expected": "2027-01-01",
       "detail": "The government bill in parliament scraps the fixed feed-in tariff for new plants, makes direct marketing compulsory, adds a clawback of extra revenue and resets tender volumes for 2027 to 2032."
     },
@@ -145,6 +145,21 @@
       "sources": [
         "ss_de_sp1"
       ]
+    },
+    {
+      "date": "2024-01-01",
+      "precision": "year",
+      "kind": "plan",
+      "effect": "mixed",
+      "title": "Power Plant Strategy",
+      "segments": [
+        "utility"
+      ],
+      "sources": [
+        "cpdde"
+      ],
+      "status": "active",
+      "detail": "The German government agreed on key elements of the Kraftwerksstrategie (power plant strategy) on February 5, 2024, focusing on the construction of up to 10 gigawatts of hydrogen-ready natural gas power plants by 2030 to support the transition to clean energy."
     },
     {
       "date": "2023-07-01",
@@ -171,6 +186,68 @@
       "sources": [
         "cmsde"
       ]
+    },
+    {
+      "date": "2023-01-01",
+      "precision": "year",
+      "kind": "plan",
+      "effect": "positive",
+      "title": "Photovoltaic Strategy",
+      "segments": [
+        "utility",
+        "ci"
+      ],
+      "sources": [
+        "cpdde"
+      ],
+      "status": "active",
+      "detail": "The Photovoltaic Strategy aims to achieve a renewable electricity quota of 80% and an installed solar capacity of 215 GW by 2030."
+    },
+    {
+      "date": "2023-01-01",
+      "precision": "year",
+      "kind": "law",
+      "effect": "positive",
+      "title": "Law to speed up renewables in urban planning",
+      "segments": [
+        "utility",
+        "ci"
+      ],
+      "sources": [
+        "cpdde"
+      ],
+      "status": "active",
+      "detail": "Amendments on the regulatory framework for PVs and wind turbines in municipalities and urban areas"
+    },
+    {
+      "date": "2023-01-01",
+      "precision": "year",
+      "kind": "decree",
+      "effect": "positive",
+      "title": "Third ordinance under the Offshore Wind Energy Act",
+      "segments": [
+        "utility"
+      ],
+      "sources": [
+        "cpdde"
+      ],
+      "status": "active",
+      "detail": "Law on promotion of wind tourbines at offshore regions"
+    },
+    {
+      "date": "2023-01-01",
+      "precision": "year",
+      "kind": "law",
+      "effect": "positive",
+      "title": "Law amending the Regional Planning Act and other regulations",
+      "segments": [
+        "utility"
+      ],
+      "sources": [
+        "cpdde"
+      ],
+      "status": "active",
+      "detail": "Regulations for installing solar panels and wind turbines in populated areas, as well as broad plans for the regional planning of renewable energy sources."
     },
     {
       "date": "2022-07-01",
@@ -212,6 +289,22 @@
       "sources": [
         "cmsde"
       ]
+    },
+    {
+      "date": "2022-01-01",
+      "precision": "year",
+      "kind": "law",
+      "effect": "positive",
+      "title": "Package for the future, Expansion of renewable energies",
+      "segments": [
+        "utility",
+        "ci"
+      ],
+      "sources": [
+        "cpdde"
+      ],
+      "status": "active",
+      "detail": "Package for the Future is intended to assist Germany in becoming ready for upcoming difficulties including increasing digitalization and climate change."
     }
   ],
   "log": [],
@@ -291,6 +384,15 @@
       "published": "2026-09-10",
       "language": "German",
       "originalTitle": "Gesetzentwurf zum EEG 2027"
+    },
+    {
+      "id": "cpdde",
+      "title": "Climate Policy Database 2025, Germany",
+      "publisher": "Climate Policy Database (NewClimate Institute)",
+      "url": "https://doi.org/10.5281/zenodo.7774109",
+      "accessed": "2026-11-28",
+      "kind": "secondary",
+      "published": "2026-04-23"
     }
   ],
   "gaps": "Buyer credit, curtailment compensation and C&I contract terms were not covered by the sources reviewed."

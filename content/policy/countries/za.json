@@ -143,9 +143,41 @@
       "sources": [
         "tg_za_irp"
       ],
-      "status": "in_force",
+      "status": "active",
       "expected": "2039-12-31",
       "detail": "By 2030 the plan adds about 11.3 GW of solar and 7.3 GW of wind. By 2039 it envisages 25 GW of utility solar, 16 GW of distributed generation and 34 GW of onshore wind."
+    },
+    {
+      "date": "2024-01-01",
+      "precision": "year",
+      "kind": "plan",
+      "effect": "positive",
+      "title": "South Africa Renewable Energy Masterplan (SAREM)",
+      "segments": [
+        "utility",
+        "ci"
+      ],
+      "sources": [
+        "cpdza"
+      ],
+      "status": "proposed",
+      "detail": "In July 2023, a draft version of the South African Renewable Energy Masterplan (SAREM) was made available to the public. The plan outlines a vision, objectives, and an action plan for South Africa to enter the growing renewable energy market."
+    },
+    {
+      "date": "2024-01-01",
+      "precision": "year",
+      "kind": "law",
+      "effect": "positive",
+      "title": "Electricity Regulation Amendment Act",
+      "segments": [
+        "utility",
+        "ci"
+      ],
+      "sources": [
+        "cpdza"
+      ],
+      "status": "active",
+      "detail": "Legislative reform to modernise South Africa’s electricity market and support its competitiveness and diversification."
     },
     {
       "date": "2023-08-01",
@@ -186,6 +218,37 @@
       "sources": [
         "cmsza"
       ]
+    },
+    {
+      "date": "2023-01-01",
+      "precision": "year",
+      "kind": "tax",
+      "effect": "positive",
+      "title": "Renewable energy tax incentive for 2023 to 2025",
+      "segments": [
+        "utility",
+        "ci"
+      ],
+      "sources": [
+        "cpdza"
+      ],
+      "status": "active",
+      "detail": "From 2023 to 2025, South African companies benefit from an income tax reduction for their investments in renewable energy installations."
+    },
+    {
+      "date": "2023-01-01",
+      "precision": "year",
+      "kind": "plan",
+      "effect": "positive",
+      "title": "Just Energy Transition Implementation Plan (JET-IP) 2023-2027",
+      "segments": [
+        "utility"
+      ],
+      "sources": [
+        "cpdza"
+      ],
+      "status": "active",
+      "detail": "National framework guiding South Africa’s transition towards a low-carbon economy in line with its climate targets."
     },
     {
       "date": "2022-04-01",
@@ -274,6 +337,15 @@
       "accessed": "2026-11-28",
       "kind": "secondary",
       "published": "2026-02-26"
+    },
+    {
+      "id": "cpdza",
+      "title": "Climate Policy Database 2025, South Africa",
+      "publisher": "Climate Policy Database (NewClimate Institute)",
+      "url": "https://doi.org/10.5281/zenodo.7774109",
+      "accessed": "2026-11-28",
+      "kind": "secondary",
+      "published": "2026-04-23"
     }
   ],
   "gaps": "Exchange control rules and foreign ownership requirements were not covered by the sources reviewed, so the ownership gate is not rated. Eskom's payment record was not covered."

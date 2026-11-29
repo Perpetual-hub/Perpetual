@@ -132,9 +132,24 @@
       "sources": [
         "fa_gb_ar8"
       ],
-      "status": "planned",
+      "status": "upcoming",
       "expected": "2027-02-17",
       "detail": "Applications ran from 20 July to 7 August 2026. Sealed bids fall between October and December 2026, and results reach applicants between late November 2026 and mid February 2027."
+    },
+    {
+      "date": "2026-01-01",
+      "precision": "year",
+      "kind": "plan",
+      "effect": "positive",
+      "title": "Local Power Plan",
+      "segments": [
+        "ci"
+      ],
+      "sources": [
+        "cpdgb"
+      ],
+      "status": "active",
+      "detail": "The Local Power Plan sets out how to grow local and community-owned clean energy across the UK. The government has pledged to provide up to GBP 1 billion of funding and additional non-monetary support, together with Great British Energy."
     },
     {
       "date": "2025-01-01",
@@ -149,6 +164,38 @@
       "sources": [
         "l5gb"
       ]
+    },
+    {
+      "date": "2025-01-01",
+      "precision": "year",
+      "kind": "plan",
+      "effect": "positive",
+      "title": "Solar Roadmap",
+      "segments": [
+        "utility",
+        "ci"
+      ],
+      "sources": [
+        "cpdgb"
+      ],
+      "status": "active",
+      "detail": "The Solar Roadmap outlines more than 70 measures to accelerate solar deployment, in order to reach the targets set out in the Clean Power 2030 Action Plan, i.e. 45-47 GW of operational solar capacity by 2030."
+    },
+    {
+      "date": "2025-01-01",
+      "precision": "year",
+      "kind": "law",
+      "effect": "positive",
+      "title": "Great British Energy Act",
+      "segments": [
+        "utility",
+        "ci"
+      ],
+      "sources": [
+        "cpdgb"
+      ],
+      "status": "active",
+      "detail": "The Great British Energy Act 2025 supports the set up of Great British Energy, a publicly-owned and operationally independent company that focuses on clean energy deployment."
     },
     {
       "date": "2024-10-01",
@@ -177,6 +224,22 @@
       ]
     },
     {
+      "date": "2024-01-01",
+      "precision": "year",
+      "kind": "plan",
+      "effect": "positive",
+      "title": "Clean Power 2030 Action Plan",
+      "segments": [
+        "utility",
+        "ci"
+      ],
+      "sources": [
+        "cpdgb"
+      ],
+      "status": "active",
+      "detail": "The UK government unveiled the Clean Power 2030 Action Plan on December 13, 2024, aiming to generate at least 95% of Great Britain's electricity from clean sources by 2030, with targets including 43-50 GW of offshore wind, 27-29 GW of onshore wind, and 45-47."
+    },
+    {
       "date": "2023-01-01",
       "precision": "year",
       "kind": "law",
@@ -203,6 +266,37 @@
       "sources": [
         "cmsgb"
       ]
+    },
+    {
+      "date": "2023-01-01",
+      "precision": "year",
+      "kind": "plan",
+      "effect": "positive",
+      "title": "Offshore Wind Net Zero Investment Roadmap",
+      "segments": [
+        "utility"
+      ],
+      "sources": [
+        "cpdgb"
+      ],
+      "status": "active",
+      "detail": "The Offshore Wind Net Zero Investment Roadmap sets targets aiming to deploy up to 50GW of offshore wind energy by 2030, with an additional capacity of up to 5GW in floating offshore wind."
+    },
+    {
+      "date": "2022-01-01",
+      "precision": "year",
+      "kind": "plan",
+      "effect": "positive",
+      "title": "British Energy Security Strategy",
+      "segments": [
+        "utility",
+        "ci"
+      ],
+      "sources": [
+        "cpdgb"
+      ],
+      "status": "active",
+      "detail": "This strategy sets out the UK's plan to increase energy independence, which includes increasing energy efficiency, reducing demand, increasing renewable power generation and increasing domestic production of oil and gas."
     }
   ],
   "log": [],
@@ -260,6 +354,15 @@
       "accessed": "2026-11-28",
       "kind": "secondary",
       "published": "2026-06-19"
+    },
+    {
+      "id": "cpdgb",
+      "title": "Climate Policy Database 2025, United Kingdom",
+      "publisher": "Climate Policy Database (NewClimate Institute)",
+      "url": "https://doi.org/10.5281/zenodo.7774109",
+      "accessed": "2026-11-28",
+      "kind": "secondary",
+      "published": "2026-04-23"
     }
   ],
   "gaps": "Contract length, curtailment compensation and C&I contract terms were not covered by the sources reviewed. Connection queue times were not quantified."
