@@ -157,7 +157,9 @@
       ],
       "sources": [
         "tgnoof"
-      ]
+      ],
+      "status": "announced",
+      "expected": "2040-12-31"
     }
   ],
   "log": [],

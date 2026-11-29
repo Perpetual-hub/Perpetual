@@ -168,7 +168,23 @@
       ],
       "sources": [
         "in_rebid"
-      ]
+      ],
+      "status": "announced"
+    },
+    {
+      "date": "2025-09-01",
+      "precision": "month",
+      "kind": "other",
+      "effect": "positive",
+      "title": "Virtual PPA framework for corporate buyers close to finalisation",
+      "segments": [
+        "ci"
+      ],
+      "sources": [
+        "in_rebid"
+      ],
+      "status": "draft",
+      "detail": "Virtual PPAs would let companies underwrite projects and receive renewable energy certificates without taking physical delivery of power."
     },
     {
       "date": "2024-09-01",
@@ -221,7 +237,8 @@
       ],
       "sources": [
         "et_in_h2"
-      ]
+      ],
+      "expected": "2030-12-31"
     }
   ],
   "log": [],

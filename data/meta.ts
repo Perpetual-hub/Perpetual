@@ -1,10 +1,19 @@
 // Dataset metadata. Bump DATA_VERSION and add a changelog entry whenever /data changes.
-export const DATA_VERSION = "2026.11.8";
+export const DATA_VERSION = "2026.11.9";
 
 /** The date the dataset was last compiled. "Last 30 days" style stats are measured from here. */
-export const DATA_AS_OF = "2026-11-28";
+export const DATA_AS_OF = "2026-11-29";
 
 export const changelog: { version: string; date: string; changes: string[] }[] = [
+  {
+    version: "2026.11.9",
+    date: "2026-11-29",
+    changes: [
+      "The Policy page is now a policy explorer. Each market shows its current ratings, momentum over 24 months, its latest update and its pipeline, with an expandable timeline.",
+      "Every policy change now has a status (In Force, Announced, Planned, Under Consultation, Draft or Repealed), an effect and a scope. Targets carry the year they are due.",
+      "Pipeline items added from sources read in full, including Germany's EEG 2027 bill, the UK's Allocation Round 8, South Africa's IRP 2025 and the Philippines' offshore wind auction.",
+    ],
+  },
   {
     version: "2026.11.8",
     date: "2026-11-28",

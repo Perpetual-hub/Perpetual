@@ -109,7 +109,9 @@
       ],
       "sources": [
         "sq_kw_road"
-      ]
+      ],
+      "status": "announced",
+      "expected": "2028-12-31"
     }
   ],
   "log": [],

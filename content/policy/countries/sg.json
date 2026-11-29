@@ -135,7 +135,9 @@
       ],
       "sources": [
         "sq_sg_4gw"
-      ]
+      ],
+      "status": "announced",
+      "expected": "2035-12-31"
     },
     {
       "date": "2026-10-26",
@@ -175,7 +177,8 @@
       ],
       "sources": [
         "emasolar"
-      ]
+      ],
+      "expected": "2030-12-31"
     },
     {
       "date": "2025-01-01",

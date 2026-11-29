@@ -116,6 +116,23 @@
   "redFlags": [],
   "events": [
     {
+      "date": "2026-09-01",
+      "precision": "month",
+      "kind": "law",
+      "effect": "mixed",
+      "title": "EEG 2027 bill would end fixed feed-in tariffs for new plants and require direct marketing",
+      "segments": [
+        "utility",
+        "ci"
+      ],
+      "sources": [
+        "bt_de_eeg27"
+      ],
+      "status": "draft",
+      "expected": "2027-01-01",
+      "detail": "The government bill in parliament scraps the fixed feed-in tariff for new plants, makes direct marketing compulsory, adds a clawback of extra revenue and resets tender volumes for 2027 to 2032."
+    },
+    {
       "date": "2024-04-26",
       "precision": "day",
       "kind": "law",
@@ -167,7 +184,8 @@
       ],
       "sources": [
         "et_de_80"
-      ]
+      ],
+      "expected": "2030-12-31"
     },
     {
       "date": "2022-07-01",
@@ -262,6 +280,17 @@
       "published": "2024-04-26",
       "language": "German",
       "originalTitle": "Bundestag verabschiedet Solarpaket I"
+    },
+    {
+      "id": "bt_de_eeg27",
+      "title": "Gesetzentwurf EEG 2027 (Draft Renewable Energy Sources Act 2027), hib 701/2026",
+      "publisher": "German Bundestag",
+      "url": "https://www.bundestag.de/1211152",
+      "accessed": "2026-11-28",
+      "kind": "primary",
+      "published": "2026-09-10",
+      "language": "German",
+      "originalTitle": "Gesetzentwurf zum EEG 2027"
     }
   ],
   "gaps": "Buyer credit, curtailment compensation and C&I contract terms were not covered by the sources reviewed."

@@ -17,7 +17,10 @@ const reviews: CountryReview[] = readdirSync(DIR)
   .map((f) => countryReview.parse(JSON.parse(readFileSync(join(DIR, f), "utf8"))))
   .filter((c) => c.status === "reviewed" || (c.status === "draft" && showDrafts))
   // Same rolling five-year window as the deals. Scheduled future events are kept.
-  .map((c) => ({ ...c, events: c.events.filter((e) => e.date >= windowStart(new Date(DATA_AS_OF))) }));
+  .map((c) => ({
+    ...c,
+    events: c.events.filter((e) => e.date >= windowStart(new Date(DATA_AS_OF)) || (e.expected ?? "") > DATA_AS_OF),
+  }));
 const byIso = new Map(reviews.map((c) => [c.country, c]));
 
 export function getReview(iso2: string): CountryReview | undefined {
@@ -102,21 +105,60 @@ export function getLatestEvents(n = 10): PolicyEvent[] {
         url: c.sources.find((s) => s.id === e.sources[0])?.url,
       })),
     )
+    .filter((e) => e.date <= DATA_AS_OF)
     .sort((a, b) => b.date.localeCompare(a.date))
     .slice(0, n);
 }
 
-/** Every dated event across reviewed countries, for the overview timeline. */
-export function getAllEvents() {
-  return reviews.flatMap((c) =>
-    c.events.map((e) => ({
-      date: e.date,
-      precision: e.precision,
-      effect: e.effect,
-      title: e.title,
-      segments: e.segments,
-      refs: e.sources.map((id, i) => ({ n: i + 1, url: c.sources.find((s) => s.id === id)?.url ?? "" })),
-      country: { name: countryName(c.country), href: `/policy/${c.country.toLowerCase()}` },
-    })),
-  );
+
+import type { ExplorerEvent, ExplorerMarket } from "./explorer";
+import { isPipeline } from "./explorer";
+
+const monthsAgo = (n: number) => {
+  const d = new Date(DATA_AS_OF + "T00:00:00Z");
+  d.setUTCMonth(d.getUTCMonth() - n);
+  return d.toISOString().slice(0, 10);
+};
+
+/** Everything the policy explorer needs: one row per reviewed market with its dated policy events. */
+export function getExplorerMarkets(regionOf: (iso: string) => string | undefined): ExplorerMarket[] {
+  const since = monthsAgo(24);
+  return getReviewRows().map((r) => {
+    const c = byIso.get(r.iso2)!;
+    const events: ExplorerEvent[] = c.events
+      .map((e) => ({
+        date: e.date,
+        precision: e.precision,
+        kind: e.kind,
+        effect: e.effect,
+        status: e.status,
+        title: e.title,
+        detail: e.detail,
+        expected: e.expected,
+        scope: e.segments.length > 1 ? ("both" as const) : e.segments[0] === "ci" ? ("ci" as const) : ("utility" as const),
+        sources: e.sources
+          .map((id) => c.sources.find((x) => x.id === id))
+          .filter((x) => x !== undefined)
+          .map((x) => ({ publisher: x.publisher, title: x.title, url: x.url, language: x.language })),
+      }))
+      .sort((a, b) => b.date.localeCompare(a.date));
+    const recent = events.filter((e) => !isPipeline(e, DATA_AS_OF) && e.date >= since);
+    const latest = events.find((e) => e.date <= DATA_AS_OF && !isPipeline(e, DATA_AS_OF));
+    return {
+      iso2: r.iso2,
+      name: r.name,
+      region: regionOf(r.iso2),
+      utility: r.segments.utility.verdict,
+      ci: r.segments.ci.verdict,
+      direction: { utility: r.segments.utility.direction, ci: r.segments.ci.direction },
+      activeFlags: r.activeFlags,
+      momentum: {
+        positive: recent.filter((e) => e.effect === "positive").length,
+        negative: recent.filter((e) => e.effect === "negative").length,
+        mixed: recent.filter((e) => e.effect === "mixed").length,
+      },
+      latest: latest ? { date: latest.date, precision: latest.precision, title: latest.title } : undefined,
+      events,
+    };
+  });
 }

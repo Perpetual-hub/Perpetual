@@ -92,7 +92,9 @@
       ],
       "sources": [
         "sq_qa_2035"
-      ]
+      ],
+      "status": "announced",
+      "expected": "2035-12-31"
     }
   ],
   "log": [],

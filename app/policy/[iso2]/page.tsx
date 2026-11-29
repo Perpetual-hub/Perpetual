@@ -4,7 +4,7 @@ import { notFound } from "next/navigation";
 import { Suspense } from "react";
 import { FreshnessBadge } from "@/components/policy-review/Badges";
 import { ChangeLog, QuestionGrid, RedFlagList, SourceList, VerdictCards, sourceNumbers } from "@/components/policy-review/Sections";
-import { PolicyTimeline } from "@/components/policy-review/PolicyTimeline";
+import { CountryTimeline } from "@/components/policy-review/PolicyExplorer";
 import { Pill } from "@/components/home/Landing";
 import { DetailSkeleton } from "@/components/ui/DetailSkeleton";
 import { DATA_AS_OF, getAllCountryCodes } from "@/lib/data";
@@ -14,7 +14,7 @@ import { VERDICT_STYLE } from "@/lib/policy-review/cells";
 import type { ReactNode } from "react";
 import { HERO_PHOTOS, type HeroPhoto } from "@/lib/hero-photos";
 import { TECH_PHOTOS } from "@/lib/tech-photos";
-import { getReview } from "@/lib/policy-review/data";
+import { getExplorerMarkets, getReview } from "@/lib/policy-review/data";
 import { freshness, segmentVerdict } from "@/lib/policy-review/verdict";
 import { VERDICT_LABEL } from "@/lib/policy-review/cells";
 
@@ -201,20 +201,10 @@ async function Content({ params }: { params: PageProps<"/policy/[iso2]">["params
 
         <section aria-labelledby="timeline-h">
           <h2 id="timeline-h" className="font-display text-[2rem] leading-tight font-light tracking-[-0.03em] text-[#0b1f3a]">
-            How Policy Has Moved
+            Policy Timeline and Pipeline
           </h2>
-          <p className="mt-2 mb-8 max-w-2xl text-[15px] text-soft">Dated laws, decrees, auctions and tariff decisions, and whether each helped or hurt investors.</p>
-          <PolicyTimeline
-            currentYear={+DATA_AS_OF.slice(0, 4)}
-            events={c.events.map((e) => ({
-              date: e.date,
-              precision: e.precision,
-              effect: e.effect,
-              title: e.title,
-              segments: e.segments,
-              refs: e.sources.map((id) => ({ n: num.get(id) ?? 0, url: c.sources.find((x) => x.id === id)?.url ?? "" })),
-            }))}
-          />
+          <p className="mt-2 mb-8 max-w-2xl text-[15px] text-soft">Measures in the pipeline first, then dated changes year by year, each with its status, effect, scope and source.</p>
+          <CountryTimeline events={getExplorerMarkets(() => undefined).find((m) => m.iso2 === iso)?.events ?? []} today={DATA_AS_OF} />
         </section>
 
         <section aria-labelledby="flags-h">

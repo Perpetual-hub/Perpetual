@@ -126,6 +126,38 @@
   "redFlags": [],
   "events": [
     {
+      "date": "2026-12-01",
+      "precision": "day",
+      "kind": "auction",
+      "effect": "positive",
+      "title": "Fifth Green Energy Auction for 3,300 MW of offshore wind set for 1 December 2026",
+      "segments": [
+        "utility"
+      ],
+      "sources": [
+        "trib_ph_gea5"
+      ],
+      "status": "planned",
+      "expected": "2026-12-01",
+      "detail": "GEA-5 offers 3,300 MW of fixed-bottom offshore wind for delivery between 2028 and 2030. It was suspended for two months in 2026 to address permitting and readiness."
+    },
+    {
+      "date": "2026-11-12",
+      "precision": "day",
+      "kind": "tariff",
+      "effect": "positive",
+      "title": "Regulator reviews storage rules and a five-year retail competition roadmap",
+      "segments": [
+        "ci",
+        "utility"
+      ],
+      "sources": [
+        "sq_ph_erc"
+      ],
+      "status": "consultation",
+      "detail": "The Energy Regulatory Commission examined proposals on storage, cost adjustments and retail competition at its open meeting on 12 November 2026."
+    },
+    {
       "date": "2026-08-01",
       "precision": "month",
       "kind": "tariff",
@@ -202,7 +234,9 @@
       ],
       "sources": [
         "ap_ph_osw"
-      ]
+      ],
+      "status": "announced",
+      "expected": "2050-12-31"
     }
   ],
   "log": [],
@@ -358,6 +392,24 @@
       "accessed": "2026-11-28",
       "kind": "secondary",
       "published": "2025-02-14"
+    },
+    {
+      "id": "trib_ph_gea5",
+      "title": "DOE targets December offshore wind auction",
+      "publisher": "Daily Tribune",
+      "url": "https://tribune.net.ph/2026/07/28/doe-targets-december-offshore-wind-auction",
+      "accessed": "2026-11-28",
+      "kind": "secondary",
+      "published": "2026-07-28"
+    },
+    {
+      "id": "sq_ph_erc",
+      "title": "ERC reviews electricity billing reforms, energy storage rules and five-year retail competition roadmap",
+      "publisher": "SolarQuarter",
+      "url": "https://solarquarter.com/2026/11/12/erc-reviews-electricity-billing-reforms-energy-storage-rules-and-five-year-retail-competition-roadmap-in-the-philippines/",
+      "accessed": "2026-11-28",
+      "kind": "secondary",
+      "published": "2026-11-12"
     }
   ],
   "gaps": "Payment record of distribution utilities, curtailment compensation and C&I contract enforcement were not established from public sources."

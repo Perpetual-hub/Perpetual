@@ -121,6 +121,22 @@
   "redFlags": [],
   "events": [
     {
+      "date": "2026-07-20",
+      "precision": "day",
+      "kind": "auction",
+      "effect": "positive",
+      "title": "Contract for Difference Allocation Round 8 opens, with results due between late 2026 and February 2027",
+      "segments": [
+        "utility"
+      ],
+      "sources": [
+        "fa_gb_ar8"
+      ],
+      "status": "planned",
+      "expected": "2027-02-17",
+      "detail": "Applications ran from 20 July to 7 August 2026. Sealed bids fall between October and December 2026, and results reach applicants between late November 2026 and mid February 2027."
+    },
+    {
       "date": "2025-01-01",
       "precision": "year",
       "kind": "law",
@@ -235,6 +251,15 @@
       "accessed": "2026-11-28",
       "kind": "secondary",
       "published": "2024-10-11"
+    },
+    {
+      "id": "fa_gb_ar8",
+      "title": "Contracts for Difference Allocation Round 8, the changes to be aware of",
+      "publisher": "Foot Anstey",
+      "url": "https://www.footanstey.com/our-insights/articles-news/contracts-for-difference-allocation-round-8-the-changes-to-be-aware-of/",
+      "accessed": "2026-11-28",
+      "kind": "secondary",
+      "published": "2026-06-19"
     }
   ],
   "gaps": "Contract length, curtailment compensation and C&I contract terms were not covered by the sources reviewed. Connection queue times were not quantified."

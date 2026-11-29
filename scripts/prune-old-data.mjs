@@ -37,7 +37,8 @@ let oldEvents = 0;
 for (const f of readdirSync("content/policy/countries").filter((x) => x.endsWith(".json"))) {
   const path = `content/policy/countries/${f}`;
   const c = JSON.parse(readFileSync(path, "utf8"));
-  const kept = c.events.filter((e) => e.date >= cutoff);
+  const today = new Date().toISOString().slice(0, 10);
+  const kept = c.events.filter((e) => e.date >= cutoff || (e.expected ?? "") > today);
   if (kept.length === c.events.length) continue;
   oldEvents += c.events.length - kept.length;
   if (!dry) writeFileSync(path, JSON.stringify({ ...c, events: kept }, null, 2) + "\n");

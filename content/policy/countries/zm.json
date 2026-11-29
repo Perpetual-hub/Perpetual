@@ -118,7 +118,9 @@
       ],
       "sources": [
         "sq_zm_10gw"
-      ]
+      ],
+      "status": "announced",
+      "expected": "2031-12-31"
     }
   ],
   "log": [],

@@ -1,12 +1,13 @@
 import type { Metadata } from "next";
 import { Suspense } from "react";
 import { Pill } from "@/components/home/Landing";
-import { ReviewTable } from "@/components/policy-review/PolicyOverview";
+import { PolicyExplorer } from "@/components/policy-review/PolicyExplorer";
+import { SummaryCards } from "@/components/policy-review/SummaryCards";
 import { HeroStats, PageHero } from "@/components/ui/PageHero";
 import { DATA_AS_OF, countryStats } from "@/lib/data";
 import { SECTION_PHOTOS } from "@/lib/hero-photos";
-import { getAllEvents, getReview, getReviewRows } from "@/lib/policy-review/data";
-import { PolicyTimeline } from "@/components/policy-review/PolicyTimeline";
+import { getExplorerMarkets, getReviewRows } from "@/lib/policy-review/data";
+import { windowStart } from "@/lib/window";
 
 export const metadata: Metadata = {
   title: "Policy Review",
@@ -19,6 +20,9 @@ export default function PolicyPage() {
   const ready = (s: "utility" | "ci") => rows.filter((r) => r.segments[s].verdict === "ready").length;
   const flagged = rows.filter((r) => r.activeFlags > 0).length;
   const total = countryStats.all().length;
+  const markets = getExplorerMarkets((iso) => countryStats.regionOf(iso));
+  const first = +windowStart(new Date(DATA_AS_OF)).slice(0, 4) + 1;
+  const years = Array.from({ length: +DATA_AS_OF.slice(0, 4) - first + 1 }, (_, i) => first + i);
 
   return (
     <>
@@ -43,41 +47,26 @@ export default function PolicyPage() {
 
 
       <div className="container-page space-y-20 py-16 md:py-24">
-        <section aria-labelledby="table-h">
-          <h2 id="table-h" className="mb-8 font-display text-[clamp(2rem,4vw,3.2rem)] leading-[1.02] font-light tracking-[-0.035em] text-[#0b1f3a]">
-            Reviewed Markets
+        <section aria-labelledby="summary-h">
+          <h2 id="summary-h" className="mb-8 font-display text-[clamp(2rem,4vw,3.2rem)] leading-[1.02] font-light tracking-[-0.035em] text-[#0b1f3a]">
+            Policy at a Glance
           </h2>
-          <Suspense fallback={<div className="skeleton h-96 rounded-[14px]" />}>
-            <ReviewTable
-              rows={rows.map((r) => ({
-                iso2: r.iso2,
-                name: r.name,
-                region: countryStats.regionOf(r.iso2),
-                events: getReview(r.iso2)?.events.length ?? 0,
-                lastReviewed: r.lastReviewed,
-                freshness: r.freshness,
-                activeFlags: r.activeFlags,
-                segments: {
-                  utility: { verdict: r.segments.utility.verdict, direction: r.segments.utility.direction },
-                  ci: { verdict: r.segments.ci.verdict, direction: r.segments.ci.direction },
-                },
-              }))}
-            />
-          </Suspense>
-          <p className="mt-4 max-w-3xl text-sm text-soft">
-            {rows.length} of {total} countries and territories reviewed so far. The others show Not Yet Reviewed and keep their capacity and deal pages.
-            Reviews are desk research from published legal guides and official documents, dated and listed with every source.
-          </p>
+          <SummaryCards markets={markets} today={DATA_AS_OF} />
         </section>
 
-        <section aria-labelledby="changes-h">
-          <h2 id="changes-h" className="font-display text-[clamp(2rem,4vw,3.2rem)] leading-[1.02] font-light tracking-[-0.035em] text-[#0b1f3a]">
-            How Policy Has Moved
+        <section aria-labelledby="explorer-h">
+          <h2 id="explorer-h" className="font-display text-[clamp(2rem,4vw,3.2rem)] leading-[1.02] font-light tracking-[-0.035em] text-[#0b1f3a]">
+            Policy Explorer
           </h2>
-          <p className="mt-3 mb-10 max-w-2xl text-[15px] text-soft">
-            Dated policy changes across every reviewed market, and whether each helped or hurt investors. Choose a year to see what changed.
+          <p className="mt-3 mb-8 max-w-2xl text-[15px] text-soft">
+            Every reviewed market with its current ratings, recent momentum and what is coming next. Open a market to see its policy timeline.
           </p>
-          <PolicyTimeline events={getAllEvents()} currentYear={+DATA_AS_OF.slice(0, 4)} />
+          <Suspense fallback={<div className="skeleton h-96 rounded-[14px]" />}>
+            <PolicyExplorer markets={markets} today={DATA_AS_OF} years={years} />
+          </Suspense>
+          <p className="mt-6 max-w-3xl text-sm text-soft">
+            {rows.length} of {total} countries and territories reviewed so far. Changes follow the same five-year window as deals, and announced or planned measures stay visible until they take effect. Every change links to the report or official document it came from.
+          </p>
         </section>
 
         <section aria-labelledby="method-h" className="grid gap-8 border-t border-line pt-12 lg:grid-cols-[minmax(0,1.2fr)_minmax(0,1fr)] lg:items-end">

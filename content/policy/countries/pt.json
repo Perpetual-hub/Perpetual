@@ -120,7 +120,9 @@
       ],
       "sources": [
         "eco_pt_osw"
-      ]
+      ],
+      "status": "planned",
+      "detail": "Portugal's offshore plan aims for 2 GW by 2030 through auctions, but the first auction had not been launched by mid 2026."
     },
     {
       "date": "2026-01-01",
@@ -147,7 +149,8 @@
       ],
       "sources": [
         "l5pt"
-      ]
+      ],
+      "expected": "2030-12-31"
     }
   ],
   "log": [],

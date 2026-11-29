@@ -119,7 +119,9 @@
       ],
       "sources": [
         "sq_kr_kgx"
-      ]
+      ],
+      "status": "announced",
+      "expected": "2030-12-31"
     },
     {
       "date": "2026-01-01",
@@ -132,7 +134,8 @@
       ],
       "sources": [
         "nrfkr"
-      ]
+      ],
+      "status": "draft"
     },
     {
       "date": "2025-12-01",
@@ -145,7 +148,9 @@
       ],
       "sources": [
         "eb_kr_site"
-      ]
+      ],
+      "status": "draft",
+      "detail": "The government would pre-select offshore wind zones after screening fisheries, safety, ecology and security, then tender them."
     },
     {
       "date": "2025-02-01",
