@@ -175,8 +175,8 @@ export function Momentum({ m }: { m: ExplorerMarket["momentum"] }) {
   const { label } = momentumLabel(m);
   const st = { Improving: { c: "#1f9d55", I: ArrowUpRight }, Stable: { c: "#56667c", I: ArrowRight }, Worsening: { c: "#d63c2f", I: ArrowDownRight } }[label];
   return (
-    <span className="inline-flex items-center gap-1.5 text-[15px] font-medium" style={{ color: st.c }}>
-      <st.I className="size-5" strokeWidth={2} aria-hidden />
+    <span className="inline-flex h-7 items-center gap-1.5 text-[14px] font-medium" style={{ color: st.c }}>
+      <st.I className="size-4" strokeWidth={2.2} aria-hidden />
       {label}
     </span>
   );
@@ -325,7 +325,7 @@ export function PolicyExplorer({ markets, today }: { markets: ExplorerMarket[]; 
 
       {view === "markets" ? (
         <div className="mt-6">
-          <div className="hidden grid-cols-[minmax(0,1.3fr)_7.5rem_7.5rem_8.5rem_minmax(0,2fr)_7rem_2rem] gap-4 px-4 pb-2 text-[13px] font-semibold text-ink lg:grid">
+          <div className="hidden grid-cols-[minmax(0,1.2fr)_8.5rem_8.5rem_8rem_minmax(0,2.2fr)_7.5rem_1.25rem] gap-x-6 px-5 pb-3 text-[13px] font-medium text-muted lg:grid">
             <span>Market</span>
             <span>Utility-Scale</span>
             <span>C&I</span>
@@ -343,46 +343,48 @@ export function PolicyExplorer({ markets, today }: { markets: ExplorerMarket[]; 
                     type="button"
                     aria-expanded={isOpen}
                     onClick={() => toggle(m.iso2)}
-                    className="grid w-full grid-cols-2 gap-x-4 gap-y-3 px-4 py-4 text-left hover:bg-[#f7f9fc] lg:grid-cols-[minmax(0,1.3fr)_7.5rem_7.5rem_8.5rem_minmax(0,2fr)_7rem_2rem] lg:items-center"
+                    className="grid w-full grid-cols-2 items-center gap-x-6 gap-y-3 px-5 py-4 text-left hover:bg-[#f7f9fc] lg:grid-cols-[minmax(0,1.2fr)_8.5rem_8.5rem_8rem_minmax(0,2.2fr)_7.5rem_1.25rem] lg:min-h-[76px]"
                   >
-                    <span className="col-span-2 flex items-center gap-2.5 lg:col-span-1">
-                      <span aria-hidden className="text-lg">
+                    <span className="col-span-2 flex items-center gap-3 lg:col-span-1">
+                      <span aria-hidden className="text-[20px] leading-none">
                         {flag(m.iso2)}
                       </span>
                       <span>
-                        <span className="block font-medium text-[#0b1f3a]">{m.name}</span>
-                        <span className="block text-xs text-muted">{m.region}</span>
+                        <span className="block text-[15px] leading-tight font-medium text-[#0b1f3a]">{m.name}</span>
+                        <span className="mt-0.5 block text-[13px] text-muted">{m.region}</span>
                       </span>
                     </span>
                     <span className="flex flex-col gap-1">
                       <span className="text-xs text-muted lg:hidden">Utility-Scale</span>
-                      <VerdictTag verdict={m.utility} />
+                      <VerdictTag verdict={m.utility} className="inline-flex h-7 w-full max-w-[8.5rem] items-center justify-center px-2" />
                     </span>
                     <span className="flex flex-col gap-1">
                       <span className="text-xs text-muted lg:hidden">C&I</span>
-                      <VerdictTag verdict={m.ci} />
+                      <VerdictTag verdict={m.ci} className="inline-flex h-7 w-full max-w-[8.5rem] items-center justify-center px-2" />
                     </span>
-                    <span className="flex flex-col">
+                    <span className="flex flex-col gap-1">
+                      <span className="text-xs text-muted lg:hidden">Momentum</span>
                       <Momentum m={m.momentum} />
                     </span>
-                    <span className="col-span-2 min-w-0 lg:col-span-1">
+                    <span className="order-last col-span-2 min-w-0 lg:order-none lg:col-span-1">
                       {m.latest ? (
                         <>
-                          <span className="block text-xs text-muted">{when(m.latest.date, m.latest.precision)}</span>
-                          <span className="line-clamp-2 text-sm text-ink">{m.latest.title}</span>
+                          <span className="block text-[12px] text-muted">{when(m.latest.date, m.latest.precision)}</span>
+                          <span className="mt-0.5 line-clamp-2 text-[14px] leading-snug text-ink">{m.latest.title}</span>
                         </>
                       ) : (
-                        <span className="text-sm text-muted">No dated change yet</span>
+                        <span className="text-[14px] text-muted">No dated change yet</span>
                       )}
                     </span>
-                    <span>
+                    <span className="flex flex-col gap-1">
+                      <span className="text-xs text-muted lg:hidden">Upcoming</span>
                       {m.pipe > 0 ? (
-                        <span className="inline-flex items-center rounded-full border border-dashed border-[#0b5cad] px-2.5 py-0.5 text-[13px] font-medium text-[#0b5cad]">{m.pipe} upcoming</span>
+                        <span className="inline-flex h-7 w-fit items-center rounded-full border border-dashed border-[#0b5cad] px-3 text-[13px] font-medium whitespace-nowrap text-[#0b5cad]">{m.pipe} upcoming</span>
                       ) : (
-                        <span className="text-[13px] text-muted">None</span>
+                        <span className="inline-flex h-7 items-center text-[14px] text-muted">None</span>
                       )}
                     </span>
-                    <ChevronDown className={`hidden size-5 text-muted transition-transform lg:block ${isOpen ? "rotate-180" : ""}`} aria-hidden />
+                    <ChevronDown className={`hidden size-5 justify-self-end lg:order-last text-muted transition-transform lg:block ${isOpen ? "rotate-180" : ""}`} aria-hidden />
                   </button>
                   {isOpen && (
                     <div className="border-t border-line bg-[#fafbfd] px-4 py-6 md:px-6">

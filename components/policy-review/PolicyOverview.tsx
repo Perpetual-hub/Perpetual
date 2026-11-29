@@ -28,8 +28,8 @@ const TAG: Record<Verdict, string> = {
 };
 
 /** Verdict as a plain tinted tag, the way policy databases show a status. */
-export function VerdictTag({ verdict }: { verdict: Verdict }) {
-  return <span className={`inline-block rounded-[4px] px-2 py-0.5 text-[13px] font-medium whitespace-nowrap ${TAG[verdict]}`}>{VERDICT_LABEL[verdict]}</span>;
+export function VerdictTag({ verdict, className = "inline-block px-2 py-0.5" }: { verdict: Verdict; className?: string }) {
+  return <span className={`rounded-[4px] text-[13px] font-medium whitespace-nowrap ${className} ${TAG[verdict]}`}>{VERDICT_LABEL[verdict]}</span>;
 }
 
 const flag = (iso: string) => String.fromCodePoint(...[...iso.toUpperCase()].map((c) => 0x1f1a5 + c.charCodeAt(0)));
