@@ -1,19 +1,28 @@
 import type { Metadata } from "next";
-import { PageHero } from "@/components/ui/PageHero";
-import { SECTION_PHOTOS } from "@/lib/hero-photos";
+import { KnowledgeWorld } from "@/components/knowledge/KnowledgeWorld";
 
 export const metadata: Metadata = {
   title: "Knowledge",
-  description: "How renewable energy works, from the technologies that generate clean power to the markets that finance it.",
+  description: "How renewable energy works, from the technologies that generate clean power to the grid that connects them.",
 };
 
 export default function KnowledgePage() {
   return (
-    <PageHero
-      photo={SECTION_PHOTOS.knowledge}
-      eyebrow="Knowledge"
-      title="How Renewable Energy Works"
-      lede="Clear guides to the technologies, markets and terms behind renewable energy."
-    />
+    <div className="container-page pt-14 pb-20 md:pt-20 md:pb-28">
+      <div className="mb-10 grid gap-6 lg:grid-cols-2 lg:items-end">
+        <div>
+          <p className="text-sm font-medium text-brand-blue">Knowledge</p>
+          <h1 className="mt-3 font-display text-[clamp(2.6rem,6vw,4.6rem)] leading-[1] font-light tracking-[-0.045em] text-[#0b1f3a]">
+            One Grid,
+            <br />
+            Many Sources
+          </h1>
+        </div>
+        <p className="max-w-xl text-lg leading-relaxed text-soft lg:justify-self-end">
+          Explore how each renewable technology makes or stores power and how the grid brings it together. Select an installation to learn more.
+        </p>
+      </div>
+      <KnowledgeWorld />
+    </div>
   );
 }
