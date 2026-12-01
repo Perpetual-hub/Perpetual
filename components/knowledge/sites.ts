@@ -13,9 +13,11 @@ export type Site = {
   lane?: number;
   labelY?: number;
   sector?: string;
+  /** model scale, so every installation has a similar footprint */
+  scale?: number;
 };
 
-export const SITES: Site[] = [
+const BASE: Site[] = [
   { id: "hub", name: "Grid and Transmission", blurb: "Substations and power lines that carry electricity from where it is made to where it is used.", color: "#0b5cad", pos: [0, 0], size: [10, 8], labelY: 3.4 },
   { id: "solar", name: "Solar Farm", blurb: "Rows of photovoltaic panels that turn sunlight directly into electricity.", color: "#f59e0b", pos: [-23, -14], size: [9, 7], lane: -1.6, labelY: 1.8, sector: "solar" },
   { id: "hydro", name: "Hydropower", blurb: "A dam holds water in a reservoir and releases it through turbines to generate power on demand.", color: "#0ea5e9", pos: [-7.5, -14], size: [9.5, 8], lane: -0.6, labelY: 2.8, sector: "hydro" },
@@ -28,3 +30,10 @@ export const SITES: Site[] = [
   { id: "bioenergy", name: "Bioenergy", blurb: "Biomass plants burn wood chips and crop waste to raise steam that drives a turbine.", color: "#84cc16", pos: [7.5, 14], size: [9, 7], lane: 0.6, labelY: 4.6, sector: "bioenergy" },
   { id: "marine", name: "Tidal and Marine", blurb: "A barrage across an estuary lets the rising and falling tide flow through turbines, a highly predictable source of power.", color: "#3b82f6", pos: [23, 14], size: [8.5, 7], lane: 1.6, labelY: 2.0, sector: "marine" },
 ];
+
+/** Every installation is scaled to the same width on the plan, about 10.5 units. */
+const WIDTH = 10.5;
+export const SITES: Site[] = BASE.map((s) => {
+  const scale = s.id === "hub" ? 1 : WIDTH / s.size[0];
+  return { ...s, scale, size: [s.size[0] * scale, s.size[1] * scale], labelY: (s.labelY ?? 3) * scale };
+});

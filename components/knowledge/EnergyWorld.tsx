@@ -90,6 +90,7 @@ export default function EnergyWorld({
     for (const s of SITES) {
       const b = BUILD[s.id]();
       b.group.position.set(s.pos[0], 0, s.pos[1]);
+      b.group.scale.setScalar(s.scale ?? 1);
       b.group.userData.id = s.id;
       scene.add(b.group);
       groups.set(s.id, b.group);
