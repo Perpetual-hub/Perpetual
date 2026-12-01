@@ -26,7 +26,7 @@ export function PageHero({
   aside?: ReactNode;
 }) {
   // Size the name to the viewport so long and short names both fill the width without wrapping.
-  const size = `min(12rem, ${Math.round(165 / Math.max(eyebrow.length, 6))}vw)`;
+  const size = `min(8.5rem, ${Math.round(120 / Math.max(eyebrow.length, 6))}vw)`;
   return (
     <header className="relative overflow-hidden border-b border-line bg-[var(--home-paper)]">
       <div className="container-page relative pt-10 md:pt-14">

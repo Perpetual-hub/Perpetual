@@ -6,14 +6,16 @@ import { BUILD, pylon } from "./models";
 import { SITES, type SiteId } from "./sites";
 
 /** Path from the hub to a site along straight legs, like cables laid on a plan. */
-function route(to: THREE.Vector3, lane: number): THREE.Vector3[] {
+function route(to: THREE.Vector3, lane: number, size: [number, number]): THREE.Vector3[] {
   const y = 0.03;
   const sx = Math.sign(to.x) || 1;
-  const start = new THREE.Vector3(sx * 5.1, y, lane);
-  if (Math.abs(to.z) < 1) return [start, new THREE.Vector3(to.x - sx * 4.4, y, lane)];
+  const start = new THREE.Vector3(sx * 4.9, y, lane);
+  // same row as the hub: run straight into the side of the site
+  if (Math.abs(to.z) < 1) return [start, new THREE.Vector3(to.x - sx * (size[0] / 2 - 0.3), y, lane)];
+  // other rows: run along the row, then turn and end on the edge of the site facing the hub
   const sz = Math.sign(to.z);
-  const turn = to.x - sx * (Math.abs(to.x) > 15 ? 6.5 : 3.2) + lane * 0.6;
-  return [start, new THREE.Vector3(turn, y, lane), new THREE.Vector3(turn, y, to.z - sz * 4.2)];
+  const turn = to.x - sx * (Math.abs(to.x) > 15 ? 2.6 : 1.4) + lane * 0.5;
+  return [start, new THREE.Vector3(turn, y, lane), new THREE.Vector3(turn, y, to.z - sz * (size[1] / 2 - 0.3))];
 }
 
 export type WorldHandle = { select: (id: SiteId | null) => void };
@@ -107,7 +109,7 @@ export default function EnergyWorld({
       if (s.id === "hub") continue;
       const to = new THREE.Vector3(s.pos[0], 0, s.pos[1]);
       [-0.25, 0.25].forEach((o, k) => {
-        const pts = route(to, (s.lane ?? 0) + o);
+        const pts = route(to, (s.lane ?? 0) + o, s.size);
         scene.add(new THREE.Line(new THREE.BufferGeometry().setFromPoints(pts), lineMat));
         const path = new THREE.CurvePath<THREE.Vector3>();
         for (let i = 0; i < pts.length - 1; i++) path.add(new THREE.LineCurve3(pts[i], pts[i + 1]));

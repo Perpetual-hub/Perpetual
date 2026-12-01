@@ -48,17 +48,16 @@ export function KnowledgeWorld() {
         {site && (
           <aside className="absolute inset-x-3 bottom-3 rounded-[16px] border border-line bg-white/95 p-5 shadow-lg backdrop-blur sm:inset-x-auto sm:top-6 sm:right-6 sm:bottom-auto sm:w-[22rem] xl:right-[max(1.5rem,calc((100vw-1440px)/2))]" aria-live="polite">
             <div className="flex items-start justify-between gap-3">
-              <p className="inline-flex items-center gap-2 text-[13px] font-medium text-muted">
-                <span className="size-2.5 rounded-full" style={{ background: site.color }} aria-hidden />
-                Knowledge
-              </p>
-              <button type="button" onClick={() => setSelected(null)} aria-label="Close" className="rounded-full p-1 text-muted hover:bg-surface-2 hover:text-ink">
+              <h3 className="flex items-center gap-2.5 font-display text-[1.6rem] leading-tight font-light tracking-[-0.02em] text-[#0b1f3a]">
+                <span className="size-3 shrink-0 rounded-full" style={{ background: site.color }} aria-hidden />
+                {site.name}
+              </h3>
+              <button type="button" onClick={() => setSelected(null)} aria-label="Close" className="mt-1 rounded-full p-1 text-muted hover:bg-surface-2 hover:text-ink">
                 <X className="size-4" />
               </button>
             </div>
-            <h3 className="mt-2 font-display text-[1.6rem] leading-tight font-light tracking-[-0.02em] text-[#0b1f3a]">{site.name}</h3>
             <p className="mt-2 text-[15px] leading-relaxed text-ink/85">{site.blurb}</p>
-            <p className="mt-4 rounded-[10px] bg-[#f3f7fc] px-3.5 py-2.5 text-[13px] text-[#33475f]">A full guide to this technology is coming soon.</p>
+            {site.id !== "hub" && <p className="mt-4 rounded-[10px] bg-[#f3f7fc] px-3.5 py-2.5 text-[13px] text-[#33475f]">A full guide to this technology is coming soon.</p>}
             {site.sector && (
               <Link href={`/sectors/${site.sector}`} className="mt-4 inline-flex items-center gap-1.5 text-[14px] font-medium text-brand-blue hover:underline">
                 See deals and statistics
