@@ -378,7 +378,6 @@ function DealTable({ deals }: { deals: Deal[] }) {
                 <div className="mt-0.5 text-xs font-normal text-muted">
                   {d.countries.slice(0, 3).map(countryName).join(", ")}
                   {d.countries.length > 3 ? ` +${d.countries.length - 3}` : ""}
-                  {d.stakePct ? ` · ${d.stakePct}% stake` : ""}
                 </div>
               </th>
               <td className="px-4 py-3 whitespace-nowrap">{DEAL_TYPE_LABEL[d.type]}</td>
