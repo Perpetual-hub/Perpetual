@@ -20,7 +20,7 @@ export function KnowledgeWorld() {
 
   return (
     <div>
-      <div className="relative aspect-[4/3] w-full overflow-hidden rounded-[20px] border border-line bg-[#edf4fb] sm:aspect-[16/10] lg:aspect-[16/9]">
+      <div className="relative left-1/2 aspect-[4/3] w-screen max-w-[1920px] -translate-x-1/2 overflow-hidden bg-surface sm:aspect-[16/9]">
         <EnergyWorld selected={selected} highlighted={hovered} onSelect={setSelected} onHover={setHovered} labelsRef={labels} />
 
         {/* labels that follow each installation */}
@@ -44,10 +44,9 @@ export function KnowledgeWorld() {
           })}
         </div>
 
-        <p className="pointer-events-none absolute top-4 left-4 rounded-full bg-white/85 px-3 py-1.5 text-[13px] text-[#33475f] shadow-sm">Select an installation to learn how it works</p>
-
+        
         {site && (
-          <aside className="absolute inset-x-3 bottom-3 rounded-[16px] border border-line bg-white/95 p-5 shadow-lg backdrop-blur sm:inset-x-auto sm:top-4 sm:right-4 sm:bottom-auto sm:w-[22rem]" aria-live="polite">
+          <aside className="absolute inset-x-3 bottom-3 rounded-[16px] border border-line bg-white/95 p-5 shadow-lg backdrop-blur sm:inset-x-auto sm:top-6 sm:right-6 sm:bottom-auto sm:w-[22rem] xl:right-[max(1.5rem,calc((100vw-1440px)/2))]" aria-live="polite">
             <div className="flex items-start justify-between gap-3">
               <p className="inline-flex items-center gap-2 text-[13px] font-medium text-muted">
                 <span className="size-2.5 rounded-full" style={{ background: site.color }} aria-hidden />
@@ -70,8 +69,8 @@ export function KnowledgeWorld() {
         )}
       </div>
 
-      {/* the same choices as a list, for keyboards, screen readers and small screens */}
-      <ul className="mt-5 flex flex-wrap gap-2" aria-label="Installations">
+      {/* the same choices as a list for keyboards and screen readers, shown only when focused */}
+      <ul className="sr-only focus-within:not-sr-only focus-within:mt-5 focus-within:flex focus-within:flex-wrap focus-within:gap-2" aria-label="Installations">
         {SITES.map((s) => (
           <li key={s.id}>
             <button
