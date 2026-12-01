@@ -17,9 +17,11 @@ export default function KnowledgePage() {
         title="How Renewable Energy Works"
         lede="Explore how each renewable technology makes or stores power and how the grid brings it together. Select any installation to learn more."
       />
-      <div className="container-page overflow-x-clip pt-6 pb-12 md:pb-16">
-        <KnowledgeWorld />
-      </div>
+      <section aria-label="The energy system" className="bg-white">
+        <div className="container-page overflow-x-clip pt-6 pb-12 md:pb-16">
+          <KnowledgeWorld />
+        </div>
+      </section>
     </>
   );
 }

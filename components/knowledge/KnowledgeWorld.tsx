@@ -20,7 +20,7 @@ export function KnowledgeWorld() {
 
   return (
     <div>
-      <div className="relative left-1/2 aspect-[4/3] w-screen max-w-[1920px] -translate-x-1/2 overflow-hidden bg-surface sm:aspect-[16/9]">
+      <div className="relative left-1/2 aspect-[4/3] w-screen max-w-[1920px] -translate-x-1/2 overflow-hidden bg-white sm:aspect-[16/9]">
         <EnergyWorld selected={selected} highlighted={hovered} onSelect={setSelected} onHover={setHovered} labelsRef={labels} />
 
         {/* labels that follow each installation */}

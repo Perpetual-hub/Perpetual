@@ -55,7 +55,7 @@ export default function EnergyWorld({
     el.appendChild(renderer.domElement);
 
     const scene = new THREE.Scene();
-    scene.background = new THREE.Color("#f5f7fa");
+    scene.background = new THREE.Color("#ffffff");
     const camera = new THREE.OrthographicCamera(-1, 1, 1, -1, 0.1, 200);
     camera.position.set(30, 30, 30);
     camera.lookAt(0, 0, 0);
@@ -74,7 +74,7 @@ export default function EnergyWorld({
     scene.add(sun);
 
     // unlit ground so it matches the page colour exactly, with shadows on a layer above it
-    const ground = new THREE.Mesh(new THREE.PlaneGeometry(220, 220), new THREE.MeshBasicMaterial({ color: "#f5f7fa" }));
+    const ground = new THREE.Mesh(new THREE.PlaneGeometry(220, 220), new THREE.MeshBasicMaterial({ color: "#ffffff" }));
     ground.rotation.x = -Math.PI / 2;
     scene.add(ground);
     const shade = new THREE.Mesh(new THREE.PlaneGeometry(220, 220), new THREE.ShadowMaterial({ color: "#3a5678", opacity: 0.16 }));
