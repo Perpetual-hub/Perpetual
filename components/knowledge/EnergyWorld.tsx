@@ -5,25 +5,6 @@ import * as THREE from "three";
 import { BUILD, pylon } from "./models";
 import { SITES, type SiteId } from "./sites";
 
-/* ---------- ground with dots ---------- */
-
-function dotTexture() {
-  const c = document.createElement("canvas");
-  c.width = c.height = 64;
-  const g = c.getContext("2d")!;
-  g.fillStyle = "#f5f7fa";
-  g.fillRect(0, 0, 64, 64);
-  g.fillStyle = "#cfd9e6";
-  g.beginPath();
-  g.arc(32, 32, 2.2, 0, Math.PI * 2);
-  g.fill();
-  const t = new THREE.CanvasTexture(c);
-  t.wrapS = t.wrapT = THREE.RepeatWrapping;
-  t.repeat.set(110, 110);
-  t.colorSpace = THREE.SRGBColorSpace;
-  return t;
-}
-
 /** Path from the hub to a site along straight legs, like cables laid on a plan. */
 function route(to: THREE.Vector3, lane: number): THREE.Vector3[] {
   const y = 0.03;
@@ -91,7 +72,7 @@ export default function EnergyWorld({
     scene.add(sun);
 
     // unlit ground so it matches the page colour exactly, with shadows on a layer above it
-    const ground = new THREE.Mesh(new THREE.PlaneGeometry(220, 220), new THREE.MeshBasicMaterial({ map: dotTexture() }));
+    const ground = new THREE.Mesh(new THREE.PlaneGeometry(220, 220), new THREE.MeshBasicMaterial({ color: "#f5f7fa" }));
     ground.rotation.x = -Math.PI / 2;
     scene.add(ground);
     const shade = new THREE.Mesh(new THREE.PlaneGeometry(220, 220), new THREE.ShadowMaterial({ color: "#3a5678", opacity: 0.16 }));

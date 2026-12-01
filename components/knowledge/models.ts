@@ -439,65 +439,80 @@ function hydrogen(): Built {
 }
 
 function bio(): Built {
+  // a biomass power plant: fuel yard, conveyor, boiler house, stack, turbine hall and air-cooled condenser
   const group = new THREE.Group();
-  group.add(plate(9, 7, m().field));
-  // digesters with membrane gas domes
+  group.add(plate(9, 7, m().soil));
+  const chips = std("#b98d5a", { roughness: 1 });
   [
-    [-2.4, -1.4],
-    [-0.1, -2.0],
-    [-2.0, 1.2],
-  ].forEach(([x, z]) => {
-    group.add(C(1.0, 1.0, 0.75, m().concrete, x, 0.15, z, 32));
-    const dome = shadow(new THREE.Mesh(new THREE.SphereGeometry(1.0, 32, 16, 0, Math.PI * 2, 0, Math.PI / 2.3), m().membrane));
-    dome.scale.y = 0.6;
-    dome.position.set(x, 0.9, z);
-    group.add(dome);
+    [-3.0, 1.6, 1.0],
+    [-1.6, 2.4, 0.8],
+  ].forEach(([x, z, r]) => {
+    const pile = shadow(new THREE.Mesh(new THREE.ConeGeometry(r, r * 0.8, 20), chips));
+    pile.position.set(x, 0.15 + r * 0.4, z);
+    group.add(pile);
   });
-  // engine containers with exhaust stacks
-  [0.8, 1.6].forEach((z) => group.add(B(1.3, 0.5, 0.45, m().ribs, 1.6, 0.15, z), C(0.06, 0.06, 0.6, m().darkSteel, 2.1, 0.65, z, 8)));
-  // feedstock bunker and silo
-  group.add(B(2.2, 0.35, 1.2, m().concreteDark, 2.1, 0.15, -1.8), B(1.9, 0.08, 1.0, std("#b4925f"), 2.1, 0.45, -1.8));
-  group.add(C(0.4, 0.4, 1.8, m().white, 3.6, 0.15, 0.2), C(0.41, 0.41, 0.12, m().green, 3.6, 1.95, 0.2));
-  group.add(pipe(new THREE.Vector3(-1.4, 0.5, -1.2), new THREE.Vector3(1.0, 0.5, 0.8), 0.05, m().green));
-  return { group };
+  // inclined conveyor from the fuel yard up to the boiler house
+  const belt = pipe(new THREE.Vector3(-2.2, 0.35, 1.2), new THREE.Vector3(-0.4, 2.0, -0.6), 0.12, m().steel);
+  group.add(belt);
+  for (let i = 1; i < 4; i++) {
+    const t = i / 4;
+    const x = -2.2 + 1.8 * t;
+    const z = 1.2 - 1.8 * t;
+    group.add(B(0.06, 0.2 + 1.65 * t, 0.06, m().darkSteel, x, 0.15, z));
+  }
+  // boiler house and turbine hall
+  group.add(B(1.6, 2.3, 1.5, m().ribs, -0.2, 0.15, -1.4), B(1.7, 0.08, 1.6, m().concreteDark, -0.2, 2.45, -1.4));
+  group.add(building(2.2, 1.0, 1.3, 1.8, 0.15, -1.6));
+  // stack with a light plume
+  group.add(C(0.18, 0.24, 3.4, m().white, 0.9, 0.15, -2.8), C(0.19, 0.19, 0.18, m().red, 0.9, 3.25, -2.8));
+  const puffs: THREE.Mesh[] = [];
+  for (let k = 0; k < 3; k++) {
+    const p = new THREE.Mesh(new THREE.SphereGeometry(0.22, 12, 8), m().steam);
+    p.userData = { off: k / 3 };
+    puffs.push(p);
+    group.add(p);
+  }
+  // air-cooled condenser: a raised deck of fans
+  for (const [x, z] of [
+    [-0.4, -0.5],
+    [0.4, 0.5],
+  ])
+    group.add(B(0.06, 0.9, 0.06, m().darkSteel, 2.2 + x, 0.15, 1.0 + z));
+  group.add(B(1.8, 0.35, 1.4, m().fins, 2.2, 1.05, 1.0));
+  for (let i = 0; i < 2; i++) for (let k = 0; k < 2; k++) group.add(C(0.3, 0.3, 0.06, m().darkSteel, 1.8 + i * 0.8, 1.4, 0.68 + k * 0.64));
+  // delivery truck
+  group.add(B(0.7, 0.3, 0.3, chips, -3.2, 0.2, -0.6), B(0.25, 0.3, 0.3, m().white, -2.75, 0.2, -0.6));
+  return {
+    group,
+    tick: (t) =>
+      puffs.forEach((p) => {
+        const k = (t * 0.18 + p.userData.off) % 1;
+        p.position.set(0.9 + k * 0.5, 3.6 + k * 1.1, -2.8);
+        p.scale.setScalar(0.6 + k * 1.2);
+      }),
+  };
 }
 
 function tidal(): Built {
+  // a tidal barrage: a concrete wall across an estuary with turbine bays and sluice gates
   const group = new THREE.Group();
-  group.add(plate(8.5, 6.5, m().water, 1.8));
-  const rotors: THREE.Group[] = [];
-  [
-    [-1.8, -1.2],
-    [1.6, 1.2],
-  ].forEach(([x, z]) => {
-    // floating hull with two legs that carry the rotors
-    const g = new THREE.Group();
-    const hull = shadow(new THREE.Mesh(new THREE.CapsuleGeometry(0.28, 3.2, 6, 16), m().yellow));
-    hull.rotation.z = Math.PI / 2;
-    hull.position.y = 0.2;
-    g.add(hull, B(0.7, 0.3, 0.4, m().white, 0, 0.35, 0));
-    [-1.1, 1.1].forEach((lx) => {
-      g.add(B(0.1, 0.5, 0.12, m().yellow, lx, -0.25, 0.3));
-      const rotor = new THREE.Group();
-      rotor.position.set(lx, 0.0, 0.55);
-      for (let i = 0; i < 2; i++) {
-        const b = B(0.06, 0.6, 0.04, m().white, 0, -0.3, 0);
-        b.geometry.translate(0, 0, 0);
-        const holder = new THREE.Group();
-        holder.add(b);
-        holder.rotation.z = i * Math.PI;
-        rotor.add(holder);
-      }
-      rotors.push(rotor);
-      g.add(rotor);
-    });
-    g.position.set(x, 0.12, z);
-    g.rotation.y = 0.35;
-    group.add(g);
-  });
-  // export cable landing point
-  group.add(B(1.0, 0.45, 0.7, m().fins, 3.2, 0.15, -2.2));
-  return { group, tick: (t) => rotors.forEach((r, i) => (r.rotation.z = t * 1.2 + i)) };
+  group.add(plate(8.5, 7, m().grass));
+  const basin = B(6.6, 0.05, 3.0, m().water, 0, 0.15, -1.9);
+  const sea = B(6.6, 0.05, 3.0, m().waterDeep, 0, 0.15, 1.9);
+  basin.castShadow = sea.castShadow = false;
+  group.add(basin, sea);
+  // the barrage
+  group.add(B(6.8, 0.65, 0.9, m().concrete, 0, 0.15, 0), B(6.8, 0.06, 0.45, m().road, 0, 0.8, -0.1));
+  // turbine bays on the sea face
+  for (let i = 0; i < 6; i++) group.add(B(0.42, 0.35, 0.05, m().darkSteel, -3.0 + i * 0.55, 0.2, 0.47));
+  // sluice gates between tall piers
+  for (let i = 0; i < 5; i++) group.add(B(0.14, 1.2, 1.0, m().concreteDark, 0.6 + i * 0.6, 0.15, 0));
+  for (let i = 0; i < 4; i++) group.add(B(0.44, 0.4, 0.06, m().steel, 0.9 + i * 0.6, 0.75, 0.2));
+  group.add(B(2.6, 0.08, 0.3, m().yellow, 1.8, 1.35, 0));
+  // powerhouse and lock
+  group.add(building(1.4, 0.55, 0.8, -2.4, 0.86, -0.1));
+  group.add(B(0.6, 0.02, 1.6, m().water, -3.55, 0.17, 0));
+  return { group };
 }
 
 function rooftop(): Built {

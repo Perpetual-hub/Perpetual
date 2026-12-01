@@ -24,8 +24,8 @@ export function KnowledgeWorld() {
         <EnergyWorld selected={selected} highlighted={hovered} onSelect={setSelected} onHover={setHovered} labelsRef={labels} />
 
         {/* labels that follow each installation */}
-        <div className="pointer-events-none absolute inset-0 hidden md:block">
-          {SITES.map((s) => {
+        <div className="pointer-events-none absolute inset-0">
+          {SITES.filter((s) => s.id !== "hub").map((s) => {
             const on = s.id === hovered || s.id === selected;
             return (
               <span
@@ -33,8 +33,8 @@ export function KnowledgeWorld() {
                 ref={(el) => {
                   labels.current[s.id] = el;
                 }}
-                className={`absolute top-0 left-0 inline-flex items-center gap-1.5 rounded-full border px-2.5 py-1 text-[12px] font-medium whitespace-nowrap shadow-sm transition-colors ${
-                  on ? "border-transparent bg-[#0b1f3a] text-white" : "border-white/80 bg-white/90 text-[#0b1f3a]"
+                className={`absolute top-0 left-0 inline-flex items-center gap-1.5 rounded-full border px-2.5 py-1 text-[12px] font-medium whitespace-nowrap shadow-md transition-opacity duration-200 ${
+                  on ? "border-white/80 bg-white text-[#0b1f3a] opacity-100" : "pointer-events-none opacity-0"
                 }`}
               >
                 <span className="size-2 rounded-full" style={{ background: s.color }} aria-hidden />

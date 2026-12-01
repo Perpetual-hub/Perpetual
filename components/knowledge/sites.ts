@@ -25,6 +25,6 @@ export const SITES: Site[] = [
   { id: "storage", name: "Battery Storage", blurb: "Batteries store power when it is plentiful and release it when demand peaks.", color: "#22c55e", pos: [23, 0], size: [8.5, 6.5], lane: 0, labelY: 1.6, sector: "storage" },
   { id: "rooftop", name: "Rooftop and Commercial Solar", blurb: "Panels on homes, offices and factories that supply the building and sell any surplus.", color: "#6366f1", pos: [-23, 14], size: [9.5, 7.5], lane: 1.6, labelY: 3.8, sector: "solar" },
   { id: "hydrogen", name: "Green Hydrogen", blurb: "Electrolysers use renewable power to split water, making hydrogen for industry and transport.", color: "#06b6d4", pos: [-7.5, 14], size: [9, 7], lane: 0.6, labelY: 2.4, sector: "hydrogen" },
-  { id: "bioenergy", name: "Bioenergy", blurb: "Organic waste and crops are turned into biogas, heat and electricity.", color: "#84cc16", pos: [7.5, 14], size: [9, 7], lane: 0.6, labelY: 2.6, sector: "bioenergy" },
-  { id: "marine", name: "Tidal and Marine", blurb: "Underwater turbines capture the predictable flow of tides and currents.", color: "#3b82f6", pos: [23, 14], size: [8.5, 6.5], lane: 1.6, labelY: 1.4, sector: "marine" },
+  { id: "bioenergy", name: "Bioenergy", blurb: "Biomass plants burn wood chips and crop waste to raise steam that drives a turbine.", color: "#84cc16", pos: [7.5, 14], size: [9, 7], lane: 0.6, labelY: 4.6, sector: "bioenergy" },
+  { id: "marine", name: "Tidal and Marine", blurb: "A barrage across an estuary lets the rising and falling tide flow through turbines, a highly predictable source of power.", color: "#3b82f6", pos: [23, 14], size: [8.5, 7], lane: 1.6, labelY: 2.0, sector: "marine" },
 ];
