@@ -120,6 +120,22 @@
   "redFlags": [],
   "events": [
     {
+      "date": "2026-11-24",
+      "precision": "day",
+      "kind": "auction",
+      "effect": "positive",
+      "title": "MACSE storage auction awards 16 GWh of batteries for delivery in 2029",
+      "segments": [
+        "utility"
+      ],
+      "sources": [
+        "epe_it_macse"
+      ],
+      "status": "upcoming",
+      "expected": "2029-01-01",
+      "detail": "Terna's auction allocated 16,000 MWh, all in southern Italy and the islands. Enel won 7,336 MWh, about 45.9%, including the largest project at Corigliano Rossano."
+    },
+    {
       "date": "2026-06-01",
       "precision": "month",
       "kind": "other",
@@ -264,6 +280,17 @@
       "published": "2024-07-04",
       "language": "Italian",
       "originalTitle": "Il Decreto Aree Idonee per le rinnovabili è entrato in vigore"
+    },
+    {
+      "id": "epe_it_macse",
+      "title": "Enel sweeps Italy's MACSE battery auction",
+      "publisher": "El Periódico de la Energía",
+      "url": "https://elperiodicodelaenergia.com/enel-arrasa-en-la-ultima-subasta-de-baterias-de-italia-se-adjudica-casi-la-mitad-de-los-16-gwh/",
+      "accessed": "2026-12-01",
+      "kind": "secondary",
+      "published": "2026-11-27",
+      "language": "es",
+      "originalTitle": "Enel arrasa en la subasta de baterías MACSE de Italia"
     }
   ],
   "gaps": "Contract length, grid connection times and corporate PPA practice were not covered by the sources reviewed."

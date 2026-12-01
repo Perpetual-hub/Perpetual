@@ -114,6 +114,22 @@
   "redFlags": [],
   "events": [
     {
+      "date": "2026-11-01",
+      "precision": "month",
+      "kind": "plan",
+      "effect": "positive",
+      "title": "Government targets 31.9 GW of renewables and 14.42 GWh of battery storage by 2030",
+      "segments": [
+        "utility"
+      ],
+      "sources": [
+        "sq_eg_2030"
+      ],
+      "status": "announced",
+      "expected": "2030-12-31",
+      "detail": "The Prime Minister reviewed the plan with the electricity minister. It relies on large projects, private investment and batteries."
+    },
+    {
       "date": "2024-01-01",
       "precision": "month",
       "kind": "law",
@@ -209,6 +225,15 @@
       "accessed": "2026-11-28",
       "kind": "secondary",
       "published": "2026-04-23"
+    },
+    {
+      "id": "sq_eg_2030",
+      "title": "Egypt Targets 31.9 GW Renewable Energy Capacity and 14.42 GWh Battery Storage by 2030",
+      "publisher": "SolarQuarter",
+      "url": "https://solarquarter.com/2026/11/26/egypt-targets-31-9-gw-renewable-energy-capacity-and-14-42-gwh-battery-storage-by-2030/",
+      "accessed": "2026-12-01",
+      "kind": "secondary",
+      "published": "2026-11-26"
     }
   ],
   "gaps": "EETC's payment record, currency conversion delays and grid connection times were not covered in detail by the sources reviewed."

@@ -1,10 +1,19 @@
 // Dataset metadata. Bump DATA_VERSION and add a changelog entry whenever /data changes.
-export const DATA_VERSION = "2026.11.10";
+export const DATA_VERSION = "2026.12.1";
 
 /** The date the dataset was last compiled. "Last 30 days" style stats are measured from here. */
-export const DATA_AS_OF = "2026-11-29";
+export const DATA_AS_OF = "2026-12-01";
 
 export const changelog: { version: string; date: string; changes: string[] }[] = [
+  {
+    version: "2026.12.1",
+    date: "2026-12-01",
+    changes: [
+      "Eight new deals, including TotalEnergies' purchase of the 450 MW Steeple project from RES, financial close on La Alegría Solar in Mexico, and METLEN's US$865 million Chile sale (read in Spanish).",
+      "24 policy changes added, many read in Spanish and Vietnamese and translated, including Argentina's AlmaGBA battery awards, Italy's MACSE storage auction, Vietnam's 2026 price ceilings and France's proposal to end early solar feed-in contracts.",
+      "France's direction changed to Worsening on both deal types after the feed-in contract proposal.",
+    ],
+  },
   {
     version: "2026.11.10",
     date: "2026-11-29",

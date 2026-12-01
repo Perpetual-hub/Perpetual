@@ -103,6 +103,21 @@
   "redFlags": [],
   "events": [
     {
+      "date": "2026-11-27",
+      "precision": "day",
+      "kind": "auction",
+      "effect": "positive",
+      "title": "Capacity Investment Scheme Tender 12 opens for 5 GW of renewable generation outside New South Wales",
+      "segments": [
+        "utility"
+      ],
+      "sources": [
+        "sq_au_cis12"
+      ],
+      "status": "active",
+      "detail": "Registration runs until 22 January 2027 for large-scale generation in participating National Electricity Market regions."
+    },
+    {
       "date": "2026-07-01",
       "precision": "month",
       "kind": "other",
@@ -129,6 +144,21 @@
       ],
       "status": "proposed",
       "detail": "Network operators would publish a distribution network plan every five years with a 20-year outlook, replacing the annual planning report."
+    },
+    {
+      "date": "2026-02-13",
+      "precision": "day",
+      "kind": "auction",
+      "effect": "positive",
+      "title": "New South Wales long-duration storage tender awards 1.17 GW and 11.98 GWh, a national record",
+      "segments": [
+        "utility"
+      ],
+      "sources": [
+        "ee_au_ldes"
+      ],
+      "status": "active",
+      "detail": "AusEnergy Services Limited awarded six lithium-ion projects, 117% of the indicative size, taking contracted storage under the NSW roadmap to 30 GWh and meeting its 2030 long-duration target early."
     },
     {
       "date": "2025-09-01",
@@ -316,6 +346,26 @@
       "accessed": "2026-11-28",
       "kind": "secondary",
       "published": "2026-04-23"
+    },
+    {
+      "id": "ee_au_ldes",
+      "title": "Australia awards 11.98 GWh of battery projects in a record tender",
+      "publisher": "Energía Estratégica",
+      "url": "https://energiaestrategica.com/strategicenergy/es/notes/australia-adjudica-1198-gwh-de-proyectos-bess-en-una-licitacion-record-para-el-pais",
+      "accessed": "2026-12-01",
+      "kind": "secondary",
+      "published": "2026-02-13",
+      "language": "es",
+      "originalTitle": "Australia adjudica 11,98 GWh de proyectos BESS en una licitación récord para el país"
+    },
+    {
+      "id": "sq_au_cis12",
+      "title": "Australia Opens 5 GW CIS Tender 12 for Renewable Energy Generation Projects",
+      "publisher": "SolarQuarter",
+      "url": "https://solarquarter.com/2026/11/30/australia-opens-5-gw-cis-tender-12-for-renewable-energy-generation-projects/",
+      "accessed": "2026-12-01",
+      "kind": "secondary",
+      "published": "2026-11-30"
     }
   ],
   "gaps": "Foreign investment review, contract terms under the scheme and connection times were not covered by the sources reviewed, so the ownership gate is not rated."

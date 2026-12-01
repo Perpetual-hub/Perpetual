@@ -104,6 +104,22 @@
   "redFlags": [],
   "events": [
     {
+      "date": "2026-11-01",
+      "precision": "month",
+      "kind": "decree",
+      "effect": "positive",
+      "title": "Royal Decree requires data centres to source at least 80% of their power from renewables, matched hourly",
+      "segments": [
+        "utility",
+        "ci"
+      ],
+      "sources": [
+        "sq_es_dc"
+      ],
+      "status": "active",
+      "detail": "Operators must match consumption with renewable generation hour by hour and meet additionality rules, through long-term PPAs, on-site plants or storage."
+    },
+    {
       "date": "2026-09-01",
       "precision": "month",
       "kind": "decree",
@@ -116,6 +132,37 @@
       "sources": [
         "miteco_es_cap"
       ]
+    },
+    {
+      "date": "2026-01-01",
+      "precision": "month",
+      "kind": "law",
+      "effect": "positive",
+      "title": "Andalusia halves permitting times for battery storage hybridised with renewable plants",
+      "segments": [
+        "utility"
+      ],
+      "sources": [
+        "ee_es_and"
+      ],
+      "status": "active",
+      "detail": "Under Law 4/2025 the regional government applies an urgent procedure to hybrid battery projects exempt from environmental assessment, halving administrative deadlines."
+    },
+    {
+      "date": "2025-08-01",
+      "precision": "month",
+      "kind": "auction",
+      "effect": "positive",
+      "title": "RENOINN programme awards 148.5 million euros to 199 innovative renewable projects with storage",
+      "segments": [
+        "utility",
+        "ci"
+      ],
+      "sources": [
+        "ee_es_renoinn"
+      ],
+      "status": "active",
+      "detail": "Recovery plan funds support agrivoltaics, floating solar and solar built into infrastructure, all with storage, adding 299.6 MW of generation and 351.6 MWh of storage."
     }
   ],
   "log": [],
@@ -157,6 +204,37 @@
       "published": "2026-09-16",
       "language": "Spanish",
       "originalTitle": "El MITECO incentiva la firmeza y la flexibilidad del sistema eléctrico"
+    },
+    {
+      "id": "ee_es_renoinn",
+      "title": "MITECO allocates 148 million to 199 pioneering projects with agrivoltaic storage",
+      "publisher": "Energía Estratégica",
+      "url": "https://energiaestrategica.com/strategicenergy/es/notes/el-miteco-destina-148-millones-a-199-proyectos-pioneros-con-almacenamiento-agrovoltaico-energias-renovables-en-infraestructuras-y-bombas-de-calor",
+      "accessed": "2026-12-01",
+      "kind": "secondary",
+      "published": "2025-08-06",
+      "language": "es",
+      "originalTitle": "El MITECO destina 148 millones a 199 proyectos pioneros con almacenamiento agrovoltaico, energías renovables en infraestructuras y bombas de calor"
+    },
+    {
+      "id": "ee_es_and",
+      "title": "Andalusia speeds up hybrid storage with an urgent procedure",
+      "publisher": "Energía Estratégica",
+      "url": "https://energiaestrategica.com/strategicenergy/es/notes/andalucia-pisa-el-acelerador-en-storage-la-junta-lanza-decreto-para-agilizar-el-almacenamiento-hibridado",
+      "accessed": "2026-12-01",
+      "kind": "secondary",
+      "published": "2026-01-16",
+      "language": "es",
+      "originalTitle": "Andalucía pisa el acelerador en storage: la Junta lanza decreto para agilizar el almacenamiento hibridado"
+    },
+    {
+      "id": "sq_es_dc",
+      "title": "Spain Mandates 80% Renewable Electricity For Data Centres Under New Regulations",
+      "publisher": "SolarQuarter",
+      "url": "https://solarquarter.com/2026/11/30/spain-mandates-80-renewable-electricity-for-data-centres-under-new-regulations/",
+      "accessed": "2026-12-01",
+      "kind": "secondary",
+      "published": "2026-11-30"
     }
   ],
   "gaps": "Rule stability, including the 2013 and 2014 cuts to earlier support and the arbitrations that followed, was not covered by the sources reviewed. Auction contract terms and curtailment were not covered."

@@ -118,6 +118,22 @@
   "redFlags": [],
   "events": [
     {
+      "date": "2026-11-23",
+      "precision": "day",
+      "kind": "decree",
+      "effect": "mixed",
+      "title": "Draft amendment to consumer rules proposes storage requirements for rooftop solar and new billing safeguards",
+      "segments": [
+        "ci"
+      ],
+      "sources": [
+        "sq_in_cons"
+      ],
+      "status": "proposed",
+      "expected": "2027-04-01",
+      "detail": "The Ministry of Power's draft Electricity (Rights of Consumers) Amendment Rules 2026 would take effect from 1 April 2027. Comments are due by 23 December 2026."
+    },
+    {
       "date": "2026-04-01",
       "precision": "month",
       "kind": "law",
@@ -488,6 +504,15 @@
       "accessed": "2026-11-28",
       "kind": "secondary",
       "published": "2026-04-23"
+    },
+    {
+      "id": "sq_in_cons",
+      "title": "Ministry Of Power Proposes Major Changes To Electricity Consumer Rules With New Solar, Storage And Billing Provisions",
+      "publisher": "SolarQuarter",
+      "url": "https://solarquarter.com/2026/11/24/ministry-of-power-proposes-major-changes-to-electricity-consumer-rules-with-new-solar-storage-and-billing-provisions/",
+      "accessed": "2026-12-01",
+      "kind": "secondary",
+      "published": "2026-11-24"
     }
   ],
   "gaps": "PPA terms, curtailment compensation and state-level open access rules were not covered by the sources reviewed."

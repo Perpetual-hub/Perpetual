@@ -112,6 +112,36 @@
   ],
   "events": [
     {
+      "date": "2025-10-08",
+      "precision": "day",
+      "kind": "other",
+      "effect": "mixed",
+      "title": "Energy Secretariat says new renewable and storage tenders are possible, but the state will not be the buyer",
+      "segments": [
+        "utility"
+      ],
+      "sources": [
+        "ee_ar_offt"
+      ],
+      "status": "active",
+      "detail": "Under the wholesale market reform, large users are expected to contract their own power, and neither the state nor CAMMESA will act as offtaker. The secretary said a central tender like AlmaGBA could be repeated if the private market does not move."
+    },
+    {
+      "date": "2025-09-01",
+      "precision": "day",
+      "kind": "auction",
+      "effect": "positive",
+      "title": "AlmaGBA, Argentina's first standalone battery tender, awards 667 MW to ten projects",
+      "segments": [
+        "utility"
+      ],
+      "sources": [
+        "ee_ar_alma"
+      ],
+      "status": "active",
+      "detail": "The Energy Secretariat awarded ten projects from Aluar, Central Puerto, Coral Energía, Genneia, MSU Green Energy, Rowing and YPF Luz, above the 500 MW sought, for more than 540 million US dollars of investment. Projects are due to run within 12 to 18 months."
+    },
+    {
       "date": "2025-02-01",
       "precision": "month",
       "kind": "auction",
@@ -209,6 +239,28 @@
       "accessed": "2026-11-28",
       "kind": "secondary",
       "published": "2026-04-23"
+    },
+    {
+      "id": "ee_ar_alma",
+      "title": "Winners of Argentina's AlmaGBA tender, more than 600 MW of batteries awarded",
+      "publisher": "Energía Estratégica",
+      "url": "https://energiaestrategica.com/strategicenergy/es/notes/ganadores-de-la-licitacion-almagba-de-argentina-en-exclusiva-el-detalle-de-mas-de-600-mw-bess-adjudicados",
+      "accessed": "2026-12-01",
+      "kind": "secondary",
+      "published": "2025-09-01",
+      "language": "es",
+      "originalTitle": "Ganadores de la licitación AlmaGBA de Argentina: en exclusiva el detalle de más de 600 MW BESS adjudicados"
+    },
+    {
+      "id": "ee_ar_offt",
+      "title": "Argentina's government opens the door to new renewable and battery tenders, but without being the offtaker",
+      "publisher": "Energía Estratégica",
+      "url": "https://energiaestrategica.com/strategicenergy/es/notes/el-gobierno-de-argentina-abre-las-puertas-a-nuevas-licitaciones-renovables-y-bess-pero-sin-ser-el-offtaker",
+      "accessed": "2026-12-01",
+      "kind": "secondary",
+      "published": "2025-10-08",
+      "language": "es",
+      "originalTitle": "El gobierno de Argentina abre las puertas a nuevas licitaciones renovables y BESS, pero sin ser el offtaker"
     }
   ],
   "gaps": "Contract terms, buyer payment record and grid connection times were not covered by the sources read."

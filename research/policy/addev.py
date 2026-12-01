@@ -9,7 +9,7 @@ rolling five-year window are refused. Existing events with the same title are le
 import json, os, runpy, sys
 from datetime import date, timedelta
 ROOT = os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
-TODAY = "2026-11-28"
+TODAY = "2026-12-01"
 CUTOFF = "2021-11-28"
 ns = runpy.run_path(sys.argv[1])
 added = 0

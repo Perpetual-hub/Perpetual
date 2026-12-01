@@ -116,6 +116,21 @@
   "redFlags": [],
   "events": [
     {
+      "date": "2026-11-01",
+      "precision": "month",
+      "kind": "law",
+      "effect": "positive",
+      "title": "Senate passes a permitting reform bill that would stop future administrations arbitrarily revoking approved projects",
+      "segments": [
+        "utility"
+      ],
+      "sources": [
+        "epe_us"
+      ],
+      "status": "proposed",
+      "detail": "The bill would overhaul federal infrastructure permitting and includes a Democratic provision protecting approved projects, including offshore wind, from being reversed. It moved to the House for a final vote before the new Congress in January."
+    },
+    {
       "date": "2025-01-01",
       "precision": "year",
       "kind": "law",
@@ -222,6 +237,17 @@
       "accessed": "2026-11-28",
       "kind": "secondary",
       "published": "2026-04-23"
+    },
+    {
+      "id": "epe_us",
+      "title": "Offshore wind, the US shields its permits with a reform",
+      "publisher": "El Periódico de la Energía",
+      "url": "https://elperiodicodelaenergia.com/eeuu-prepara-una-reforma-de-los-permisos-de-infraestructura-que-blinda-los-proyectos-eolicos-marinos/",
+      "accessed": "2026-12-01",
+      "kind": "secondary",
+      "published": "2026-11-25",
+      "language": "es",
+      "originalTitle": "Eólica marina: EEUU blinda sus permisos con una reforma"
     }
   ],
   "gaps": "Buyer credit, state by state rules and the exact credit deadlines were not covered in detail by the sources reviewed."

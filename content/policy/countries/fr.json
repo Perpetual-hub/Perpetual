@@ -2,7 +2,7 @@
   "country": "FR",
   "status": "reviewed",
   "basis": "desk",
-  "lastReviewed": "2026-11-28",
+  "lastReviewed": "2026-12-01",
   "reviewer": "Perpetual",
   "summary": "France supports renewables mainly through contracts for difference set by reference tariffs, with feed-in tariffs kept for small plants. Repatriation of capital is unrestricted. The next multiannual energy programme was still pending in the sources reviewed.",
   "segments": {
@@ -43,16 +43,19 @@
         "stability": {
           "rating": "mixed",
           "sources": [
-            "cmsfr"
+            "cmsfr",
+            "mer_fr_fit"
           ],
           "confidence": "low",
-          "reason": "The next multiannual energy programme for 2024 to 2033 was still to be adopted when the sources were written."
+          "reason": "The 2024 to 2033 energy programme was still pending, and a 2027 Finance Bill amendment proposes ending early solar feed-in contracts, a retroactive change not yet enacted."
         }
       },
       "direction": {
-        "value": "stable",
-        "reason": "No change to the support scheme was found in the sources reviewed.",
-        "sources": []
+        "value": "worsening",
+        "reason": "A Finance Bill 2027 amendment proposes ending early solar feed-in contracts before their term.",
+        "sources": [
+          "mer_fr_fit"
+        ]
       }
     },
     "ci": {
@@ -88,21 +91,40 @@
         "stability": {
           "rating": "mixed",
           "sources": [
-            "cmsfr"
+            "cmsfr",
+            "mer_fr_fit"
           ],
           "confidence": "low",
-          "reason": "The energy programme update was pending."
+          "reason": "The energy programme update was pending, and small rooftop contracts under the 2006 and 2010 tariffs would be ended and replaced at a lower cap if the proposal passes."
         }
       },
       "direction": {
-        "value": "stable",
-        "reason": "No change was found in the sources reviewed.",
-        "sources": []
+        "value": "worsening",
+        "reason": "A Finance Bill 2027 amendment proposes ending early solar feed-in contracts before their term.",
+        "sources": [
+          "mer_fr_fit"
+        ]
       }
     }
   },
   "redFlags": [],
   "events": [
+    {
+      "date": "2026-11-01",
+      "precision": "month",
+      "kind": "law",
+      "effect": "negative",
+      "title": "Finance Bill 2027 amendment would end over 222,000 early solar feed-in contracts, about 3.5 GW",
+      "segments": [
+        "utility",
+        "ci"
+      ],
+      "sources": [
+        "mer_fr_fit"
+      ],
+      "status": "proposed",
+      "detail": "An amendment to Article 82 would terminate contracts signed under the 2006 and 2010 tariff orders from February, July or November 2027 depending on size. Installations under 100 kW could sign new contracts capped at 100 euros per MWh until their original end dates. Past payments would not be clawed back."
+    },
     {
       "date": "2026-02-13",
       "precision": "day",
@@ -178,6 +200,15 @@
       "accessed": "2026-11-28",
       "kind": "secondary",
       "published": "2026-03-03"
+    },
+    {
+      "id": "mer_fr_fit",
+      "title": "France Proposes Ending Feed-in Tariffs for 3.5 GW of Solar Projects",
+      "publisher": "Mercom",
+      "url": "https://www.mercomindia.com/france-proposes-ending-feed-in-tariffs-for-3-5-gw-of-solar-projects/",
+      "accessed": "2026-12-01",
+      "kind": "secondary",
+      "published": "2026-11-30"
     }
   ],
   "gaps": "Grid connection times, buyer credit and corporate PPA practice were not covered. The CMS guide dates from March 2024, so later changes may be missing."

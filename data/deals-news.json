@@ -1,5 +1,264 @@
 [
  {
+  "id": "news-65b0c0ba785fcfa7",
+  "slug": "totalenergies-agrees-to-buy-450-mw-steeple-solar-and-storage-project-in-england-from-res-65b0c0",
+  "isSample": false,
+  "date": "2026-11-30",
+  "type": "M&A",
+  "status": "announced",
+  "title": "TotalEnergies agrees to buy 450 MW Steeple solar and storage project in England from RES",
+  "technologies": [
+   "solar",
+   "storage"
+  ],
+  "countries": [
+   "GB"
+  ],
+  "region": "Europe",
+  "buyers": [
+   {
+    "name": "TotalEnergies",
+    "role": "acquirer"
+   }
+  ],
+  "sellers": [
+   {
+    "name": "RES",
+    "role": "seller"
+   }
+  ],
+  "target": "Steeple solar and battery storage project",
+  "capacityMW": 450,
+  "summary": "TotalEnergies has agreed to acquire the Steeple project in Nottinghamshire from RES, with about 450 MW of planned solar export capacity and a 150 MW battery.",
+  "details": "The project at Sturton-le-Steeple has development consent and is expected to operate by the end of 2030. RES called it the largest development project it has delivered in the UK. The price was not disclosed.",
+  "context": "TotalEnergies is building an integrated power business in the UK that combines renewables, storage, trading and supply.",
+  "sources": [
+   {
+    "publisher": "ESG Today",
+    "title": "TotalEnergies Acquires 450 MW UK Solar and Storage Project from RES",
+    "url": "https://www.esgtoday.com/totalenergies-acquires-450-mw-uk-solar-and-storage-project-from-res/",
+    "retrievedAt": "2026-12-01"
+   }
+  ]
+ },
+ {
+  "id": "news-b10446e490f44c6d",
+  "slug": "cip-reaches-financial-close-on-864-mwdc-la-alegri-a-solar-and-1-5-gwh-battery-project-in-m-b10446",
+  "isSample": false,
+  "date": "2026-11-30",
+  "type": "project finance",
+  "status": "completed",
+  "title": "CIP reaches financial close on 864 MWdc La Alegría solar and 1.5 GWh battery project in Mexico",
+  "technologies": [
+   "solar",
+   "storage"
+  ],
+  "countries": [
+   "MX"
+  ],
+  "region": "North America",
+  "sellers": [
+   {
+    "name": "Copenhagen Infrastructure Partners",
+    "role": "sponsor"
+   }
+  ],
+  "target": "La Alegría Solar",
+  "capacityMW": 864,
+  "summary": "Copenhagen Infrastructure Partners, through its Growth Markets Fund II, has reached financial close on La Alegría Solar in Campeche, combining 864 MWdc of solar with a 313 MW, 1,501 MWh battery.",
+  "details": "Construction is under way and commercial operation is expected in 2028. With La Esperanza Solar, which closed in August 2026, the cluster totals about 1.3 GWdc of solar and 2,315 MWh of storage, for an investment of about 1.5 billion US dollars. Both projects sell power under long-term PPAs with CFE Calificados.",
+  "context": "Both projects are listed as priority projects by Mexico's Ministry of Energy under its binding planning framework, and will support the Yucatán Peninsula grid.",
+  "sources": [
+   {
+    "publisher": "PR Newswire",
+    "title": "Copenhagen Infrastructure Partners reaches financial close on La Alegría Solar, Mexico's largest solar and battery cluster",
+    "url": "https://www.prnewswire.com/news-releases/copenhagen-infrastructure-partners-reaches-financial-close-on-la-alegria-solar-mexicos-largest-solar-and-battery-cluster-302952393.html",
+    "retrievedAt": "2026-12-01"
+   }
+  ]
+ },
+ {
+  "id": "news-a7505fb95e68bcd7",
+  "slug": "actis-buys-klara-renewables-a-171-mw-polish-onshore-wind-portfolio-from-cvc-dif-a7505f",
+  "isSample": false,
+  "date": "2026-11-30",
+  "type": "M&A",
+  "status": "announced",
+  "title": "Actis buys Klara Renewables, a 171 MW Polish onshore wind portfolio, from CVC DIF",
+  "technologies": [
+   "wind"
+  ],
+  "countries": [
+   "PL"
+  ],
+  "region": "Europe",
+  "buyers": [
+   {
+    "name": "Actis",
+    "role": "acquirer"
+   }
+  ],
+  "sellers": [
+   {
+    "name": "CVC DIF",
+    "role": "seller"
+   }
+  ],
+  "target": "Klara Renewables",
+  "capacityMW": 171,
+  "advisors": [
+   {
+    "name": "Clifford Chance",
+    "role": "legal advisor"
+   }
+  ],
+  "summary": "Actis has acquired Klara Renewables from CVC DIF, a 171 MW operating onshore wind portfolio in Poland with about 275 MW of potential for co-located solar and batteries.",
+  "details": "The portfolio earns revenue under Poland's contracts for difference scheme. It is Actis's first investment in Poland and the base for a new platform targeting up to 1.5 GW. Clifford Chance advised Actis.",
+  "context": "Hybridising existing wind sites with solar and storage lets owners reuse grid connections as Poland adds renewables.",
+  "sources": [
+   {
+    "publisher": "Energy Global",
+    "title": "Clifford Chance advises Actis on first renewable energy investment in Poland",
+    "url": "https://www.energyglobal.com/wind/30112026/clifford-chance-advises-actis-on-first-renewable-energy-investment-in-poland/",
+    "retrievedAt": "2026-12-01"
+   }
+  ]
+ },
+ {
+  "id": "news-711648f80dbf31ee",
+  "slug": "blue-elephant-energy-buys-40-mw-160-mwh-zuidvelde-battery-project-in-the-netherlands-711648",
+  "isSample": false,
+  "date": "2026-11-30",
+  "type": "M&A",
+  "status": "completed",
+  "title": "Blue Elephant Energy buys 40 MW, 160 MWh Zuidvelde battery project in the Netherlands",
+  "technologies": [
+   "storage"
+  ],
+  "countries": [
+   "NL"
+  ],
+  "region": "Europe",
+  "buyers": [
+   {
+    "name": "Blue Elephant Energy",
+    "role": "acquirer"
+   },
+   {
+    "name": "ING",
+    "role": "lender"
+   }
+  ],
+  "target": "Zuidvelde battery storage project",
+  "capacityMW": 40,
+  "summary": "Blue Elephant Energy has acquired the 40 MW, 160 MWh Zuidvelde battery project at its existing solar park in Noordenveld, Drenthe, with ING Netherlands financing the project.",
+  "details": "Under a cable pooling agreement the battery shares the solar park's grid connection, avoiding a separate connection. TPSolar will manage construction from the first quarter of 2027 and maintain the system, with commissioning due in the third quarter of 2027.",
+  "context": "Grid congestion has limited new connections in the Netherlands, so sharing existing connections is becoming a common route for batteries.",
+  "sources": [
+   {
+    "publisher": "Mercom",
+    "title": "Blue Elephant Energy Acquires 160 MWh Battery Storage Project",
+    "url": "https://www.mercomindia.com/blue-elephant-energy-acquires-160mwh-battery-storage-project/",
+    "retrievedAt": "2026-12-01"
+   }
+  ]
+ },
+ {
+  "id": "news-521f60be608fe039",
+  "slug": "socie-te-ge-ne-rale-finances-aukera-s-63-mwp-solar-and-40-5-mw-battery-project-in-ayr-scot-521f60",
+  "isSample": false,
+  "date": "2026-11-30",
+  "type": "project finance",
+  "status": "completed",
+  "title": "Société Générale finances Aukera's 63 MWp solar and 40.5 MW battery project in Ayr, Scotland",
+  "technologies": [
+   "solar",
+   "storage"
+  ],
+  "countries": [
+   "GB"
+  ],
+  "region": "Europe",
+  "buyers": [
+   {
+    "name": "Société Générale",
+    "role": "lender"
+   }
+  ],
+  "sellers": [
+   {
+    "name": "Aukera Energy",
+    "role": "borrower"
+   }
+  ],
+  "target": "Ayr solar and battery project",
+  "capacityMW": 63,
+  "advisors": [
+   {
+    "name": "Watson Farley & Williams",
+    "role": "legal advisor"
+   }
+  ],
+  "summary": "Société Générale has provided financing to Aukera Energy to build and run a co-located 63 MWp solar plant and 40.5 MW battery in Ayr, Scotland.",
+  "details": "The solar plant has a 20-year contract for difference and a route-to-market deal with EDF Energy. The battery has a 15-year capacity market agreement for 2029 to 2044 and an optimisation deal with EDF PowerShift. Operation is due in the first quarter of 2028.",
+  "context": "Aukera is a battery-led developer active in Belgium, the UK, Germany, Romania and Italy.",
+  "sources": [
+   {
+    "publisher": "Energy Global",
+    "title": "WFW advises Aukera Energy on Scottish solar PV and BESS project financing",
+    "url": "https://www.energyglobal.com/solar/30112026/wfw-advises-aukera-energy-on-scottish-solar-pv-and-bess-project-financing/",
+    "retrievedAt": "2026-12-01"
+   }
+  ]
+ },
+ {
+  "id": "news-01a69ea21209cc4b",
+  "slug": "adb-approves-us-20-million-for-the-kyrgyz-republic-s-first-15-mw-floating-solar-plant-01a69e",
+  "isSample": false,
+  "date": "2026-11-28",
+  "type": "development finance",
+  "status": "completed",
+  "title": "ADB approves US$20 million for the Kyrgyz Republic's first 15 MW floating solar plant",
+  "technologies": [
+   "solar"
+  ],
+  "countries": [
+   "KG"
+  ],
+  "region": "Asia",
+  "buyers": [
+   {
+    "name": "Asian Development Bank",
+    "role": "lender"
+   }
+  ],
+  "sellers": [
+   {
+    "name": "Government of the Kyrgyz Republic",
+    "role": "borrower"
+   }
+  ],
+  "target": "Chakan HPP-5 floating solar plant",
+  "value": {
+   "amount": 20000000,
+   "currency": "USD",
+   "usd": 20000000,
+   "disclosed": true
+  },
+  "capacityMW": 15,
+  "summary": "The Asian Development Bank approved a 20 million US dollar package for a 15 MW floating solar plant on the reservoir of Chakan Hydropower Plant 5 near Bishkek.",
+  "details": "The package is a 19.55 million dollar concessional loan and a 450,000 dollar grant from the Asian Development Fund. The government adds 2.02 million dollars. The plant should produce about 20 GWh a year using existing grid links.",
+  "context": "It would be the country's first utility-scale floating solar plant, aimed at reducing reliance on electricity imports.",
+  "sources": [
+   {
+    "publisher": "SolarQuarter",
+    "title": "ADB Approves $20 Million Financing for Kyrgyz Republic's First 15 MW Floating Solar Project",
+    "url": "https://solarquarter.com/2026/11/28/adb-approves-20-million-financing-for-kyrgyz-republics-first-15-mw-floating-solar-project/",
+    "retrievedAt": "2026-12-01"
+   }
+  ]
+ },
+ {
   "id": "news-bedf9f44af773c25",
   "slug": "lyra-energy-reaches-financial-close-on-126-mw-noko-solar-plant-in-south-africa-bedf9f",
   "isSample": false,
@@ -391,6 +650,41 @@
     "title": "KANSAI to acquire stake in BC-Wind",
     "url": "https://www.energyglobal.com/wind/24112026/kansai-to-acquire-stake-in-bc-wind/",
     "retrievedAt": "2026-11-26"
+   }
+  ]
+ },
+ {
+  "id": "news-6f9d49d19ae0448e",
+  "slug": "grenergy-signs-15-year-ppa-for-about-900-gwh-a-year-from-its-macarena-and-locumba-solar-pr-6f9d49",
+  "isSample": false,
+  "date": "2026-11-24",
+  "type": "PPA",
+  "status": "completed",
+  "title": "Grenergy signs 15-year PPA for about 900 GWh a year from its Macarena and Locumba solar projects in Peru",
+  "technologies": [
+   "solar"
+  ],
+  "countries": [
+   "PE"
+  ],
+  "region": "South America",
+  "sellers": [
+   {
+    "name": "Grenergy",
+    "role": "seller"
+   }
+  ],
+  "target": "Macarena and Locumba solar projects",
+  "capacityMW": 450,
+  "summary": "Grenergy signed a 15-year PPA in Peru covering about 900 GWh a year, around 80% of the output of its 209 MW Macarena and 241 MW Locumba solar projects.",
+  "details": "Supply starts in 2029. The projects are in Ica and Tacna in southern Peru and should produce more than 1.1 TWh a year. The buyer and price were not disclosed, though SolarQuarter describes the buyer as an investment-grade utility and the contract as Peru's largest renewable PPA.",
+  "context": "Grenergy has worked in Peru since 2015 and previously built and sold the Duna Huambos wind farm and the 100 MW Matarani solar plant. Translated from Spanish.",
+  "sources": [
+   {
+    "publisher": "El Periódico de la Energía",
+    "title": "Grenergy firma en Perú un PPA renovable de 900 GWh anuales durante 15 años con suministro desde 2029 (Grenergy signs a 900 GWh a year, 15-year renewable PPA in Peru, with supply from 2029)",
+    "url": "https://elperiodicodelaenergia.com/grenergy-firma-en-peru-un-ppa-renovable-de-900-gwh-anuales-durante-15-anos-con-suministro-desde-2029/",
+    "retrievedAt": "2026-12-01"
    }
   ]
  },
@@ -29004,6 +29298,54 @@
     "title": "NTPC Approves Joint Venture With EDF And Mauritius Subsidiary To Expand Renewable Energy Projects",
     "url": "https://solarquarter.com/2025/12/24/ntpc-approves-joint-venture-with-edf-and-mauritius-subsidiary-to-expand-renewable-energy-projects/",
     "retrievedAt": "2026-11-26"
+   }
+  ]
+ },
+ {
+  "id": "news-eef7bcfda9ef22d8",
+  "slug": "metlen-sells-588-mw-of-chilean-solar-with-1-610-mwh-of-storage-to-glenfarne-for-us-865-mil-eef7bc",
+  "isSample": false,
+  "date": "2025-12-24",
+  "type": "M&A",
+  "status": "announced",
+  "title": "METLEN sells 588 MW of Chilean solar with 1,610 MWh of storage to Glenfarne for US$865 million",
+  "technologies": [
+   "solar",
+   "storage"
+  ],
+  "countries": [
+   "CL"
+  ],
+  "region": "South America",
+  "buyers": [
+   {
+    "name": "Glenfarne Group",
+    "role": "acquirer"
+   }
+  ],
+  "sellers": [
+   {
+    "name": "METLEN Energy & Metals",
+    "role": "seller"
+   }
+  ],
+  "target": "Four Chilean solar and battery projects",
+  "value": {
+   "amount": 865000000,
+   "currency": "USD",
+   "usd": 865000000,
+   "disclosed": true
+  },
+  "capacityMW": 588,
+  "summary": "METLEN Energy & Metals agreed to sell four Chilean projects with 588 MW of operating solar and 1,610 MWh of co-located batteries to GAC RS Chile II, a Glenfarne subsidiary, for 865 million US dollars.",
+  "details": "The total consideration is subject to conditions being met. METLEN said the sale is part of its global asset rotation plan and reflects demand for hybrid solar and battery assets in Chile.",
+  "context": "Co-locating batteries with solar lets Chilean plants shift output into evening hours as midday prices fall. Translated from Spanish.",
+  "sources": [
+   {
+    "publisher": "Energía Estratégica",
+    "title": "Grupo Metlen vende portafolio de 588 MW solares y 1610 MWh BESS en Chile por USD 865 millones (Metlen sells a 588 MW solar and 1,610 MWh battery portfolio in Chile for 865 million US dollars)",
+    "url": "https://energiaestrategica.com/strategicenergy/es/notes/grupo-metlen-vende-portafolio-de-588-mw-solares-y-1610-mwh-bess-en-chile-por-usd-865-millones",
+    "retrievedAt": "2026-12-01"
    }
   ]
  },

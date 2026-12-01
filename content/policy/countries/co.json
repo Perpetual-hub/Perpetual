@@ -111,6 +111,21 @@
       ]
     },
     {
+      "date": "2025-09-01",
+      "precision": "month",
+      "kind": "other",
+      "effect": "positive",
+      "title": "CREG consults on rules to integrate battery storage into the grid and power market",
+      "segments": [
+        "utility"
+      ],
+      "sources": [
+        "ee_co_creg"
+      ],
+      "status": "proposed",
+      "detail": "Draft Resolution 701-103 of 2025 would recognise batteries as network assets when they relieve congestion, require the planning unit UPME to include them in the expansion plan, and set efficiency and availability standards."
+    },
+    {
       "date": "2024-05-01",
       "precision": "month",
       "kind": "plan",
@@ -203,6 +218,17 @@
       "accessed": "2026-11-28",
       "kind": "secondary",
       "published": "2026-04-23"
+    },
+    {
+      "id": "ee_co_creg",
+      "title": "CREG publishes a draft resolution to integrate battery projects in Colombia",
+      "publisher": "Energía Estratégica",
+      "url": "https://energiaestrategica.com/strategicenergy/es/notes/la-creg-publico-un-nuevo-proyecto-de-resolucion-para-la-integracion-de-proyectos-bess-en-colombia",
+      "accessed": "2026-12-01",
+      "kind": "secondary",
+      "published": "2025-09-22",
+      "language": "es",
+      "originalTitle": "La CREG publicó un nuevo proyecto de resolución para la integración de proyectos BESS en Colombia"
     }
   ],
   "gaps": "Contract terms, buyer credit, connection times and corporate buying rules were not covered by the sources reviewed."

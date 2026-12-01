@@ -102,6 +102,22 @@
   "redFlags": [],
   "events": [
     {
+      "date": "2026-06-08",
+      "precision": "day",
+      "kind": "plan",
+      "effect": "positive",
+      "title": "Council of Ministers approves the National Energy and Climate Plan, with 30 to 32% renewables by 2030",
+      "segments": [
+        "utility",
+        "ci"
+      ],
+      "sources": [
+        "epe_pl"
+      ],
+      "status": "active",
+      "detail": "The plan sets a renewable share of 30 to 32% of gross final energy consumption for 2030, alongside the auction system that supports new renewable generation. Coal still produced about 61% of Poland's power in 2025."
+    },
+    {
       "date": "2024-10-01",
       "precision": "month",
       "kind": "other",
@@ -211,6 +227,17 @@
       "accessed": "2026-11-28",
       "kind": "secondary",
       "published": "2026-04-23"
+    },
+    {
+      "id": "epe_pl",
+      "title": "Solar in Poland, auctions, PPAs and batteries",
+      "publisher": "El Periódico de la Energía",
+      "url": "https://elperiodicodelaenergia.com/la-fotovoltaica-arrasa-en-las-subastas-de-polonia-y-cambia-el-valor-de-los-ppa-y-las-baterias/",
+      "accessed": "2026-12-01",
+      "kind": "secondary",
+      "published": "2026-11-26",
+      "language": "es",
+      "originalTitle": "Fotovoltaica en Polonia: subastas, PPA y baterías"
     }
   ],
   "gaps": "Corporate PPA practice, grid connection and onshore wind siting rules were not covered by the sources reviewed, so commercial & industrial is not reviewed."

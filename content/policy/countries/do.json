@@ -117,6 +117,66 @@
       "sources": [
         "mer_do"
       ]
+    },
+    {
+      "date": "2026-02-20",
+      "precision": "day",
+      "kind": "auction",
+      "effect": "positive",
+      "title": "Bids open for the 600 MW renewable and battery tender, with 32 projects entered",
+      "segments": [
+        "utility"
+      ],
+      "sources": [
+        "ee_do_bids"
+      ],
+      "status": "active",
+      "detail": "Tender EDES-LP-NGR-01-2025 drew 32 solar and wind projects with about 2,960 MWp, almost five times the capacity on offer, for long-term contracts."
+    },
+    {
+      "date": "2026-02-01",
+      "precision": "month",
+      "kind": "decree",
+      "effect": "positive",
+      "title": "Decree 55-26 turns the transmission company ETED into a state corporation able to run standalone batteries",
+      "segments": [
+        "utility"
+      ],
+      "sources": [
+        "ee_do_eted"
+      ],
+      "status": "active",
+      "detail": "ETED gains operating autonomy and a wider remit that includes ancillary services, which lets it add grid-connected batteries without a change in law."
+    },
+    {
+      "date": "2026-01-01",
+      "precision": "month",
+      "kind": "decree",
+      "effect": "mixed",
+      "title": "Electricity regulator sets mandatory technical rules for batteries in renewable projects",
+      "segments": [
+        "utility"
+      ],
+      "sources": [
+        "ee_do_sie"
+      ],
+      "status": "active",
+      "detail": "Resolutions SIE-164-2025-MEM and SIE-178-2025-MEM require batteries in renewable plants to provide grid forming, black start, voltage and fast frequency support, and cap ramp rates. How these services will be paid is not yet defined."
+    },
+    {
+      "date": "2025-09-01",
+      "precision": "month",
+      "kind": "auction",
+      "effect": "positive",
+      "title": "Distributors launch a 600 MW renewable tender that makes battery storage mandatory",
+      "segments": [
+        "utility"
+      ],
+      "sources": [
+        "ee_do_ten"
+      ],
+      "status": "active",
+      "detail": "The tender for up to 600 MW of new generation is the first in the Caribbean to require battery storage in every awarded project."
     }
   ],
   "log": [],
@@ -147,6 +207,50 @@
       "accessed": "2026-11-28",
       "kind": "secondary",
       "published": "2026-04-14"
+    },
+    {
+      "id": "ee_do_ten",
+      "title": "What prices to expect in the Dominican Republic's new renewable tender",
+      "publisher": "Energía Estratégica",
+      "url": "https://energiaestrategica.com/strategicenergy/es/notes/que-precios-esperar-en-la-nueva-licitacion-renovable-de-republica-dominicana",
+      "accessed": "2026-12-01",
+      "kind": "secondary",
+      "published": "2025-09-15",
+      "language": "es",
+      "originalTitle": "¿Qué precios esperar en la nueva licitación renovable de República Dominicana?"
+    },
+    {
+      "id": "ee_do_sie",
+      "title": "Dominican Republic launches a mandatory technical framework for batteries",
+      "publisher": "Energía Estratégica",
+      "url": "https://energiaestrategica.com/strategicenergy/es/notes/republica-dominicana-lanzo-un-marco-tecnico-obligatorio-para-baterias-que-detalles-deben-considerar-los-proyectos",
+      "accessed": "2026-12-01",
+      "kind": "secondary",
+      "published": "2026-01-05",
+      "language": "es",
+      "originalTitle": "República Dominicana lanzó un marco técnico obligatorio para baterías: ¿Qué detalles deben considerar los proyectos?"
+    },
+    {
+      "id": "ee_do_eted",
+      "title": "Dominican Republic enables a new legal framework for batteries as its transmission company is transformed",
+      "publisher": "Energía Estratégica",
+      "url": "https://energiaestrategica.com/strategicenergy/es/notes/republica-dominicana-habilita-un-nuevo-marco-legal-para-baterias-en-medio-de-la-transformacion-de-su-empresa-de-transmision",
+      "accessed": "2026-12-01",
+      "kind": "secondary",
+      "published": "2026-02-05",
+      "language": "es",
+      "originalTitle": "República Dominicana habilita un nuevo marco legal para baterías en medio de la transformación de su empresa de transmisión"
+    },
+    {
+      "id": "ee_do_bids",
+      "title": "Dominican Republic opens bids today for the 600 MW tender with batteries",
+      "publisher": "Energía Estratégica",
+      "url": "https://energiaestrategica.com/strategicenergy/es/notes/republica-dominicana-abre-hoy-las-ofertas-para-adjudicar-la-licitacion-de-600-mw-con-bess",
+      "accessed": "2026-12-01",
+      "kind": "secondary",
+      "published": "2026-02-20",
+      "language": "es",
+      "originalTitle": "República Dominicana abre hoy las ofertas para adjudicar la licitación de 600 MW con BESS"
     }
   ],
   "gaps": "Contract terms, the distributors' payment record and grid connection times were not covered by the sources read."

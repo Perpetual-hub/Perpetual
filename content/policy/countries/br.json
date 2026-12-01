@@ -113,6 +113,21 @@
   "redFlags": [],
   "events": [
     {
+      "date": "2026-03-01",
+      "precision": "month",
+      "kind": "auction",
+      "effect": "positive",
+      "title": "Government confirms Brazil's first battery capacity auction, LRCAP Storage, for April 2026",
+      "segments": [
+        "utility"
+      ],
+      "sources": [
+        "ee_br_lrcap"
+      ],
+      "status": "announced",
+      "detail": "The energy minister said the auction would launch in April 2026. The rules went to consultation in November 2025, with a 30 MW minimum, four hours of full output and central dispatch by the system operator."
+    },
+    {
       "date": "2026-01-01",
       "precision": "month",
       "kind": "plan",
@@ -125,6 +140,22 @@
         "sq_br_curt"
       ],
       "status": "proposed"
+    },
+    {
+      "date": "2025-08-12",
+      "precision": "day",
+      "kind": "other",
+      "effect": "positive",
+      "title": "ANEEL publishes preliminary rules for energy storage, treating batteries as grid users",
+      "segments": [
+        "utility",
+        "ci"
+      ],
+      "sources": [
+        "ee_br_aneel"
+      ],
+      "status": "proposed",
+      "detail": "A technical note from the second consultation phase sets out access criteria and grid use contracts for storage. A third phase will cover aggregators and price formation."
     },
     {
       "date": "2025-06-27",
@@ -270,6 +301,28 @@
       "accessed": "2026-11-28",
       "kind": "secondary",
       "published": "2026-04-23"
+    },
+    {
+      "id": "ee_br_aneel",
+      "title": "ANEEL sets preliminary bases for storage systems in Brazil",
+      "publisher": "Energía Estratégica",
+      "url": "https://energiaestrategica.com/strategicenergy/es/notes/aneel-fija-las-bases-preliminares-para-sistemas-de-almacenamiento-en-brasil",
+      "accessed": "2026-12-01",
+      "kind": "secondary",
+      "published": "2025-08-12",
+      "language": "es",
+      "originalTitle": "ANEEL fija las bases preliminares para sistemas de almacenamiento en Brasil"
+    },
+    {
+      "id": "ee_br_lrcap",
+      "title": "Brazil's government sets a month for the first battery auction despite delays",
+      "publisher": "Energía Estratégica",
+      "url": "https://energiaestrategica.com/strategicenergy/es/notes/el-gobierno-de-brasil-fija-mes-para-el-lanzamiento-de-la-primera-subasta-de-baterias-pese-a-las-demoras",
+      "accessed": "2026-12-01",
+      "kind": "secondary",
+      "published": "2026-03-13",
+      "language": "es",
+      "originalTitle": "El Gobierno de Brasil fija mes para el lanzamiento de la primera subasta de baterías pese a las demoras"
     }
   ],
   "gaps": "Free market PPA terms, buyer credit and the details of curtailment compensation rules were not covered by the sources reviewed."

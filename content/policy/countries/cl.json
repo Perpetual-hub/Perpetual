@@ -104,6 +104,21 @@
   "redFlags": [],
   "events": [
     {
+      "date": "2025-07-11",
+      "precision": "day",
+      "kind": "decree",
+      "effect": "positive",
+      "title": "Consultation opens on changing the small-scale generation rules to let batteries sell energy and capacity",
+      "segments": [
+        "utility"
+      ],
+      "sources": [
+        "ee_cl_pmgd"
+      ],
+      "status": "proposed",
+      "detail": "The amendment to Supreme Decree 88 would let batteries at small distributed plants inject power using spare grid capacity in set time blocks, with charging capacity adjusted to regulated demand."
+    },
+    {
       "date": "2025-01-01",
       "precision": "year",
       "kind": "plan",
@@ -270,6 +285,17 @@
       "accessed": "2026-11-28",
       "kind": "secondary",
       "published": "2026-04-23"
+    },
+    {
+      "id": "ee_cl_pmgd",
+      "title": "Chile opens a consultation to change the PMGD rules and allow batteries",
+      "publisher": "Energía Estratégica",
+      "url": "https://energiaestrategica.com/strategicenergy/es/notes/fin-al-precio-estabilizado-gobierno-chileno-abre-consulta-para-modificar-el-reglamento-pmgd-y-permitir-participacion-bess",
+      "accessed": "2026-12-01",
+      "kind": "secondary",
+      "published": "2025-07-11",
+      "language": "es",
+      "originalTitle": "¿Fin al precio estabilizado? Gobierno chileno abre consulta para modificar el reglamento PMGD y permitir participación BESS"
     }
   ],
   "gaps": "Supply auction terms, PPA length, buyer credit and curtailment compensation were not covered by the sources reviewed. Commercial & industrial routes were not covered."

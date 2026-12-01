@@ -118,6 +118,21 @@
       ]
     },
     {
+      "date": "2026-11-01",
+      "precision": "month",
+      "kind": "auction",
+      "effect": "mixed",
+      "title": "Eskom Green seeks partners for up to 6 GW of renewables and storage, but strict lead bidder rules may exclude local developers",
+      "segments": [
+        "utility"
+      ],
+      "sources": [
+        "sq_za_eskom"
+      ],
+      "status": "active",
+      "detail": "The request for qualifications is part of a 14 GW pipeline to 2030. A lead member must alone have delivered a project of at least 240 MW and a portfolio of at least 800 MW."
+    },
+    {
       "date": "2026-10-01",
       "precision": "month",
       "kind": "tariff",
@@ -346,6 +361,15 @@
       "accessed": "2026-11-28",
       "kind": "secondary",
       "published": "2026-04-23"
+    },
+    {
+      "id": "sq_za_eskom",
+      "title": "South African Renewable Developers Face Barriers In Leading Eskom's 6 GW Clean Energy Tender",
+      "publisher": "SolarQuarter",
+      "url": "https://solarquarter.com/2026/11/24/south-african-renewable-developers-face-barriers-in-leading-eskoms-6-gw-clean-energy-tender/",
+      "accessed": "2026-12-01",
+      "kind": "secondary",
+      "published": "2026-11-24"
     }
   ],
   "gaps": "Exchange control rules and foreign ownership requirements were not covered by the sources reviewed, so the ownership gate is not rated. Eskom's payment record was not covered."
