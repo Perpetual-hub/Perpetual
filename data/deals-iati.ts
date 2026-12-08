@@ -6591,48 +6591,5 @@ export const iatiDeals: Deal[] = [
     "retrievedAt": "2026-11-11"
    }
   ]
- },
- {
-  "id": "iati-xm-dac-46004-49450-008-grnt0811",
-  "slug": "energy-access-project-46004-49450-008-grnt0811",
-  "isSample": false,
-  "date": "2021-12-07",
-  "type": "development finance",
-  "status": "completed",
-  "title": "Energy Access Project (XM-DAC-46004-49450-008-GRNT0811)",
-  "technologies": [
-   "hydro"
-  ],
-  "countries": [
-   "VU"
-  ],
-  "region": "Oceania",
-  "buyers": [
-   {
-    "name": "Asian Development Bank",
-    "role": "Lender"
-   }
-  ],
-  "sellers": [
-   {
-    "name": "Ministry of Finance & Economic Management",
-    "role": "Implementing Organisation"
-   }
-  ],
-  "value": {
-   "amount": 6000000,
-   "currency": "USD",
-   "usd": 6000000,
-   "disclosed": true
-  },
-  "summary": "Asian Development Bank committed US$6 million to this project, with the first commitment dated 7 December 2021, according to its published IATI data. Renewable energy (hydropower) makes up 100% of the project's sector allocation. Implementing organisation: Ministry of Finance & Economic Management. Status as reported: being implemented.",
-  "sources": [
-   {
-    "publisher": "Asian Development Bank (IATI, CC BY)",
-    "title": "Energy Access Project (XM-DAC-46004-49450-008-GRNT0811)",
-    "url": "https://www.adb.org/projects/49450-008/main",
-    "retrievedAt": "2026-11-11"
-   }
-  ]
  }
 ];
