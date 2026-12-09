@@ -2,7 +2,7 @@
   "country": "ZM",
   "status": "reviewed",
   "basis": "desk",
-  "lastReviewed": "2026-11-28",
+  "lastReviewed": "2026-12-09",
   "reviewer": "Perpetual",
   "summary": "Zambia targets 10,000 MW of generation by 2031 and has added capacity quickly since 2024, with the utility ZESCO tendering solar plants to independent producers. Funds can be moved out of the country easily.",
   "segments": {
@@ -22,8 +22,12 @@
           "sources": []
         },
         "buyer": {
-          "rating": "not_rated",
-          "sources": []
+          "rating": "unsupportive",
+          "sources": [
+            "iclgzm"
+          ],
+          "confidence": "medium",
+          "reason": "ZESCO is the main buyer, and investors cite concerns about off-taker creditworthiness and foreign exchange risk. Judgments against the state cannot be executed immediately."
         },
         "ownership": {
           "rating": "supportive",
@@ -34,8 +38,12 @@
           "reason": "Accounts may be held in foreign currency, and funds are easily transferred out of the country."
         },
         "build": {
-          "rating": "not_rated",
-          "sources": []
+          "rating": "mixed",
+          "sources": [
+            "iclgzm"
+          ],
+          "confidence": "medium",
+          "reason": "Projects need land, environmental and ERB approvals plus grid impact studies, while the 2024 Open Access Regulations give third parties access to the grid."
         },
         "stability": {
           "rating": "supportive",
@@ -57,8 +65,12 @@
     "ci": {
       "ratings": {
         "access": {
-          "rating": "not_rated",
-          "sources": []
+          "rating": "supportive",
+          "sources": [
+            "iclgzm"
+          ],
+          "confidence": "medium",
+          "reason": "The 2024 Open Access and Net Metering Regulations let eligible consumers buy from private producers over the grid and export surplus power."
         },
         "terms": {
           "rating": "not_rated",
@@ -77,12 +89,20 @@
           "reason": "Funds are easily transferred out of the country."
         },
         "build": {
-          "rating": "not_rated",
-          "sources": []
+          "rating": "supportive",
+          "sources": [
+            "iclgzm"
+          ],
+          "confidence": "medium",
+          "reason": "Solar project approval times were cut from over six months to 48 hours, and distribution access is governed by the 2024 Open Access Regulations."
         },
         "stability": {
-          "rating": "not_rated",
-          "sources": []
+          "rating": "mixed",
+          "sources": [
+            "iclgzm"
+          ],
+          "confidence": "medium",
+          "reason": "Drought exposed reliance on hydropower and prompted a series of new laws and regulations since 2024, so rules are changing quickly."
         }
       },
       "direction": {
@@ -123,7 +143,48 @@
       "expected": "2031-12-31"
     }
   ],
-  "log": [],
+  "log": [
+    {
+      "date": "2026-12-09",
+      "segment": "utility",
+      "question": "Offtaker & Payment Risk",
+      "from": "Not Rated",
+      "to": "Unsupportive",
+      "reason": "ZESCO is the main buyer, and investors cite concerns about off-taker creditworthiness and foreign exchange risk. Judgments against the state cannot be executed immediately."
+    },
+    {
+      "date": "2026-12-09",
+      "segment": "utility",
+      "question": "Permitting & Grid Access",
+      "from": "Not Rated",
+      "to": "Mixed",
+      "reason": "Projects need land, environmental and ERB approvals plus grid impact studies, while the 2024 Open Access Regulations give third parties access to the grid."
+    },
+    {
+      "date": "2026-12-09",
+      "segment": "ci",
+      "question": "Market Access",
+      "from": "Not Rated",
+      "to": "Supportive",
+      "reason": "The 2024 Open Access and Net Metering Regulations let eligible consumers buy from private producers over the grid and export surplus power."
+    },
+    {
+      "date": "2026-12-09",
+      "segment": "ci",
+      "question": "Permitting & Grid Access",
+      "from": "Not Rated",
+      "to": "Supportive",
+      "reason": "Solar project approval times were cut from over six months to 48 hours, and distribution access is governed by the 2024 Open Access Regulations."
+    },
+    {
+      "date": "2026-12-09",
+      "segment": "ci",
+      "question": "Regulatory Stability",
+      "from": "Not Rated",
+      "to": "Mixed",
+      "reason": "Drought exposed reliance on hydropower and prompted a series of new laws and regulations since 2024, so rules are changing quickly."
+    }
+  ],
   "sources": [
     {
       "id": "sq_zm_10gw",
@@ -151,6 +212,14 @@
       "accessed": "2026-11-28",
       "kind": "secondary",
       "published": "2026-03-23"
+    },
+    {
+      "id": "iclgzm",
+      "title": "Renewable Energy Laws and Regulations 2027, Zambia",
+      "publisher": "ICLG",
+      "url": "https://iclg.com/practice-areas/renewable-energy-laws-and-regulations/zambia",
+      "accessed": "2026-12-09",
+      "kind": "secondary"
     }
   ],
   "gaps": "PPA terms, ZESCO's payment record and grid access were not covered by the sources reviewed."

@@ -2,7 +2,7 @@
   "country": "RO",
   "status": "reviewed",
   "basis": "desk",
-  "lastReviewed": "2026-11-28",
+  "lastReviewed": "2026-12-09",
   "reviewer": "Perpetual",
   "summary": "Romania introduced two-way Contracts for Difference with auctions for 2 GW in 2024 and 3 GW in 2025, and passed a law for Black Sea offshore wind. There are no foreign exchange restrictions, and EU recovery funds back new solar, wind and storage.",
   "segments": {
@@ -65,12 +65,20 @@
     "ci": {
       "ratings": {
         "access": {
-          "rating": "not_rated",
-          "sources": []
+          "rating": "supportive",
+          "sources": [
+            "iclgro"
+          ],
+          "confidence": "medium",
+          "reason": "Romanian law recognises prosumers, who can self-consume, store and sell surplus power to the grid, alongside other commercial producers."
         },
         "terms": {
-          "rating": "not_rated",
-          "sources": []
+          "rating": "supportive",
+          "sources": [
+            "iclgro"
+          ],
+          "confidence": "medium",
+          "reason": "EU-funded grants, tax benefits and simplified permitting support commercial projects, and prosumers can sell surplus power."
         },
         "buyer": {
           "rating": "not_rated",
@@ -173,7 +181,24 @@
       ]
     }
   ],
-  "log": [],
+  "log": [
+    {
+      "date": "2026-12-09",
+      "segment": "ci",
+      "question": "Market Access",
+      "from": "Not Rated",
+      "to": "Supportive",
+      "reason": "Romanian law recognises prosumers, who can self-consume, store and sell surplus power to the grid, alongside other commercial producers."
+    },
+    {
+      "date": "2026-12-09",
+      "segment": "ci",
+      "question": "Revenue Bankability",
+      "from": "Not Rated",
+      "to": "Supportive",
+      "reason": "EU-funded grants, tax benefits and simplified permitting support commercial projects, and prosumers can sell surplus power."
+    }
+  ],
   "sources": [
     {
       "id": "cmsro",
@@ -218,6 +243,14 @@
       "accessed": "2026-11-28",
       "kind": "secondary",
       "published": "2026-03-10"
+    },
+    {
+      "id": "iclgro",
+      "title": "Renewable Energy Laws and Regulations 2027, Romania",
+      "publisher": "ICLG",
+      "url": "https://iclg.com/practice-areas/renewable-energy-laws-and-regulations/romania",
+      "accessed": "2026-12-09",
+      "kind": "secondary"
     }
   ],
   "gaps": "Corporate buying routes, buyer credit and connection times were not covered by the sources reviewed, so commercial & industrial is not reviewed. Earlier changes to green certificate support were not covered either."

@@ -2,7 +2,7 @@
   "country": "TW",
   "status": "reviewed",
   "basis": "desk",
-  "lastReviewed": "2026-11-26",
+  "lastReviewed": "2026-12-09",
   "reviewer": "Perpetual",
   "summary": "Taiwan allows corporate PPAs and runs offshore wind allocation rounds, with Round 3.3 opened in April 2026. Financing and grid delays remain the main constraints. Key ownership and money rules were not confirmed.",
   "segments": {
@@ -29,8 +29,12 @@
           "sources": []
         },
         "ownership": {
-          "rating": "not_rated",
-          "sources": []
+          "rating": "supportive",
+          "sources": [
+            "tgtwtr"
+          ],
+          "confidence": "low",
+          "reason": "There are no foreign exchange controls on approved investment, and capital and profits can be repatriated, though foreign investments need approval."
         },
         "build": {
           "rating": "mixed",
@@ -65,24 +69,38 @@
           "reason": "The 2017 Electricity Act amendment allows renewable generators to sell directly to end users, and corporate PPA rules were later relaxed."
         },
         "terms": {
-          "rating": "not_rated",
-          "sources": []
+          "rating": "mixed",
+          "sources": [
+            "ap_tw_fit24",
+            "sq_tw_fit26"
+          ],
+          "confidence": "medium",
+          "reason": "Feed-in tariffs are reset every year, with a small cut for solar in 2024, so long-term prices depend on the year of approval."
         },
         "buyer": {
           "rating": "not_rated",
           "sources": []
         },
         "ownership": {
-          "rating": "not_rated",
-          "sources": []
+          "rating": "supportive",
+          "sources": [
+            "tgtwtr"
+          ],
+          "confidence": "low",
+          "reason": "There are no foreign exchange controls on approved investment, and capital and profits can be repatriated, though foreign investments need approval."
         },
         "build": {
           "rating": "not_rated",
           "sources": []
         },
         "stability": {
-          "rating": "not_rated",
-          "sources": []
+          "rating": "mixed",
+          "sources": [
+            "eb_tw_delay",
+            "eb_tw_ban"
+          ],
+          "confidence": "medium",
+          "reason": "The 20% renewable target was pushed beyond 2026, and in 2025 parliament banned ground-mounted and floating solar in protected areas."
         }
       },
       "direction": {
@@ -163,7 +181,40 @@
       ]
     }
   ],
-  "log": [],
+  "log": [
+    {
+      "date": "2026-12-09",
+      "segment": "utility",
+      "question": "Ownership & Capital Mobility",
+      "from": "Not Rated",
+      "to": "Supportive",
+      "reason": "There are no foreign exchange controls on approved investment, and capital and profits can be repatriated, though foreign investments need approval."
+    },
+    {
+      "date": "2026-12-09",
+      "segment": "ci",
+      "question": "Ownership & Capital Mobility",
+      "from": "Not Rated",
+      "to": "Supportive",
+      "reason": "There are no foreign exchange controls on approved investment, and capital and profits can be repatriated, though foreign investments need approval."
+    },
+    {
+      "date": "2026-12-09",
+      "segment": "ci",
+      "question": "Regulatory Stability",
+      "from": "Not Rated",
+      "to": "Mixed",
+      "reason": "The 20% renewable target was pushed beyond 2026, and in 2025 parliament banned ground-mounted and floating solar in protected areas."
+    },
+    {
+      "date": "2026-12-09",
+      "segment": "ci",
+      "question": "Revenue Bankability",
+      "from": "Not Rated",
+      "to": "Mixed",
+      "reason": "Feed-in tariffs are reset every year, with a small cut for solar in 2024, so long-term prices depend on the year of approval."
+    }
+  ],
   "sources": [
     {
       "id": "pm",
@@ -235,6 +286,15 @@
       "accessed": "2026-11-28",
       "kind": "secondary",
       "published": "2026-08-26"
+    },
+    {
+      "id": "tgtwtr",
+      "title": "Taiwan Country Commercial Guide, trade financing",
+      "publisher": "US International Trade Administration",
+      "url": "https://www.trade.gov/country-commercial-guides/taiwan-trade-financing",
+      "accessed": "2026-12-09",
+      "kind": "secondary",
+      "published": "2025-12-10"
     }
   ],
   "gaps": "Foreign ownership and money transfer rules, Taipower payment practice and curtailment were not confirmed from sources we could read, so the ownership gate is not rated."

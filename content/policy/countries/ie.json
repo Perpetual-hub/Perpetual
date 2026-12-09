@@ -2,19 +2,27 @@
   "country": "IE",
   "status": "reviewed",
   "basis": "desk",
-  "lastReviewed": "2026-11-28",
+  "lastReviewed": "2026-12-09",
   "reviewer": "Perpetual",
   "summary": "Ireland supports small renewable projects with a guaranteed premium tariff without auction since 2024, and capital and profits can be repatriated freely.",
   "segments": {
     "utility": {
       "ratings": {
         "access": {
-          "rating": "not_rated",
-          "sources": []
+          "rating": "supportive",
+          "sources": [
+            "acer_ppa"
+          ],
+          "confidence": "medium",
+          "reason": "RESS auctions award two-way contracts for difference to suppliers that hold PPAs, and corporate PPAs, led by data centres, are common."
         },
         "terms": {
-          "rating": "not_rated",
-          "sources": []
+          "rating": "supportive",
+          "sources": [
+            "acer_ppa"
+          ],
+          "confidence": "medium",
+          "reason": "PPAs run 16 to 20 years on average, with prices freely negotiated and backed by RESS contracts for difference."
         },
         "buyer": {
           "rating": "not_rated",
@@ -29,8 +37,12 @@
           "reason": "There are no restrictions on inward investment or repatriating capital and profits."
         },
         "build": {
-          "rating": "not_rated",
-          "sources": []
+          "rating": "mixed",
+          "sources": [
+            "acer_ppa"
+          ],
+          "confidence": "medium",
+          "reason": "The mismatch between where power is made and used is worsening grid congestion and curtailment."
         },
         "stability": {
           "rating": "not_rated",
@@ -74,8 +86,12 @@
           "reason": "No restrictions on repatriating capital and profits."
         },
         "build": {
-          "rating": "not_rated",
-          "sources": []
+          "rating": "mixed",
+          "sources": [
+            "acer_ppa"
+          ],
+          "confidence": "medium",
+          "reason": "Grid congestion and curtailment risk affect projects serving corporate buyers too."
         },
         "stability": {
           "rating": "not_rated",
@@ -107,7 +123,40 @@
       ]
     }
   ],
-  "log": [],
+  "log": [
+    {
+      "date": "2026-12-09",
+      "segment": "utility",
+      "question": "Market Access",
+      "from": "Not Rated",
+      "to": "Supportive",
+      "reason": "RESS auctions award two-way contracts for difference to suppliers that hold PPAs, and corporate PPAs, led by data centres, are common."
+    },
+    {
+      "date": "2026-12-09",
+      "segment": "utility",
+      "question": "Revenue Bankability",
+      "from": "Not Rated",
+      "to": "Supportive",
+      "reason": "PPAs run 16 to 20 years on average, with prices freely negotiated and backed by RESS contracts for difference."
+    },
+    {
+      "date": "2026-12-09",
+      "segment": "utility",
+      "question": "Permitting & Grid Access",
+      "from": "Not Rated",
+      "to": "Mixed",
+      "reason": "The mismatch between where power is made and used is worsening grid congestion and curtailment."
+    },
+    {
+      "date": "2026-12-09",
+      "segment": "ci",
+      "question": "Permitting & Grid Access",
+      "from": "Not Rated",
+      "to": "Mixed",
+      "reason": "Grid congestion and curtailment risk affect projects serving corporate buyers too."
+    }
+  ],
   "sources": [
     {
       "id": "sq_ie_sres",
@@ -126,6 +175,15 @@
       "accessed": "2026-11-28",
       "kind": "secondary",
       "published": "2026-02-02"
+    },
+    {
+      "id": "acer_ppa",
+      "title": "Power Purchase Agreements country sheets, Monitoring Report 2025",
+      "publisher": "ACER, EU Agency for the Cooperation of Energy Regulators",
+      "url": "https://www.acer.europa.eu/sites/default/files/documents/Publications_annex/ACER-PPA-Country-sheets-2025.pdf",
+      "accessed": "2026-12-09",
+      "kind": "secondary",
+      "published": "2025-11-05"
     }
   ],
   "gaps": "Utility-scale auction terms, grid connection and permitting were not covered by the sources reviewed."

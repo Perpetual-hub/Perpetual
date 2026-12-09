@@ -2,7 +2,7 @@
   "country": "NP",
   "status": "reviewed",
   "basis": "desk",
-  "lastReviewed": "2026-11-28",
+  "lastReviewed": "2026-12-09",
   "reviewer": "Perpetual",
   "summary": "Nepal's power is mostly hydro, the state utility has started auctioning solar, and a green energy policy framework is being prepared.",
   "segments": {
@@ -26,8 +26,12 @@
           "sources": []
         },
         "ownership": {
-          "rating": "not_rated",
-          "sources": []
+          "rating": "supportive",
+          "sources": [
+            "tgnptr"
+          ],
+          "confidence": "low",
+          "reason": "The rupee is convertible for current transactions, and since December 2025 investors can repatriate profits through commercial banks without central bank approval."
         },
         "build": {
           "rating": "not_rated",
@@ -63,8 +67,12 @@
           "sources": []
         },
         "ownership": {
-          "rating": "not_rated",
-          "sources": []
+          "rating": "supportive",
+          "sources": [
+            "tgnptr"
+          ],
+          "confidence": "low",
+          "reason": "The rupee is convertible for current transactions, and since December 2025 investors can repatriate profits through commercial banks without central bank approval."
         },
         "build": {
           "rating": "not_rated",
@@ -134,7 +142,24 @@
       ]
     }
   ],
-  "log": [],
+  "log": [
+    {
+      "date": "2026-12-09",
+      "segment": "utility",
+      "question": "Ownership & Capital Mobility",
+      "from": "Not Rated",
+      "to": "Supportive",
+      "reason": "The rupee is convertible for current transactions, and since December 2025 investors can repatriate profits through commercial banks without central bank approval."
+    },
+    {
+      "date": "2026-12-09",
+      "segment": "ci",
+      "question": "Ownership & Capital Mobility",
+      "from": "Not Rated",
+      "to": "Supportive",
+      "reason": "The rupee is convertible for current transactions, and since December 2025 investors can repatriate profits through commercial banks without central bank approval."
+    }
+  ],
   "sources": [
     {
       "id": "mer_np1",
@@ -171,6 +196,15 @@
       "accessed": "2026-12-01",
       "kind": "secondary",
       "published": "2026-12-01"
+    },
+    {
+      "id": "tgnptr",
+      "title": "Nepal Country Commercial Guide, trade financing",
+      "publisher": "US International Trade Administration",
+      "url": "https://www.trade.gov/country-commercial-guides/nepal-trade-financing",
+      "accessed": "2026-12-09",
+      "kind": "secondary",
+      "published": "2026-06-15"
     }
   ],
   "gaps": "Contract terms, foreign ownership, currency rules, grid access and commercial & industrial buying routes were not covered by the sources read."

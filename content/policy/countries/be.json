@@ -2,7 +2,7 @@
   "country": "BE",
   "status": "reviewed",
   "basis": "desk",
-  "lastReviewed": "2026-11-28",
+  "lastReviewed": "2026-12-09",
   "reviewer": "Perpetual",
   "summary": "Belgium is building its first offshore wind farm in the Princess Elisabeth Zone with €2.04 billion of state support approved in 2026. Onshore wind permits in Flanders were disrupted by court rulings, and capital moves freely.",
   "segments": {
@@ -60,12 +60,20 @@
     "ci": {
       "ratings": {
         "access": {
-          "rating": "not_rated",
-          "sources": []
+          "rating": "supportive",
+          "sources": [
+            "acer_ppa"
+          ],
+          "confidence": "medium",
+          "reason": "Belgium has an established corporate PPA market, about 4% of PPAs signed in the EU and Norway in 2024, with chemicals, data centres and manufacturing as main buyers."
         },
         "terms": {
-          "rating": "not_rated",
-          "sources": []
+          "rating": "mixed",
+          "sources": [
+            "acer_ppa"
+          ],
+          "confidence": "medium",
+          "reason": "PPAs typically run 6 to 10 years, but more frequent negative prices make risk allocation and bankability harder to agree."
         },
         "buyer": {
           "rating": "not_rated",
@@ -84,8 +92,12 @@
           "sources": []
         },
         "stability": {
-          "rating": "not_rated",
-          "sources": []
+          "rating": "mixed",
+          "sources": [
+            "bm_be_wal"
+          ],
+          "confidence": "medium",
+          "reason": "In Wallonia net metering ended for homes and green certificate revenue fell, and the framework for third-party investment may no longer fit the market."
         }
       },
       "direction": {
@@ -111,7 +123,32 @@
       ]
     }
   ],
-  "log": [],
+  "log": [
+    {
+      "date": "2026-12-09",
+      "segment": "ci",
+      "question": "Market Access",
+      "from": "Not Rated",
+      "to": "Supportive",
+      "reason": "Belgium has an established corporate PPA market, about 4% of PPAs signed in the EU and Norway in 2024, with chemicals, data centres and manufacturing as main buyers."
+    },
+    {
+      "date": "2026-12-09",
+      "segment": "ci",
+      "question": "Revenue Bankability",
+      "from": "Not Rated",
+      "to": "Mixed",
+      "reason": "PPAs typically run 6 to 10 years, but more frequent negative prices make risk allocation and bankability harder to agree."
+    },
+    {
+      "date": "2026-12-09",
+      "segment": "ci",
+      "question": "Regulatory Stability",
+      "from": "Not Rated",
+      "to": "Mixed",
+      "reason": "In Wallonia net metering ended for homes and green certificate revenue fell, and the framework for third-party investment may no longer fit the market."
+    }
+  ],
   "sources": [
     {
       "id": "sq_be_osw",
@@ -139,6 +176,24 @@
       "accessed": "2026-11-28",
       "kind": "secondary",
       "published": "2026-03-20"
+    },
+    {
+      "id": "acer_ppa",
+      "title": "Power Purchase Agreements country sheets, Monitoring Report 2025",
+      "publisher": "ACER, EU Agency for the Cooperation of Energy Regulators",
+      "url": "https://www.acer.europa.eu/sites/default/files/documents/Publications_annex/ACER-PPA-Country-sheets-2025.pdf",
+      "accessed": "2026-12-09",
+      "kind": "secondary",
+      "published": "2025-11-05"
+    },
+    {
+      "id": "bm_be_wal",
+      "title": "Belgium, Third-Party Energy Investments in Wallonia",
+      "publisher": "Baker McKenzie",
+      "url": "https://www.bakermckenzie.com/en/insight/publications/2026/03/belgium-third-party-energy-investments-in-wallonia",
+      "accessed": "2026-12-09",
+      "kind": "secondary",
+      "published": "2026-03-01"
     }
   ],
   "gaps": "Onshore support, PPA terms and buyer credit were not covered by the sources reviewed."

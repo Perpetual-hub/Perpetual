@@ -2,7 +2,7 @@
   "country": "DK",
   "status": "reviewed",
   "basis": "desk",
-  "lastReviewed": "2026-11-28",
+  "lastReviewed": "2026-12-09",
   "reviewer": "Perpetual",
   "summary": "Denmark gets over 85% of its electricity from renewables and supports large and offshore projects through tenders with price support, while corporate PPAs are common. Grid capacity is now tight, and Energinet paused all new connections for three months in early 2026.",
   "segments": {
@@ -25,12 +25,20 @@
           "reason": "Tenders can include CfD-style or premium-style price support."
         },
         "buyer": {
-          "rating": "not_rated",
-          "sources": []
+          "rating": "supportive",
+          "sources": [
+            "iclgdk"
+          ],
+          "confidence": "medium",
+          "reason": "The state and public authorities can be sued and held liable under Danish law, so contracts with them are enforceable."
         },
         "ownership": {
-          "rating": "not_rated",
-          "sources": []
+          "rating": "supportive",
+          "sources": [
+            "iclgdk"
+          ],
+          "confidence": "medium",
+          "reason": "Foreign acquisitions of 10% or more in critical sectors need prior approval under the 2021 Investment Screening Act, but funds move freely across borders."
         },
         "build": {
           "rating": "unsupportive",
@@ -68,16 +76,28 @@
           "reason": "Large companies commonly use corporate PPAs, and PPA products for small and midsize businesses have appeared."
         },
         "terms": {
-          "rating": "not_rated",
-          "sources": []
+          "rating": "mixed",
+          "sources": [
+            "iclgdk"
+          ],
+          "confidence": "medium",
+          "reason": "Feed-in supplements for small distributed projects ended in 2020. Tax exemptions and grid fee reductions still support self-consumption, but there is no guaranteed price."
         },
         "buyer": {
-          "rating": "not_rated",
-          "sources": []
+          "rating": "supportive",
+          "sources": [
+            "iclgdk"
+          ],
+          "confidence": "medium",
+          "reason": "Commercial contracts are enforceable in the Danish courts, including against public bodies."
         },
         "ownership": {
-          "rating": "not_rated",
-          "sources": []
+          "rating": "supportive",
+          "sources": [
+            "iclgdk"
+          ],
+          "confidence": "medium",
+          "reason": "The same screening rules apply, with free transfer of funds."
         },
         "build": {
           "rating": "unsupportive",
@@ -135,7 +155,48 @@
       ]
     }
   ],
-  "log": [],
+  "log": [
+    {
+      "date": "2026-12-09",
+      "segment": "utility",
+      "question": "Ownership & Capital Mobility",
+      "from": "Not Rated",
+      "to": "Supportive",
+      "reason": "Foreign acquisitions of 10% or more in critical sectors need prior approval under the 2021 Investment Screening Act, but funds move freely across borders."
+    },
+    {
+      "date": "2026-12-09",
+      "segment": "ci",
+      "question": "Ownership & Capital Mobility",
+      "from": "Not Rated",
+      "to": "Supportive",
+      "reason": "The same screening rules apply, with free transfer of funds."
+    },
+    {
+      "date": "2026-12-09",
+      "segment": "utility",
+      "question": "Offtaker & Payment Risk",
+      "from": "Not Rated",
+      "to": "Supportive",
+      "reason": "The state and public authorities can be sued and held liable under Danish law, so contracts with them are enforceable."
+    },
+    {
+      "date": "2026-12-09",
+      "segment": "ci",
+      "question": "Offtaker & Payment Risk",
+      "from": "Not Rated",
+      "to": "Supportive",
+      "reason": "Commercial contracts are enforceable in the Danish courts, including against public bodies."
+    },
+    {
+      "date": "2026-12-09",
+      "segment": "ci",
+      "question": "Revenue Bankability",
+      "from": "Not Rated",
+      "to": "Mixed",
+      "reason": "Feed-in supplements for small distributed projects ended in 2020. Tax exemptions and grid fee reductions still support self-consumption, but there is no guaranteed price."
+    }
+  ],
   "sources": [
     {
       "id": "l5dk",
@@ -163,6 +224,14 @@
       "accessed": "2026-11-28",
       "kind": "primary",
       "published": "2025-11-20"
+    },
+    {
+      "id": "iclgdk",
+      "title": "Renewable Energy Laws and Regulations 2027, Denmark",
+      "publisher": "ICLG",
+      "url": "https://iclg.com/practice-areas/renewable-energy-laws-and-regulations/denmark",
+      "accessed": "2026-12-09",
+      "kind": "secondary"
     }
   ],
   "gaps": "Foreign ownership rules and transfer of profits were not covered by the sources reviewed, so the ownership gate is not rated. Buyer credit and contract length are also not established."

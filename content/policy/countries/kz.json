@@ -2,7 +2,7 @@
   "country": "KZ",
   "status": "reviewed",
   "basis": "desk",
-  "lastReviewed": "2026-11-28",
+  "lastReviewed": "2026-12-09",
   "reviewer": "Perpetual",
   "summary": "Kazakhstan runs scheduled renewable auctions, 1,810 MW in 2025, and lets non-residents transfer dividends freely. It may still miss its 15% renewable target for 2030.",
   "segments": {
@@ -17,8 +17,12 @@
           "reason": "The Ministry of Energy approved a 2025 auction schedule for 1,810 MW of renewables."
         },
         "terms": {
-          "rating": "not_rated",
-          "sources": []
+          "rating": "mixed",
+          "sources": [
+            "iclgkz"
+          ],
+          "confidence": "medium",
+          "reason": "Auction winners get 20-year PPAs with guaranteed purchase, a reserve fund and annual indexation, but tenge volatility and no indexation during construction remain barriers."
         },
         "buyer": {
           "rating": "not_rated",
@@ -33,8 +37,12 @@
           "reason": "IMF commitments prohibit restrictions on conversion or repatriation of profits, and non-residents can transfer dividends freely."
         },
         "build": {
-          "rating": "not_rated",
-          "sources": []
+          "rating": "mixed",
+          "sources": [
+            "iclgkz"
+          ],
+          "confidence": "low",
+          "reason": "Connection needs a power scheme agreed with the grid operator KEGOC, and land use rights come through the auction siting plan. Typical timelines are not published."
         },
         "stability": {
           "rating": "mixed",
@@ -56,16 +64,24 @@
     "ci": {
       "ratings": {
         "access": {
-          "rating": "not_rated",
-          "sources": []
+          "rating": "mixed",
+          "sources": [
+            "iclgkz"
+          ],
+          "confidence": "low",
+          "reason": "The law sets no separate rules for distributed or commercial projects, and end users have no green power purchasing option."
         },
         "terms": {
           "rating": "not_rated",
           "sources": []
         },
         "buyer": {
-          "rating": "not_rated",
-          "sources": []
+          "rating": "supportive",
+          "sources": [
+            "iclgkz"
+          ],
+          "confidence": "low",
+          "reason": "Claims can be pursued in the courts, including against government bodies, without particular difficulty."
         },
         "ownership": {
           "rating": "supportive",
@@ -76,8 +92,12 @@
           "reason": "Dividends can be transferred freely."
         },
         "build": {
-          "rating": "not_rated",
-          "sources": []
+          "rating": "mixed",
+          "sources": [
+            "iclgkz"
+          ],
+          "confidence": "low",
+          "reason": "The same connection process through the grid operator applies."
         },
         "stability": {
           "rating": "not_rated",
@@ -137,7 +157,48 @@
       "detail": "Plan guiding Kazakhstan's energy sector in the medium-term, outlining the development of an additional 26 GW of installed capacity in Kazakhstan by 2035, including 8.4 GW of renewable energy and 2.4 GW of nuclear."
     }
   ],
-  "log": [],
+  "log": [
+    {
+      "date": "2026-12-09",
+      "segment": "utility",
+      "question": "Revenue Bankability",
+      "from": "Not Rated",
+      "to": "Mixed",
+      "reason": "Auction winners get 20-year PPAs with guaranteed purchase, a reserve fund and annual indexation, but tenge volatility and no indexation during construction remain barriers."
+    },
+    {
+      "date": "2026-12-09",
+      "segment": "utility",
+      "question": "Permitting & Grid Access",
+      "from": "Not Rated",
+      "to": "Mixed",
+      "reason": "Connection needs a power scheme agreed with the grid operator KEGOC, and land use rights come through the auction siting plan. Typical timelines are not published."
+    },
+    {
+      "date": "2026-12-09",
+      "segment": "ci",
+      "question": "Market Access",
+      "from": "Not Rated",
+      "to": "Mixed",
+      "reason": "The law sets no separate rules for distributed or commercial projects, and end users have no green power purchasing option."
+    },
+    {
+      "date": "2026-12-09",
+      "segment": "ci",
+      "question": "Permitting & Grid Access",
+      "from": "Not Rated",
+      "to": "Mixed",
+      "reason": "The same connection process through the grid operator applies."
+    },
+    {
+      "date": "2026-12-09",
+      "segment": "ci",
+      "question": "Offtaker & Payment Risk",
+      "from": "Not Rated",
+      "to": "Supportive",
+      "reason": "Claims can be pursued in the courts, including against government bodies, without particular difficulty."
+    }
+  ],
   "sources": [
     {
       "id": "sq_kz_auc",
@@ -174,6 +235,14 @@
       "accessed": "2026-11-28",
       "kind": "secondary",
       "published": "2026-04-23"
+    },
+    {
+      "id": "iclgkz",
+      "title": "Renewable Energy Laws and Regulations 2023, Kazakhstan",
+      "publisher": "ICLG",
+      "url": "https://iclg.com/practice-areas/renewable-energy-laws-and-regulations/kazakhstan",
+      "accessed": "2026-12-09",
+      "kind": "secondary"
     }
   ],
   "gaps": "PPA terms, buyer credit and grid access were not covered by the sources reviewed."

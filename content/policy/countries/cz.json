@@ -2,7 +2,7 @@
   "country": "CZ",
   "status": "reviewed",
   "basis": "desk",
-  "lastReviewed": "2026-11-28",
+  "lastReviewed": "2026-12-09",
   "reviewer": "Perpetual",
   "summary": "The Czech Republic eased renewable permitting in 2023 and has a legal framework for bankable long-term PPAs, though the corporate PPA market is still small. Auctions for wind support were legislated, and profits can be repatriated.",
   "segments": {
@@ -17,8 +17,12 @@
           "reason": "An auction framework for wind support has been adopted, but the sources did not confirm auctions running."
         },
         "terms": {
-          "rating": "not_rated",
-          "sources": []
+          "rating": "mixed",
+          "sources": [
+            "acer_ppa"
+          ],
+          "confidence": "medium",
+          "reason": "PPAs typically run 6 to 10 years with no contracts for difference, and negative prices make bankability harder to agree."
         },
         "buyer": {
           "rating": "not_rated",
@@ -41,8 +45,12 @@
           "reason": "Permitting was eased in 2023, but grid operators face growing pressure from new connections."
         },
         "stability": {
-          "rating": "not_rated",
-          "sources": []
+          "rating": "supportive",
+          "sources": [
+            "acer_ppa"
+          ],
+          "confidence": "medium",
+          "reason": "The 2024 national energy and climate plan sets a 30% renewables target for 2030, up from 17.7% in 2021."
         }
       },
       "direction": {
@@ -122,7 +130,24 @@
       ]
     }
   ],
-  "log": [],
+  "log": [
+    {
+      "date": "2026-12-09",
+      "segment": "utility",
+      "question": "Regulatory Stability",
+      "from": "Not Rated",
+      "to": "Supportive",
+      "reason": "The 2024 national energy and climate plan sets a 30% renewables target for 2030, up from 17.7% in 2021."
+    },
+    {
+      "date": "2026-12-09",
+      "segment": "utility",
+      "question": "Revenue Bankability",
+      "from": "Not Rated",
+      "to": "Mixed",
+      "reason": "PPAs typically run 6 to 10 years with no contracts for difference, and negative prices make bankability harder to agree."
+    }
+  ],
   "sources": [
     {
       "id": "cmscz",
@@ -140,6 +165,15 @@
       "url": "https://www.trade.gov/country-commercial-guides/czech-republic-trade-financing",
       "accessed": "2026-11-28",
       "kind": "secondary"
+    },
+    {
+      "id": "acer_ppa",
+      "title": "Power Purchase Agreements country sheets, Monitoring Report 2025",
+      "publisher": "ACER, EU Agency for the Cooperation of Energy Regulators",
+      "url": "https://www.acer.europa.eu/sites/default/files/documents/Publications_annex/ACER-PPA-Country-sheets-2025.pdf",
+      "accessed": "2026-12-09",
+      "kind": "secondary",
+      "published": "2025-11-05"
     }
   ],
   "gaps": "Rule stability, including the 2011 solar levy and later changes, and the status of wind auctions were not established from the sources reviewed."

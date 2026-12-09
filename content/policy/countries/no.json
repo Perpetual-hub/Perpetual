@@ -2,7 +2,7 @@
   "country": "NO",
   "status": "reviewed",
   "basis": "desk",
-  "lastReviewed": "2026-11-28",
+  "lastReviewed": "2026-12-09",
   "reviewer": "Perpetual",
   "summary": "Norway is opening offshore wind with a 15-year two-way Contract for Difference for Sørlige Nordsjø II and aims to open areas for 30 GW by 2040. Grid constraints affect several regions, and a resource rent tax on onshore wind from 2024 made the climate less predictable.",
   "segments": {
@@ -66,16 +66,24 @@
     "ci": {
       "ratings": {
         "access": {
-          "rating": "not_rated",
-          "sources": []
+          "rating": "supportive",
+          "sources": [
+            "acer_ppa"
+          ],
+          "confidence": "medium",
+          "reason": "Norway has a mature corporate PPA market, led by metals, hydrogen and chemicals buyers, with private PPA platforms in operation."
         },
         "terms": {
           "rating": "not_rated",
           "sources": []
         },
         "buyer": {
-          "rating": "not_rated",
-          "sources": []
+          "rating": "supportive",
+          "sources": [
+            "acer_ppa"
+          ],
+          "confidence": "medium",
+          "reason": "State-owned Eksfin guarantees producers against buyer default for eligible industries, covering up to 80% of losses."
         },
         "ownership": {
           "rating": "mixed",
@@ -162,7 +170,24 @@
       "expected": "2040-12-31"
     }
   ],
-  "log": [],
+  "log": [
+    {
+      "date": "2026-12-09",
+      "segment": "ci",
+      "question": "Market Access",
+      "from": "Not Rated",
+      "to": "Supportive",
+      "reason": "Norway has a mature corporate PPA market, led by metals, hydrogen and chemicals buyers, with private PPA platforms in operation."
+    },
+    {
+      "date": "2026-12-09",
+      "segment": "ci",
+      "question": "Offtaker & Payment Risk",
+      "from": "Not Rated",
+      "to": "Supportive",
+      "reason": "State-owned Eksfin guarantees producers against buyer default for eligible industries, covering up to 80% of losses."
+    }
+  ],
   "sources": [
     {
       "id": "cmsno",
@@ -198,6 +223,15 @@
       "accessed": "2026-11-28",
       "kind": "secondary",
       "published": "2025-04-17"
+    },
+    {
+      "id": "acer_ppa",
+      "title": "Power Purchase Agreements country sheets, Monitoring Report 2025",
+      "publisher": "ACER, EU Agency for the Cooperation of Energy Regulators",
+      "url": "https://www.acer.europa.eu/sites/default/files/documents/Publications_annex/ACER-PPA-Country-sheets-2025.pdf",
+      "accessed": "2026-12-09",
+      "kind": "secondary",
+      "published": "2025-11-05"
     }
   ],
   "gaps": "Onshore market access, buyer credit and corporate buying were not covered by the sources reviewed."

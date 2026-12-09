@@ -2,7 +2,7 @@
   "country": "ID",
   "status": "reviewed",
   "basis": "desk",
-  "lastReviewed": "2026-11-26",
+  "lastReviewed": "2026-12-09",
   "reviewer": "Perpetual",
   "summary": "Indonesia buys renewable power through PLN as the single buyer, now under bundled tenders such as GIGA ONE. PPAs can run 30 years, but PLN takes minority stakes in tendered projects and project companies carry currency convertibility risk.",
   "segments": {
@@ -63,9 +63,12 @@
     "ci": {
       "ratings": {
         "access": {
-          "rating": "not_rated",
-          "sources": [],
-          "reason": "Rules for captive supply, rooftop export and power wheeling to companies were not confirmed."
+          "rating": "mixed",
+          "sources": [
+            "iclgid"
+          ],
+          "confidence": "medium",
+          "reason": "Captive rooftop solar is the main commercial and industrial route, and companies can buy PLN renewable energy certificates. Distribution networks are mostly owned and run by PLN."
         },
         "terms": {
           "rating": "not_rated",
@@ -84,12 +87,20 @@
           "reason": "PLN minority stakes apply to tendered projects, and currency convertibility risk sits with the project company."
         },
         "build": {
-          "rating": "not_rated",
-          "sources": []
+          "rating": "supportive",
+          "sources": [
+            "iclgid"
+          ],
+          "confidence": "medium",
+          "reason": "Captive systems of 500 kW or less only need a report to the energy ministry before construction, and larger ones need an own-use supply licence."
         },
         "stability": {
-          "rating": "not_rated",
-          "sources": []
+          "rating": "mixed",
+          "sources": [
+            "iclgid"
+          ],
+          "confidence": "low",
+          "reason": "A 2060 net zero target and the 2025 to 2034 RUPTL give direction, but the sources read say little on how stable commercial solar rules have been."
         }
       },
       "direction": {
@@ -237,7 +248,32 @@
       ]
     }
   ],
-  "log": [],
+  "log": [
+    {
+      "date": "2026-12-09",
+      "segment": "ci",
+      "question": "Market Access",
+      "from": "Not Rated",
+      "to": "Mixed",
+      "reason": "Captive rooftop solar is the main commercial and industrial route, and companies can buy PLN renewable energy certificates. Distribution networks are mostly owned and run by PLN."
+    },
+    {
+      "date": "2026-12-09",
+      "segment": "ci",
+      "question": "Permitting & Grid Access",
+      "from": "Not Rated",
+      "to": "Supportive",
+      "reason": "Captive systems of 500 kW or less only need a report to the energy ministry before construction, and larger ones need an own-use supply licence."
+    },
+    {
+      "date": "2026-12-09",
+      "segment": "ci",
+      "question": "Regulatory Stability",
+      "from": "Not Rated",
+      "to": "Mixed",
+      "reason": "A 2060 net zero target and the 2025 to 2034 RUPTL give direction, but the sources read say little on how stable commercial solar rules have been."
+    }
+  ],
   "sources": [
     {
       "id": "nrfid",
@@ -314,6 +350,14 @@
       "accessed": "2026-11-28",
       "kind": "secondary",
       "published": "2026-04-23"
+    },
+    {
+      "id": "iclgid",
+      "title": "Renewable Energy Laws and Regulations 2027, Indonesia",
+      "publisher": "ICLG",
+      "url": "https://iclg.com/practice-areas/renewable-energy-laws-and-regulations/indonesia",
+      "accessed": "2026-12-09",
+      "kind": "secondary"
     }
   ],
   "gaps": "Corporate supply routes, PLN payment record, grid connection times and current foreign ownership limits for small plants were not established from public sources."

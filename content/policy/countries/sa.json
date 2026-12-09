@@ -2,7 +2,7 @@
   "country": "SA",
   "status": "reviewed",
   "basis": "desk",
-  "lastReviewed": "2026-11-28",
+  "lastReviewed": "2026-12-09",
   "reviewer": "Perpetual",
   "summary": "Saudi Arabia procures solar and wind through the Saudi Power Procurement Company under its National Renewable Energy Program, with the sovereign fund PIF financing about 70% of the target capacity. Self-consumption rules cover solar and wind, and money can move freely, but the legal framework lags behind commercial activity.",
   "segments": {
@@ -33,8 +33,12 @@
           "reason": "There is no limit on moving profits, capital or debt service in or out, apart from withholding taxes."
         },
         "build": {
-          "rating": "not_rated",
-          "sources": []
+          "rating": "mixed",
+          "sources": [
+            "iclgsa"
+          ],
+          "confidence": "medium",
+          "reason": "Developers apply to National Grid SA for connection and pay up to the connection point, with the grid operator funding upgrades beyond it. Projects also need a regulator licence, an environmental and social assessment and local permits."
         },
         "stability": {
           "rating": "mixed",
@@ -65,8 +69,12 @@
           "reason": "The 2022 self-consumption framework covers solar and wind for consumers, building on 2020 rules for systems of 1 kW to 2 MW."
         },
         "terms": {
-          "rating": "not_rated",
-          "sources": []
+          "rating": "mixed",
+          "sources": [
+            "iclgsa"
+          ],
+          "confidence": "medium",
+          "reason": "Systems from 1 kW to 2 MW can connect under the small-scale solar framework, with exports credited at a fixed price that the regulator has yet to set for non-residential users."
         },
         "buyer": {
           "rating": "not_rated",
@@ -168,7 +176,24 @@
       ]
     }
   ],
-  "log": [],
+  "log": [
+    {
+      "date": "2026-12-09",
+      "segment": "utility",
+      "question": "Permitting & Grid Access",
+      "from": "Not Rated",
+      "to": "Mixed",
+      "reason": "Developers apply to National Grid SA for connection and pay up to the connection point, with the grid operator funding upgrades beyond it. Projects also need a regulator licence, an environmental and social assessment and local permits."
+    },
+    {
+      "date": "2026-12-09",
+      "segment": "ci",
+      "question": "Revenue Bankability",
+      "from": "Not Rated",
+      "to": "Mixed",
+      "reason": "Systems from 1 kW to 2 MW can connect under the small-scale solar framework, with exports credited at a fixed price that the regulator has yet to set for non-residential users."
+    }
+  ],
   "sources": [
     {
       "id": "cmssa",
@@ -222,6 +247,14 @@
       "accessed": "2026-11-28",
       "kind": "secondary",
       "published": "2026-11-23"
+    },
+    {
+      "id": "iclgsa",
+      "title": "Renewable Energy Laws and Regulations 2023, Saudi Arabia",
+      "publisher": "ICLG",
+      "url": "https://iclg.com/practice-areas/renewable-energy-laws-and-regulations/saudi-arabia",
+      "accessed": "2026-12-09",
+      "kind": "secondary"
     }
   ],
   "gaps": "PPA terms, buyer credit and grid connection times were not covered by the sources reviewed."

@@ -2,7 +2,7 @@
   "country": "NG",
   "status": "reviewed",
   "basis": "desk",
-  "lastReviewed": "2026-11-28",
+  "lastReviewed": "2026-12-09",
   "reviewer": "Perpetual",
   "summary": "Nigeria's 2023 Electricity Act opened the sector to state markets and renewables, and recent federal programmes back private solar mini grids, while the national grid is being restructured.",
   "segments": {
@@ -71,8 +71,12 @@
           "sources": []
         },
         "buyer": {
-          "rating": "not_rated",
-          "sources": []
+          "rating": "mixed",
+          "sources": [
+            "iclgng"
+          ],
+          "confidence": "medium",
+          "reason": "Court cases can take years, and enforcing arbitral awards is often delayed by appeals."
         },
         "ownership": {
           "rating": "mixed",
@@ -83,8 +87,12 @@
           "reason": "The same currency rules apply."
         },
         "build": {
-          "rating": "not_rated",
-          "sources": []
+          "rating": "mixed",
+          "sources": [
+            "iclgng"
+          ],
+          "confidence": "medium",
+          "reason": "The 2023 Electricity Act bars network operators from unreasonably refusing renewable connections and requires distributors to upgrade for feed-in, with costs shared."
         },
         "stability": {
           "rating": "not_rated",
@@ -189,7 +197,24 @@
       ]
     }
   ],
-  "log": [],
+  "log": [
+    {
+      "date": "2026-12-09",
+      "segment": "ci",
+      "question": "Permitting & Grid Access",
+      "from": "Not Rated",
+      "to": "Mixed",
+      "reason": "The 2023 Electricity Act bars network operators from unreasonably refusing renewable connections and requires distributors to upgrade for feed-in, with costs shared."
+    },
+    {
+      "date": "2026-12-09",
+      "segment": "ci",
+      "question": "Offtaker & Payment Risk",
+      "from": "Not Rated",
+      "to": "Mixed",
+      "reason": "Court cases can take years, and enforcing arbitral awards is often delayed by appeals."
+    }
+  ],
   "sources": [
     {
       "id": "tgngtr",
@@ -253,6 +278,14 @@
       "accessed": "2026-11-28",
       "kind": "secondary",
       "published": "2026-04-23"
+    },
+    {
+      "id": "iclgng",
+      "title": "Renewable Energy Laws and Regulations 2024, Nigeria",
+      "publisher": "ICLG",
+      "url": "https://iclg.com/practice-areas/renewable-energy-laws-and-regulations/nigeria",
+      "accessed": "2026-12-09",
+      "kind": "secondary"
     }
   ],
   "gaps": "Contract terms, distribution company payment records and grid connection rules were not covered by the sources read."

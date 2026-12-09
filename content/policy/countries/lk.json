@@ -2,7 +2,7 @@
   "country": "LK",
   "status": "reviewed",
   "basis": "desk",
-  "lastReviewed": "2026-11-28",
+  "lastReviewed": "2026-12-09",
   "reviewer": "Perpetual",
   "summary": "Sri Lanka is expanding rooftop solar and introducing virtual net metering with Asian Development Bank financing approved in 2026.",
   "segments": {
@@ -21,8 +21,12 @@
           "sources": []
         },
         "ownership": {
-          "rating": "not_rated",
-          "sources": []
+          "rating": "supportive",
+          "sources": [
+            "tglktr"
+          ],
+          "confidence": "low",
+          "reason": "Exchange controls on current transactions were lifted in 1994 and projects approved by the Board of Investment are generally exempt from capital controls."
         },
         "build": {
           "rating": "not_rated",
@@ -58,8 +62,12 @@
           "sources": []
         },
         "ownership": {
-          "rating": "not_rated",
-          "sources": []
+          "rating": "supportive",
+          "sources": [
+            "tglktr"
+          ],
+          "confidence": "low",
+          "reason": "Exchange controls on current transactions were lifted in 1994 and projects approved by the Board of Investment are generally exempt from capital controls."
         },
         "build": {
           "rating": "not_rated",
@@ -95,7 +103,24 @@
       ]
     }
   ],
-  "log": [],
+  "log": [
+    {
+      "date": "2026-12-09",
+      "segment": "utility",
+      "question": "Ownership & Capital Mobility",
+      "from": "Not Rated",
+      "to": "Supportive",
+      "reason": "Exchange controls on current transactions were lifted in 1994 and projects approved by the Board of Investment are generally exempt from capital controls."
+    },
+    {
+      "date": "2026-12-09",
+      "segment": "ci",
+      "question": "Ownership & Capital Mobility",
+      "from": "Not Rated",
+      "to": "Supportive",
+      "reason": "Exchange controls on current transactions were lifted in 1994 and projects approved by the Board of Investment are generally exempt from capital controls."
+    }
+  ],
   "sources": [
     {
       "id": "sq_lk_adb",
@@ -105,6 +130,15 @@
       "accessed": "2026-11-28",
       "kind": "secondary",
       "published": "2026-06-26"
+    },
+    {
+      "id": "tglktr",
+      "title": "Sri Lanka Country Commercial Guide, trade financing",
+      "publisher": "US International Trade Administration",
+      "url": "https://www.trade.gov/country-commercial-guides/sri-lanka-trade-financing",
+      "accessed": "2026-12-09",
+      "kind": "secondary",
+      "published": "2026-06-12"
     }
   ],
   "gaps": "Utility procurement, ownership rules and the utility's payment record were not covered by the sources reviewed."

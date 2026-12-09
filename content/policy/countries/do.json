@@ -2,7 +2,7 @@
   "country": "DO",
   "status": "reviewed",
   "basis": "desk",
-  "lastReviewed": "2026-11-28",
+  "lastReviewed": "2026-12-09",
   "reviewer": "Perpetual",
   "summary": "The Dominican Republic has a renewable incentives law, a 30% renewable target for 2030 and tenders that now require battery storage, but investors cite weak implementation of laws.",
   "segments": {
@@ -83,8 +83,12 @@
           "reason": "The same investor protections apply."
         },
         "build": {
-          "rating": "not_rated",
-          "sources": []
+          "rating": "mixed",
+          "sources": [
+            "tgdore"
+          ],
+          "confidence": "low",
+          "reason": "The government plans 450 million dollars of transmission investment for 2025 to 2028, but grid limits remain and new projects must add storage."
         },
         "stability": {
           "rating": "mixed",
@@ -179,7 +183,16 @@
       "detail": "The tender for up to 600 MW of new generation is the first in the Caribbean to require battery storage in every awarded project."
     }
   ],
-  "log": [],
+  "log": [
+    {
+      "date": "2026-12-09",
+      "segment": "ci",
+      "question": "Permitting & Grid Access",
+      "from": "Not Rated",
+      "to": "Mixed",
+      "reason": "The government plans 450 million dollars of transmission investment for 2025 to 2028, but grid limits remain and new projects must add storage."
+    }
+  ],
   "sources": [
     {
       "id": "tgdore",

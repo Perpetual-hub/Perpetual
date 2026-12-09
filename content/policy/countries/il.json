@@ -2,7 +2,7 @@
   "country": "IL",
   "status": "reviewed",
   "basis": "desk",
-  "lastReviewed": "2026-11-28",
+  "lastReviewed": "2026-12-09",
   "reviewer": "Perpetual",
   "summary": "Israel offers fixed tariffs through tenders, including a 23-year tariff for agrivoltaic projects, and abolished most foreign exchange controls in the 1990s.",
   "segments": {
@@ -37,12 +37,20 @@
           "reason": "Israel abolished most of its foreign exchange controls in the 1990s."
         },
         "build": {
-          "rating": "not_rated",
-          "sources": []
+          "rating": "mixed",
+          "sources": [
+            "iclgil"
+          ],
+          "confidence": "medium",
+          "reason": "Projects need a generation licence, a connection agreement, an environmental impact assessment and land use permits. Licensing is described as lengthy, and the grid needs upgrading for more variable power."
         },
         "stability": {
-          "rating": "not_rated",
-          "sources": []
+          "rating": "mixed",
+          "sources": [
+            "iclgil"
+          ],
+          "confidence": "medium",
+          "reason": "Israel targets 30% renewable electricity by 2030 and plans to phase out coal, but its legal framework for the transition is still incomplete."
         }
       },
       "direction": {
@@ -54,8 +62,12 @@
     "ci": {
       "ratings": {
         "access": {
-          "rating": "not_rated",
-          "sources": []
+          "rating": "supportive",
+          "sources": [
+            "iclgil"
+          ],
+          "confidence": "medium",
+          "reason": "Since January 2024 end consumers can contract directly with private producers, most selling renewable power, typically at a 5 to 10% discount to the regulated rate."
         },
         "terms": {
           "rating": "not_rated",
@@ -74,12 +86,20 @@
           "reason": "Most foreign exchange controls were abolished."
         },
         "build": {
-          "rating": "not_rated",
-          "sources": []
+          "rating": "mixed",
+          "sources": [
+            "iclgil"
+          ],
+          "confidence": "medium",
+          "reason": "The same licences, connection agreement and environmental and land permits apply as for larger projects."
         },
         "stability": {
-          "rating": "not_rated",
-          "sources": []
+          "rating": "mixed",
+          "sources": [
+            "iclgil"
+          ],
+          "confidence": "medium",
+          "reason": "The 2030 target gives direction, but the legal framework for the transition is still being completed."
         }
       },
       "direction": {
@@ -105,7 +125,48 @@
       ]
     }
   ],
-  "log": [],
+  "log": [
+    {
+      "date": "2026-12-09",
+      "segment": "utility",
+      "question": "Permitting & Grid Access",
+      "from": "Not Rated",
+      "to": "Mixed",
+      "reason": "Projects need a generation licence, a connection agreement, an environmental impact assessment and land use permits. Licensing is described as lengthy, and the grid needs upgrading for more variable power."
+    },
+    {
+      "date": "2026-12-09",
+      "segment": "utility",
+      "question": "Regulatory Stability",
+      "from": "Not Rated",
+      "to": "Mixed",
+      "reason": "Israel targets 30% renewable electricity by 2030 and plans to phase out coal, but its legal framework for the transition is still incomplete."
+    },
+    {
+      "date": "2026-12-09",
+      "segment": "ci",
+      "question": "Market Access",
+      "from": "Not Rated",
+      "to": "Supportive",
+      "reason": "Since January 2024 end consumers can contract directly with private producers, most selling renewable power, typically at a 5 to 10% discount to the regulated rate."
+    },
+    {
+      "date": "2026-12-09",
+      "segment": "ci",
+      "question": "Permitting & Grid Access",
+      "from": "Not Rated",
+      "to": "Mixed",
+      "reason": "The same licences, connection agreement and environmental and land permits apply as for larger projects."
+    },
+    {
+      "date": "2026-12-09",
+      "segment": "ci",
+      "question": "Regulatory Stability",
+      "from": "Not Rated",
+      "to": "Mixed",
+      "reason": "The 2030 target gives direction, but the legal framework for the transition is still being completed."
+    }
+  ],
   "sources": [
     {
       "id": "sq_il_agri",
@@ -124,6 +185,14 @@
       "accessed": "2026-11-28",
       "kind": "secondary",
       "published": "2026-04-24"
+    },
+    {
+      "id": "iclgil",
+      "title": "Renewable Energy Laws and Regulations 2025, Israel",
+      "publisher": "ICLG",
+      "url": "https://iclg.com/practice-areas/renewable-energy-laws-and-regulations/israel",
+      "accessed": "2026-12-09",
+      "kind": "secondary"
     }
   ],
   "gaps": "Grid connection, buyer credit and rule stability were not covered by the sources reviewed."

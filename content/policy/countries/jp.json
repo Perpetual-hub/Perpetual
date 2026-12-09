@@ -2,7 +2,7 @@
   "country": "JP",
   "status": "reviewed",
   "basis": "desk",
-  "lastReviewed": "2026-11-28",
+  "lastReviewed": "2026-12-09",
   "reviewer": "Perpetual",
   "summary": "Japan supports renewables through feed-in tariffs moving to feed-in premiums, runs offshore wind auctions, and has an active corporate PPA market. A 2025 change puts FIT projects first in line for curtailment, raising risk for older projects.",
   "segments": {
@@ -73,8 +73,12 @@
           "reason": "On-site and off-site corporate PPAs are widely used, physical PPAs through a registered retailer and virtual PPAs directly."
         },
         "terms": {
-          "rating": "not_rated",
-          "sources": []
+          "rating": "mixed",
+          "sources": [
+            "iclgjp"
+          ],
+          "confidence": "medium",
+          "reason": "On-site PPAs avoid wheeling fees and need no retail licence, but feed-in support ends for new ground-mounted commercial solar from 2027."
         },
         "buyer": {
           "rating": "not_rated",
@@ -185,7 +189,16 @@
       ]
     }
   ],
-  "log": [],
+  "log": [
+    {
+      "date": "2026-12-09",
+      "segment": "ci",
+      "question": "Revenue Bankability",
+      "from": "Not Rated",
+      "to": "Mixed",
+      "reason": "On-site PPAs avoid wheeling fees and need no retail licence, but feed-in support ends for new ground-mounted commercial solar from 2027."
+    }
+  ],
   "sources": [
     {
       "id": "l5jp",
@@ -239,6 +252,14 @@
       "accessed": "2026-11-28",
       "kind": "secondary",
       "published": "2026-04-23"
+    },
+    {
+      "id": "iclgjp",
+      "title": "Renewable Energy Laws and Regulations 2027, Japan",
+      "publisher": "ICLG",
+      "url": "https://iclg.com/practice-areas/renewable-energy-laws-and-regulations/japan",
+      "accessed": "2026-12-09",
+      "kind": "secondary"
     }
   ],
   "gaps": "Buyer credit and grid connection times were not covered by the sources reviewed."

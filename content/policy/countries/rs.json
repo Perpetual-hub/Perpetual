@@ -2,7 +2,7 @@
   "country": "RS",
   "status": "reviewed",
   "basis": "desk",
-  "lastReviewed": "2026-11-28",
+  "lastReviewed": "2026-12-09",
   "reviewer": "Perpetual",
   "summary": "Serbia now buys wind and solar through auctions with 15 year contracts for difference and targets 45% renewable power by 2030, though coal still makes about 60% of its electricity.",
   "segments": {
@@ -58,8 +58,13 @@
     "ci": {
       "ratings": {
         "access": {
-          "rating": "not_rated",
-          "sources": []
+          "rating": "mixed",
+          "sources": [
+            "bgen_rs_pro",
+            "bgen_rs_ab"
+          ],
+          "confidence": "medium",
+          "reason": "Since 2021 companies can become prosumers, self-consume and pay only for net consumption. An active buyer status for firms with plants above 150 kW and corporate PPAs was drafted in 2024 but its adoption was not confirmed in the sources read."
         },
         "terms": {
           "rating": "not_rated",
@@ -78,8 +83,12 @@
           "reason": "The same currency rules apply."
         },
         "build": {
-          "rating": "not_rated",
-          "sources": []
+          "rating": "supportive",
+          "sources": [
+            "bgen_rs_pro"
+          ],
+          "confidence": "medium",
+          "reason": "A 2021 decree lets companies become prosumers in one step without dealing with the ministry."
         },
         "stability": {
           "rating": "supportive",
@@ -114,7 +123,24 @@
       ]
     }
   ],
-  "log": [],
+  "log": [
+    {
+      "date": "2026-12-09",
+      "segment": "ci",
+      "question": "Market Access",
+      "from": "Not Rated",
+      "to": "Mixed",
+      "reason": "Since 2021 companies can become prosumers, self-consume and pay only for net consumption. An active buyer status for firms with plants above 150 kW and corporate PPAs was drafted in 2024 but its adoption was not confirmed in the sources read."
+    },
+    {
+      "date": "2026-12-09",
+      "segment": "ci",
+      "question": "Permitting & Grid Access",
+      "from": "Not Rated",
+      "to": "Supportive",
+      "reason": "A 2021 decree lets companies become prosumers in one step without dealing with the ministry."
+    }
+  ],
   "sources": [
     {
       "id": "tgrsst",
@@ -142,6 +168,24 @@
       "accessed": "2026-11-28",
       "kind": "secondary",
       "published": "2024-11-28"
+    },
+    {
+      "id": "bgen_rs_ab",
+      "title": "Serbia introducing active buyers, PPAs, decarbonization tools for businesses to prepare for CBAM",
+      "publisher": "Balkan Green Energy News",
+      "url": "https://balkangreenenergynews.com/serbia-introducing-active-buyers-ppas-decarbonization-tools-for-businesses-to-prepare-for-cbam",
+      "accessed": "2026-12-09",
+      "kind": "secondary",
+      "published": "2024-09-24"
+    },
+    {
+      "id": "bgen_rs_pro",
+      "title": "Serbia adopts decree to ease procedure for prosumers",
+      "publisher": "Balkan Green Energy News",
+      "url": "https://balkangreenenergynews.com/serbia-adopts-decree-to-ease-procedure-for-prosumers",
+      "accessed": "2026-12-09",
+      "kind": "secondary",
+      "published": "2021-08-31"
     }
   ],
   "gaps": "The state utility's payment record, grid connection times and commercial & industrial buying routes were not covered by the sources read."

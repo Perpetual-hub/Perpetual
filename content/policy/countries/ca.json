@@ -2,7 +2,7 @@
   "country": "CA",
   "status": "reviewed",
   "basis": "desk",
-  "lastReviewed": "2026-11-28",
+  "lastReviewed": "2026-12-09",
   "reviewer": "Perpetual",
   "summary": "Canada's provinces buy new renewable power through utility calls, and federal Clean Electricity Regulations set a path to a net zero grid by 2050.",
   "segments": {
@@ -21,16 +21,28 @@
           "sources": []
         },
         "buyer": {
-          "rating": "not_rated",
-          "sources": []
+          "rating": "supportive",
+          "sources": [
+            "iclgca"
+          ],
+          "confidence": "low",
+          "reason": "Most new power is sold to provincial Crown utilities under long-term contracts, and enforcing judgments against government bodies presents no specific difficulty."
         },
         "ownership": {
-          "rating": "not_rated",
-          "sources": []
+          "rating": "supportive",
+          "sources": [
+            "iclgca"
+          ],
+          "confidence": "medium",
+          "reason": "There are no foreign ownership limits specific to renewables. Larger or sensitive investments need approval under the Investment Canada Act, and profits can be repatriated freely subject to tax."
         },
         "build": {
-          "rating": "not_rated",
-          "sources": []
+          "rating": "mixed",
+          "sources": [
+            "iclgca"
+          ],
+          "confidence": "low",
+          "reason": "Grids follow North American interconnection standards with open access tariffs, but large hydro and some offshore wind must also pass the federal Impact Assessment Act process."
         },
         "stability": {
           "rating": "supportive",
@@ -50,20 +62,32 @@
     "ci": {
       "ratings": {
         "access": {
-          "rating": "not_rated",
-          "sources": []
+          "rating": "mixed",
+          "sources": [
+            "iclgca"
+          ],
+          "confidence": "medium",
+          "reason": "Some provinces, such as British Columbia, run net metering, but distributed energy rules are still under review and several provinces have no rooftop solar framework yet."
         },
         "terms": {
           "rating": "not_rated",
           "sources": []
         },
         "buyer": {
-          "rating": "not_rated",
-          "sources": []
+          "rating": "supportive",
+          "sources": [
+            "iclgca"
+          ],
+          "confidence": "medium",
+          "reason": "Commercial contracts and judgments are enforced by the courts without specific difficulty."
         },
         "ownership": {
-          "rating": "not_rated",
-          "sources": []
+          "rating": "supportive",
+          "sources": [
+            "iclgca"
+          ],
+          "confidence": "medium",
+          "reason": "The same rules apply, with no renewables-specific limits and free repatriation of funds."
         },
         "build": {
           "rating": "not_rated",
@@ -117,7 +141,56 @@
       ]
     }
   ],
-  "log": [],
+  "log": [
+    {
+      "date": "2026-12-09",
+      "segment": "utility",
+      "question": "Ownership & Capital Mobility",
+      "from": "Not Rated",
+      "to": "Supportive",
+      "reason": "There are no foreign ownership limits specific to renewables. Larger or sensitive investments need approval under the Investment Canada Act, and profits can be repatriated freely subject to tax."
+    },
+    {
+      "date": "2026-12-09",
+      "segment": "ci",
+      "question": "Ownership & Capital Mobility",
+      "from": "Not Rated",
+      "to": "Supportive",
+      "reason": "The same rules apply, with no renewables-specific limits and free repatriation of funds."
+    },
+    {
+      "date": "2026-12-09",
+      "segment": "utility",
+      "question": "Permitting & Grid Access",
+      "from": "Not Rated",
+      "to": "Mixed",
+      "reason": "Grids follow North American interconnection standards with open access tariffs, but large hydro and some offshore wind must also pass the federal Impact Assessment Act process."
+    },
+    {
+      "date": "2026-12-09",
+      "segment": "utility",
+      "question": "Offtaker & Payment Risk",
+      "from": "Not Rated",
+      "to": "Supportive",
+      "reason": "Most new power is sold to provincial Crown utilities under long-term contracts, and enforcing judgments against government bodies presents no specific difficulty."
+    },
+    {
+      "date": "2026-12-09",
+      "segment": "ci",
+      "question": "Market Access",
+      "from": "Not Rated",
+      "to": "Mixed",
+      "reason": "Some provinces, such as British Columbia, run net metering, but distributed energy rules are still under review and several provinces have no rooftop solar framework yet."
+    },
+    {
+      "date": "2026-12-09",
+      "segment": "ci",
+      "question": "Offtaker & Payment Risk",
+      "from": "Not Rated",
+      "to": "Supportive",
+      "reason": "Commercial contracts and judgments are enforced by the courts without specific difficulty."
+    }
+  ],
   "sources": [
     {
       "id": "rew_ca",
@@ -136,6 +209,14 @@
       "accessed": "2026-11-28",
       "kind": "secondary",
       "published": "2026-04-23"
+    },
+    {
+      "id": "iclgca",
+      "title": "Renewable Energy Laws and Regulations 2024, Canada",
+      "publisher": "ICLG",
+      "url": "https://iclg.com/practice-areas/renewable-energy-laws-and-regulations/canada",
+      "accessed": "2026-12-09",
+      "kind": "secondary"
     }
   ],
   "gaps": "Provincial rules differ widely. Contract terms, foreign ownership, grid queues and commercial & industrial buying routes were not covered by the sources read."

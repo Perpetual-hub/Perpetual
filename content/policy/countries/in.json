@@ -2,7 +2,7 @@
   "country": "IN",
   "status": "reviewed",
   "basis": "desk",
-  "lastReviewed": "2026-11-28",
+  "lastReviewed": "2026-12-09",
   "reviewer": "Perpetual",
   "summary": "India allows 100% foreign ownership of renewable generation and targets 500 GW of non-fossil capacity by 2030, but about 43 to 45 GW of auctioned projects have no signed PPAs because state utilities delay buying. The government stopped setting annual tender targets in 2026 and now tenders only against utility demand.",
   "segments": {
@@ -78,8 +78,12 @@
           "reason": "Virtual PPAs were close to being finalised in 2025, which would let companies underwrite projects without taking physical delivery."
         },
         "terms": {
-          "rating": "not_rated",
-          "sources": []
+          "rating": "mixed",
+          "sources": [
+            "iclgin"
+          ],
+          "confidence": "medium",
+          "reason": "Companies can buy through open access, green energy open access from 100 kW with banking, or group captive, but several states add charges or depart from the national rules."
         },
         "buyer": {
           "rating": "not_rated",
@@ -94,8 +98,12 @@
           "reason": "100% foreign investment allowed under the automatic route."
         },
         "build": {
-          "rating": "not_rated",
-          "sources": []
+          "rating": "mixed",
+          "sources": [
+            "iclgin"
+          ],
+          "confidence": "medium",
+          "reason": "Distributed systems connect under state net metering or net billing rules and green open access, and from 2027 must also use listed domestic solar cells."
         },
         "stability": {
           "rating": "supportive",
@@ -396,7 +404,24 @@
       "detail": "The Renewable Energy Certificates Regulations, 2022, came into effect on Dec. 6, 2022, in India, aiming to restructure the local renewable energy certificate (REC) mechanism."
     }
   ],
-  "log": [],
+  "log": [
+    {
+      "date": "2026-12-09",
+      "segment": "ci",
+      "question": "Revenue Bankability",
+      "from": "Not Rated",
+      "to": "Mixed",
+      "reason": "Companies can buy through open access, green energy open access from 100 kW with banking, or group captive, but several states add charges or depart from the national rules."
+    },
+    {
+      "date": "2026-12-09",
+      "segment": "ci",
+      "question": "Permitting & Grid Access",
+      "from": "Not Rated",
+      "to": "Mixed",
+      "reason": "Distributed systems connect under state net metering or net billing rules and green open access, and from 2027 must also use listed domestic solar cells."
+    }
+  ],
   "sources": [
     {
       "id": "in_inv",
@@ -513,6 +538,14 @@
       "accessed": "2026-12-01",
       "kind": "secondary",
       "published": "2026-11-24"
+    },
+    {
+      "id": "iclgin",
+      "title": "Renewable Energy Laws and Regulations 2027, India",
+      "publisher": "ICLG",
+      "url": "https://iclg.com/practice-areas/renewable-energy-laws-and-regulations/india",
+      "accessed": "2026-12-09",
+      "kind": "secondary"
     }
   ],
   "gaps": "PPA terms, curtailment compensation and state-level open access rules were not covered by the sources reviewed."

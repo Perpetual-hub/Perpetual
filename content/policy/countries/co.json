@@ -2,7 +2,7 @@
   "country": "CO",
   "status": "reviewed",
   "basis": "desk",
-  "lastReviewed": "2026-11-28",
+  "lastReviewed": "2026-12-09",
   "reviewer": "Perpetual",
   "summary": "Colombia lets renewables compete in reliability charge auctions, first in 2019, and aims for half its energy from renewables by 2030. Hydropower still dominates, and foreign exchange must go through a formal registered market.",
   "segments": {
@@ -17,8 +17,12 @@
           "reason": "Renewables have won firm energy obligations in reliability charge auctions since 2019, and a third expansion auction covers 2027 to 2028."
         },
         "terms": {
-          "rating": "not_rated",
-          "sources": []
+          "rating": "supportive",
+          "sources": [
+            "mme_co_sub"
+          ],
+          "confidence": "medium",
+          "reason": "The July 2026 clean energy auction awarded 995 MW of solar and about 100 MW of batteries on 15-year contracts."
         },
         "buyer": {
           "rating": "not_rated",
@@ -171,7 +175,16 @@
       "detail": "To reach a more eco-friendly energy matrix, the Ministry of Mines and Energy approved resolution 40715 that stipulates that, as of 2023, at least 10% of electricity purchases of wholesalers of the Wholesale Energy Market destined to serve end users must come."
     }
   ],
-  "log": [],
+  "log": [
+    {
+      "date": "2026-12-09",
+      "segment": "utility",
+      "question": "Revenue Bankability",
+      "from": "Not Rated",
+      "to": "Supportive",
+      "reason": "The July 2026 clean energy auction awarded 995 MW of solar and about 100 MW of batteries on 15-year contracts."
+    }
+  ],
   "sources": [
     {
       "id": "cmsco",

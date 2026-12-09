@@ -2,7 +2,7 @@
   "country": "AR",
   "status": "reviewed",
   "basis": "desk",
-  "lastReviewed": "2026-11-28",
+  "lastReviewed": "2026-12-09",
   "reviewer": "Perpetual",
   "summary": "Argentina has strong wind and solar resources and renewables reached 16% of power in 2024. Capital controls still make it hard for companies to reach foreign exchange and send money home.",
   "segments": {
@@ -18,8 +18,13 @@
           "reason": "Federal tenders continue, for storage and for the large Comahue hydro plants, but the sources read describe no regular wind or solar round."
         },
         "terms": {
-          "rating": "not_rated",
-          "sources": []
+          "rating": "mixed",
+          "sources": [
+            "gliar",
+            "tgartr"
+          ],
+          "confidence": "medium",
+          "reason": "Under the 2025 market normalisation regime, generators sell through freely agreed contracts in a PPA forward market as regulated supply contracts run off, but currency risk remains high."
         },
         "buyer": {
           "rating": "not_rated",
@@ -64,8 +69,12 @@
           "reason": "A state soft credit line helps companies buy solar panels, but the sources read do not describe the rooftop export rules."
         },
         "terms": {
-          "rating": "not_rated",
-          "sources": []
+          "rating": "supportive",
+          "sources": [
+            "gliar"
+          ],
+          "confidence": "medium",
+          "reason": "Large users can contract electricity and capacity directly on the forward market, with freely agreed quantities, prices and terms."
         },
         "buyer": {
           "rating": "not_rated",
@@ -85,8 +94,12 @@
           "sources": []
         },
         "stability": {
-          "rating": "not_rated",
-          "sources": []
+          "rating": "mixed",
+          "sources": [
+            "gliar"
+          ],
+          "confidence": "medium",
+          "reason": "The Large Investment Incentive Regime promises stability for big projects, but the whole power market is being rebuilt under the 2025 normalisation regime."
         }
       },
       "direction": {
@@ -199,7 +212,32 @@
       ]
     }
   ],
-  "log": [],
+  "log": [
+    {
+      "date": "2026-12-09",
+      "segment": "utility",
+      "question": "Revenue Bankability",
+      "from": "Not Rated",
+      "to": "Mixed",
+      "reason": "Under the 2025 market normalisation regime, generators sell through freely agreed contracts in a PPA forward market as regulated supply contracts run off, but currency risk remains high."
+    },
+    {
+      "date": "2026-12-09",
+      "segment": "ci",
+      "question": "Revenue Bankability",
+      "from": "Not Rated",
+      "to": "Supportive",
+      "reason": "Large users can contract electricity and capacity directly on the forward market, with freely agreed quantities, prices and terms."
+    },
+    {
+      "date": "2026-12-09",
+      "segment": "ci",
+      "question": "Regulatory Stability",
+      "from": "Not Rated",
+      "to": "Mixed",
+      "reason": "The Large Investment Incentive Regime promises stability for big projects, but the whole power market is being rebuilt under the 2025 normalisation regime."
+    }
+  ],
   "sources": [
     {
       "id": "tgarre",
@@ -287,6 +325,14 @@
       "published": "2025-12-02",
       "language": "es",
       "originalTitle": "Nueva licitación en puerta: Argentina se prepara para contratar más proyectos de baterías"
+    },
+    {
+      "id": "gliar",
+      "title": "Energy Laws and Regulations 2026, Argentina",
+      "publisher": "Global Legal Insights",
+      "url": "https://www.globallegalinsights.com/practice-areas/energy-laws-and-regulations/argentina/",
+      "accessed": "2026-12-09",
+      "kind": "secondary"
     }
   ],
   "gaps": "Contract terms, buyer payment record and grid connection times were not covered by the sources read."

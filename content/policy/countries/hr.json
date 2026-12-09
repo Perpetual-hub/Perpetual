@@ -2,7 +2,7 @@
   "country": "HR",
   "status": "reviewed",
   "basis": "desk",
-  "lastReviewed": "2026-11-28",
+  "lastReviewed": "2026-12-09",
   "reviewer": "Perpetual",
   "summary": "Croatia's renewable growth is led by rooftop solar on homes and factories, backed by national incentives, and an updated energy strategy to 2030 was adopted in 2025.",
   "segments": {
@@ -80,8 +80,12 @@
           "reason": "The same EU rules apply."
         },
         "build": {
-          "rating": "not_rated",
-          "sources": []
+          "rating": "mixed",
+          "sources": [
+            "tghren"
+          ],
+          "confidence": "low",
+          "reason": "About 1.4 billion dollars of grid spending is planned to connect 2,500 MW more renewables by 2030, so connection capacity is still being built."
         },
         "stability": {
           "rating": "supportive",
@@ -132,7 +136,16 @@
       ]
     }
   ],
-  "log": [],
+  "log": [
+    {
+      "date": "2026-12-09",
+      "segment": "ci",
+      "question": "Permitting & Grid Access",
+      "from": "Not Rated",
+      "to": "Mixed",
+      "reason": "About 1.4 billion dollars of grid spending is planned to connect 2,500 MW more renewables by 2030, so connection capacity is still being built."
+    }
+  ],
   "sources": [
     {
       "id": "tghren",

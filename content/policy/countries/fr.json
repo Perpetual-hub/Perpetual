@@ -2,7 +2,7 @@
   "country": "FR",
   "status": "reviewed",
   "basis": "desk",
-  "lastReviewed": "2026-12-01",
+  "lastReviewed": "2026-12-09",
   "reviewer": "Perpetual",
   "summary": "France supports renewables mainly through contracts for difference set by reference tariffs, with feed-in tariffs kept for small plants. Repatriation of capital is unrestricted. The next multiannual energy programme was still pending in the sources reviewed.",
   "segments": {
@@ -69,12 +69,21 @@
           "reason": "Small plants keep feed-in tariffs under the purchase obligation."
         },
         "terms": {
-          "rating": "not_rated",
-          "sources": []
+          "rating": "mixed",
+          "sources": [
+            "iclgfr",
+            "mer_fr_fit"
+          ],
+          "confidence": "medium",
+          "reason": "The Energy Code supports direct lines, closed networks and individual and collective self-consumption, which suit local corporate PPAs. But a 2027 Finance Bill proposal would end older small solar feed-in contracts early."
         },
         "buyer": {
-          "rating": "not_rated",
-          "sources": []
+          "rating": "supportive",
+          "sources": [
+            "iclgfr"
+          ],
+          "confidence": "medium",
+          "reason": "There are no specific difficulties in enforcing judgments or awards in France, including against public bodies."
         },
         "ownership": {
           "rating": "supportive",
@@ -154,7 +163,24 @@
       ]
     }
   ],
-  "log": [],
+  "log": [
+    {
+      "date": "2026-12-09",
+      "segment": "ci",
+      "question": "Offtaker & Payment Risk",
+      "from": "Not Rated",
+      "to": "Supportive",
+      "reason": "There are no specific difficulties in enforcing judgments or awards in France, including against public bodies."
+    },
+    {
+      "date": "2026-12-09",
+      "segment": "ci",
+      "question": "Revenue Bankability",
+      "from": "Not Rated",
+      "to": "Mixed",
+      "reason": "The Energy Code supports direct lines, closed networks and individual and collective self-consumption, which suit local corporate PPAs. But a 2027 Finance Bill proposal would end older small solar feed-in contracts early."
+    }
+  ],
   "sources": [
     {
       "id": "cmsfr",
@@ -209,6 +235,14 @@
       "accessed": "2026-12-01",
       "kind": "secondary",
       "published": "2026-11-30"
+    },
+    {
+      "id": "iclgfr",
+      "title": "Renewable Energy Laws and Regulations 2024, France",
+      "publisher": "ICLG",
+      "url": "https://iclg.com/practice-areas/renewable-energy-laws-and-regulations/france",
+      "accessed": "2026-12-09",
+      "kind": "secondary"
     }
   ],
   "gaps": "Grid connection times, buyer credit and corporate PPA practice were not covered. The CMS guide dates from March 2024, so later changes may be missing."

@@ -2,7 +2,7 @@
   "country": "OM",
   "status": "reviewed",
   "basis": "desk",
-  "lastReviewed": "2026-11-28",
+  "lastReviewed": "2026-12-09",
   "reviewer": "Perpetual",
   "summary": "Oman's single buyer Nama PWP procures solar and wind IPPs, starting with the 500 MW Ibri-II plant, and targets at least 30% renewable electricity by 2030. Capital can be repatriated freely, and green hydrogen is a national priority.",
   "segments": {
@@ -18,8 +18,12 @@
           "reason": "Nama PWP, the statutory power procurer, runs IPP tenders, with Ibri-II, Manah I and II and several wind projects procured or planned."
         },
         "terms": {
-          "rating": "not_rated",
-          "sources": []
+          "rating": "supportive",
+          "sources": [
+            "iclgom"
+          ],
+          "confidence": "medium",
+          "reason": "Utility-scale projects are tendered and sold to the state buyer OPWP under long-term PPAs, with spot market sales for spare or post-contract output."
         },
         "buyer": {
           "rating": "not_rated",
@@ -34,8 +38,12 @@
           "reason": "There is no restriction on repatriating capital, and the rial is pegged to the dollar."
         },
         "build": {
-          "rating": "not_rated",
-          "sources": []
+          "rating": "mixed",
+          "sources": [
+            "iclgom"
+          ],
+          "confidence": "low",
+          "reason": "The OETC Grid Code sets detailed connection requirements, and generation needs a licence or exemption from the regulator. Typical timelines are not published."
         },
         "stability": {
           "rating": "supportive",
@@ -66,8 +74,12 @@
           "reason": "Large industrial users such as PDO and OQ procure their own renewable supply, but a general corporate route was not described."
         },
         "terms": {
-          "rating": "not_rated",
-          "sources": []
+          "rating": "mixed",
+          "sources": [
+            "iclgom"
+          ],
+          "confidence": "medium",
+          "reason": "Apart from SAHIM net metering for rooftops, only licensed suppliers can sell power, and there are no incentives for distributed renewables."
         },
         "buyer": {
           "rating": "not_rated",
@@ -82,8 +94,12 @@
           "reason": "No restriction on repatriating capital."
         },
         "build": {
-          "rating": "not_rated",
-          "sources": []
+          "rating": "mixed",
+          "sources": [
+            "iclgom"
+          ],
+          "confidence": "low",
+          "reason": "Distribution Code requirements apply, and private developers cannot build distribution facilities under the current regime."
         },
         "stability": {
           "rating": "not_rated",
@@ -155,7 +171,40 @@
       ]
     }
   ],
-  "log": [],
+  "log": [
+    {
+      "date": "2026-12-09",
+      "segment": "utility",
+      "question": "Revenue Bankability",
+      "from": "Not Rated",
+      "to": "Supportive",
+      "reason": "Utility-scale projects are tendered and sold to the state buyer OPWP under long-term PPAs, with spot market sales for spare or post-contract output."
+    },
+    {
+      "date": "2026-12-09",
+      "segment": "utility",
+      "question": "Permitting & Grid Access",
+      "from": "Not Rated",
+      "to": "Mixed",
+      "reason": "The OETC Grid Code sets detailed connection requirements, and generation needs a licence or exemption from the regulator. Typical timelines are not published."
+    },
+    {
+      "date": "2026-12-09",
+      "segment": "ci",
+      "question": "Revenue Bankability",
+      "from": "Not Rated",
+      "to": "Mixed",
+      "reason": "Apart from SAHIM net metering for rooftops, only licensed suppliers can sell power, and there are no incentives for distributed renewables."
+    },
+    {
+      "date": "2026-12-09",
+      "segment": "ci",
+      "question": "Permitting & Grid Access",
+      "from": "Not Rated",
+      "to": "Mixed",
+      "reason": "Distribution Code requirements apply, and private developers cannot build distribution facilities under the current regime."
+    }
+  ],
   "sources": [
     {
       "id": "cmsom",
@@ -209,6 +258,14 @@
       "accessed": "2026-12-01",
       "kind": "secondary",
       "published": "2026-12-02"
+    },
+    {
+      "id": "iclgom",
+      "title": "Renewable Energy Laws and Regulations 2023, Oman",
+      "publisher": "ICLG",
+      "url": "https://iclg.com/practice-areas/renewable-energy-laws-and-regulations/oman",
+      "accessed": "2026-12-09",
+      "kind": "secondary"
     }
   ],
   "gaps": "PPA terms, buyer credit, the Sahim rooftop scheme status and grid connection were not covered in detail by the sources reviewed."

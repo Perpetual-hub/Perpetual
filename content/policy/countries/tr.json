@@ -2,7 +2,7 @@
   "country": "TR",
   "status": "reviewed",
   "basis": "desk",
-  "lastReviewed": "2026-11-28",
+  "lastReviewed": "2026-12-09",
   "reviewer": "Perpetual",
   "summary": "Türkiye allocates wind and solar capacity through YEKA competitions, with 1,150 MW of wind awarded in December 2025 at 3.50 euro cents per kWh plus a fee paid to the state, and targets 54.7% renewable generation by 2035. The lira is convertible.",
   "segments": {
@@ -60,12 +60,20 @@
     "ci": {
       "ratings": {
         "access": {
-          "rating": "not_rated",
-          "sources": []
+          "rating": "supportive",
+          "sources": [
+            "iclgtr"
+          ],
+          "confidence": "medium",
+          "reason": "Projects up to 5 MW, other than ground-mounted solar, and self-consumption plants can run without a generation licence, and consumers can buy renewable power through a green tariff."
         },
         "terms": {
-          "rating": "not_rated",
-          "sources": []
+          "rating": "mixed",
+          "sources": [
+            "iclgtr"
+          ],
+          "confidence": "medium",
+          "reason": "Surplus from licence-exempt projects can be sold to the grid, but there is no specific incentive for corporate purchases beyond the green tariff and YEK-G certificates."
         },
         "buyer": {
           "rating": "not_rated",
@@ -80,8 +88,12 @@
           "reason": "The lira is fully convertible."
         },
         "build": {
-          "rating": "not_rated",
-          "sources": []
+          "rating": "supportive",
+          "sources": [
+            "iclgtr"
+          ],
+          "confidence": "medium",
+          "reason": "Licence-exempt projects skip company set-up, capacity bidding and fixed application windows."
         },
         "stability": {
           "rating": "not_rated",
@@ -249,7 +261,32 @@
       "detail": "The Regulation Amending the Planned Areas Zoning Regulation was published in the Official Gazette on February 25, 2022, in Turkey, introducing significant changes to promote sustainability and combat climate change."
     }
   ],
-  "log": [],
+  "log": [
+    {
+      "date": "2026-12-09",
+      "segment": "ci",
+      "question": "Market Access",
+      "from": "Not Rated",
+      "to": "Supportive",
+      "reason": "Projects up to 5 MW, other than ground-mounted solar, and self-consumption plants can run without a generation licence, and consumers can buy renewable power through a green tariff."
+    },
+    {
+      "date": "2026-12-09",
+      "segment": "ci",
+      "question": "Permitting & Grid Access",
+      "from": "Not Rated",
+      "to": "Supportive",
+      "reason": "Licence-exempt projects skip company set-up, capacity bidding and fixed application windows."
+    },
+    {
+      "date": "2026-12-09",
+      "segment": "ci",
+      "question": "Revenue Bankability",
+      "from": "Not Rated",
+      "to": "Mixed",
+      "reason": "Surplus from licence-exempt projects can be sold to the grid, but there is no specific incentive for corporate purchases beyond the green tariff and YEK-G certificates."
+    }
+  ],
   "sources": [
     {
       "id": "fb_tr_yeka",
@@ -288,6 +325,14 @@
       "accessed": "2026-11-28",
       "kind": "secondary",
       "published": "2026-04-23"
+    },
+    {
+      "id": "iclgtr",
+      "title": "Renewable Energy Laws and Regulations 2023, Turkey",
+      "publisher": "ICLG",
+      "url": "https://iclg.com/practice-areas/renewable-energy-laws-and-regulations/turkey",
+      "accessed": "2026-12-09",
+      "kind": "secondary"
     }
   ],
   "gaps": "Buyer credit, connection times and corporate PPA rules were not covered by the sources reviewed."

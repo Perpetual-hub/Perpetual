@@ -2,7 +2,7 @@
   "country": "CL",
   "status": "reviewed",
   "basis": "desk",
-  "lastReviewed": "2026-11-28",
+  "lastReviewed": "2026-12-09",
   "reviewer": "Perpetual",
   "summary": "Chile's power sector is run entirely by private companies, and a 2022 climate law sets carbon neutrality by 2050. Solar and wind output has outpaced grid capacity, so energy is being lost and storage is now the policy priority. Capital and profits move freely.",
   "segments": {
@@ -62,8 +62,12 @@
     "ci": {
       "ratings": {
         "access": {
-          "rating": "not_rated",
-          "sources": []
+          "rating": "supportive",
+          "sources": [
+            "iclgcl"
+          ],
+          "confidence": "medium",
+          "reason": "Laws 20,571 and 21,118 allow renewable self-generation, with output credited against distribution tariffs and surplus sold to the distributor or third parties. Large power users must also source 20% from renewables."
         },
         "terms": {
           "rating": "not_rated",
@@ -82,8 +86,12 @@
           "reason": "No restrictions on capital or profit repatriation."
         },
         "build": {
-          "rating": "not_rated",
-          "sources": []
+          "rating": "supportive",
+          "sources": [
+            "iclgcl"
+          ],
+          "confidence": "low",
+          "reason": "Small self-generation projects mainly need a technical permit from the electricity regulator SEC and the distributor's connection authorisation."
         },
         "stability": {
           "rating": "supportive",
@@ -239,7 +247,24 @@
       "detail": "Law promoting both electric mobility and grid-scale energy storage deployment to support renewable energy integration. It allows stand-alone storage systems (i.e."
     }
   ],
-  "log": [],
+  "log": [
+    {
+      "date": "2026-12-09",
+      "segment": "ci",
+      "question": "Market Access",
+      "from": "Not Rated",
+      "to": "Supportive",
+      "reason": "Laws 20,571 and 21,118 allow renewable self-generation, with output credited against distribution tariffs and surplus sold to the distributor or third parties. Large power users must also source 20% from renewables."
+    },
+    {
+      "date": "2026-12-09",
+      "segment": "ci",
+      "question": "Permitting & Grid Access",
+      "from": "Not Rated",
+      "to": "Supportive",
+      "reason": "Small self-generation projects mainly need a technical permit from the electricity regulator SEC and the distributor's connection authorisation."
+    }
+  ],
   "sources": [
     {
       "id": "cmscl",
@@ -296,6 +321,14 @@
       "published": "2025-07-11",
       "language": "es",
       "originalTitle": "¿Fin al precio estabilizado? Gobierno chileno abre consulta para modificar el reglamento PMGD y permitir participación BESS"
+    },
+    {
+      "id": "iclgcl",
+      "title": "Renewable Energy Laws and Regulations 2024, Chile",
+      "publisher": "ICLG",
+      "url": "https://iclg.com/practice-areas/renewable-energy-laws-and-regulations/chile",
+      "accessed": "2026-12-09",
+      "kind": "secondary"
     }
   ],
   "gaps": "Supply auction terms, PPA length, buyer credit and curtailment compensation were not covered by the sources reviewed. Commercial & industrial routes were not covered."

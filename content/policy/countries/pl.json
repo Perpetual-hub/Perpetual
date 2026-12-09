@@ -2,7 +2,7 @@
   "country": "PL",
   "status": "reviewed",
   "basis": "desk",
-  "lastReviewed": "2026-11-28",
+  "lastReviewed": "2026-12-09",
   "reviewer": "Perpetual",
   "summary": "Poland supports onshore renewables through 15-year Contracts for Difference paid by a state-owned settlement company, and offshore wind through 25-year support under the 2020 Offshore Wind Act. Renewables produced more electricity than lignite in 2024, and profits can be repatriated freely.",
   "segments": {
@@ -64,12 +64,20 @@
     "ci": {
       "ratings": {
         "access": {
-          "rating": "not_rated",
-          "sources": []
+          "rating": "supportive",
+          "sources": [
+            "acer_ppa"
+          ],
+          "confidence": "medium",
+          "reason": "Corporate and virtual PPAs are well used, about 7% of PPAs signed in the EU and Norway in 2024, with retail, data centres and services as main buyers. Only in-country PPAs are possible, as Poland is outside the AIB certificate system."
         },
         "terms": {
-          "rating": "not_rated",
-          "sources": []
+          "rating": "supportive",
+          "sources": [
+            "acer_ppa"
+          ],
+          "confidence": "medium",
+          "reason": "PPAs typically run 6 to 10 years, and state-owned KUKE launched a programme in 2024 to help finance the green transition."
         },
         "buyer": {
           "rating": "not_rated",
@@ -84,8 +92,12 @@
           "reason": "The zloty is fully convertible, and profits can be repatriated."
         },
         "build": {
-          "rating": "not_rated",
-          "sources": []
+          "rating": "mixed",
+          "sources": [
+            "acer_ppa"
+          ],
+          "confidence": "medium",
+          "reason": "Complex and lengthy permitting slows onshore wind."
         },
         "stability": {
           "rating": "not_rated",
@@ -173,7 +185,32 @@
       "detail": "The Polish National Recovery Plan (KPO) lays out steps to boost socioeconomic toughness, invest in renewable energy and energy conservation, safeguard the nation's digital transition, and promote green and intelligent mobility."
     }
   ],
-  "log": [],
+  "log": [
+    {
+      "date": "2026-12-09",
+      "segment": "ci",
+      "question": "Market Access",
+      "from": "Not Rated",
+      "to": "Supportive",
+      "reason": "Corporate and virtual PPAs are well used, about 7% of PPAs signed in the EU and Norway in 2024, with retail, data centres and services as main buyers. Only in-country PPAs are possible, as Poland is outside the AIB certificate system."
+    },
+    {
+      "date": "2026-12-09",
+      "segment": "ci",
+      "question": "Revenue Bankability",
+      "from": "Not Rated",
+      "to": "Supportive",
+      "reason": "PPAs typically run 6 to 10 years, and state-owned KUKE launched a programme in 2024 to help finance the green transition."
+    },
+    {
+      "date": "2026-12-09",
+      "segment": "ci",
+      "question": "Permitting & Grid Access",
+      "from": "Not Rated",
+      "to": "Mixed",
+      "reason": "Complex and lengthy permitting slows onshore wind."
+    }
+  ],
   "sources": [
     {
       "id": "cmspl",
@@ -238,6 +275,15 @@
       "published": "2026-11-26",
       "language": "es",
       "originalTitle": "Fotovoltaica en Polonia: subastas, PPA y baterías"
+    },
+    {
+      "id": "acer_ppa",
+      "title": "Power Purchase Agreements country sheets, Monitoring Report 2025",
+      "publisher": "ACER, EU Agency for the Cooperation of Energy Regulators",
+      "url": "https://www.acer.europa.eu/sites/default/files/documents/Publications_annex/ACER-PPA-Country-sheets-2025.pdf",
+      "accessed": "2026-12-09",
+      "kind": "secondary",
+      "published": "2025-11-05"
     }
   ],
   "gaps": "Corporate PPA practice, grid connection and onshore wind siting rules were not covered by the sources reviewed, so commercial & industrial is not reviewed."

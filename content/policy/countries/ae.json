@@ -2,7 +2,7 @@
   "country": "AE",
   "status": "reviewed",
   "basis": "desk",
-  "lastReviewed": "2026-11-28",
+  "lastReviewed": "2026-12-09",
   "reviewer": "Perpetual",
   "summary": "The UAE procures large solar and storage projects through state-run competitive tenders with long fixed-price PPAs, a model in place for almost 30 years. Direct corporate PPAs and third-party access are limited, and foreign ownership is restricted in some cases.",
   "segments": {
@@ -97,8 +97,13 @@
           "reason": "Grid connection is constrained for distributed generation, and a 2022 federal law regulates linking such units to the grid."
         },
         "stability": {
-          "rating": "not_rated",
-          "sources": []
+          "rating": "supportive",
+          "sources": [
+            "iclgae",
+            "l5ae"
+          ],
+          "confidence": "medium",
+          "reason": "The UAE Energy Strategy 2050, updated in 2023, sets a net zero target and aims to triple renewables in the power mix by 2030."
         }
       },
       "direction": {
@@ -139,7 +144,16 @@
       ]
     }
   ],
-  "log": [],
+  "log": [
+    {
+      "date": "2026-12-09",
+      "segment": "ci",
+      "question": "Regulatory Stability",
+      "from": "Not Rated",
+      "to": "Supportive",
+      "reason": "The UAE Energy Strategy 2050, updated in 2023, sets a net zero target and aims to triple renewables in the power mix by 2030."
+    }
+  ],
   "sources": [
     {
       "id": "l5ae",
@@ -167,6 +181,14 @@
       "accessed": "2026-11-28",
       "kind": "secondary",
       "published": "2026-04-07"
+    },
+    {
+      "id": "iclgae",
+      "title": "Renewable Energy Laws and Regulations 2025, United Arab Emirates",
+      "publisher": "ICLG",
+      "url": "https://iclg.com/practice-areas/renewable-energy-laws-and-regulations/united-arab-emirates",
+      "accessed": "2026-12-09",
+      "kind": "secondary"
     }
   ],
   "gaps": "Grid connection times and the exact foreign ownership rules for energy companies were not covered by the sources reviewed."

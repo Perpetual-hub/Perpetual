@@ -2,7 +2,7 @@
   "country": "ZA",
   "status": "reviewed",
   "basis": "desk",
-  "lastReviewed": "2026-11-28",
+  "lastReviewed": "2026-12-09",
   "reviewer": "Perpetual",
   "summary": "South Africa's public procurement programme continues, but corporate PPAs are now driving most new utility-scale solar and wind, and behind-the-meter solar exceeds 7 GW. Transmission constraints are the main barrier, and wind bids have been rejected for lack of grid capacity.",
   "segments": {
@@ -25,8 +25,12 @@
           "sources": []
         },
         "ownership": {
-          "rating": "not_rated",
-          "sources": []
+          "rating": "mixed",
+          "sources": [
+            "iclgza"
+          ],
+          "confidence": "medium",
+          "reason": "There are no general foreign ownership limits, but the REIPPP programme requires local shareholding and exchange controls regulate outflows of funds."
         },
         "build": {
           "rating": "unsupportive",
@@ -73,8 +77,12 @@
           "sources": []
         },
         "ownership": {
-          "rating": "not_rated",
-          "sources": []
+          "rating": "mixed",
+          "sources": [
+            "iclgza"
+          ],
+          "confidence": "medium",
+          "reason": "There are no general foreign ownership limits, but the same exchange controls regulate outflows of funds."
         },
         "build": {
           "rating": "mixed",
@@ -279,7 +287,24 @@
       ]
     }
   ],
-  "log": [],
+  "log": [
+    {
+      "date": "2026-12-09",
+      "segment": "utility",
+      "question": "Ownership & Capital Mobility",
+      "from": "Not Rated",
+      "to": "Mixed",
+      "reason": "There are no general foreign ownership limits, but the REIPPP programme requires local shareholding and exchange controls regulate outflows of funds."
+    },
+    {
+      "date": "2026-12-09",
+      "segment": "ci",
+      "question": "Ownership & Capital Mobility",
+      "from": "Not Rated",
+      "to": "Mixed",
+      "reason": "There are no general foreign ownership limits, but the same exchange controls regulate outflows of funds."
+    }
+  ],
   "sources": [
     {
       "id": "cmsza",
@@ -370,6 +395,14 @@
       "accessed": "2026-12-01",
       "kind": "secondary",
       "published": "2026-11-24"
+    },
+    {
+      "id": "iclgza",
+      "title": "Renewable Energy Laws and Regulations 2024, South Africa",
+      "publisher": "ICLG",
+      "url": "https://iclg.com/practice-areas/renewable-energy-laws-and-regulations/south-africa",
+      "accessed": "2026-12-09",
+      "kind": "secondary"
     }
   ],
   "gaps": "Exchange control rules and foreign ownership requirements were not covered by the sources reviewed, so the ownership gate is not rated. Eskom's payment record was not covered."

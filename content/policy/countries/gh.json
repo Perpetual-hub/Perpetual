@@ -2,7 +2,7 @@
   "country": "GH",
   "status": "reviewed",
   "basis": "desk",
-  "lastReviewed": "2026-11-28",
+  "lastReviewed": "2026-12-09",
   "reviewer": "Perpetual",
   "summary": "Ghana reopened licences for private renewable generation in 2023 and is co developing up to 1.5 GW of solar for industry, but long payment delays to power producers remain a concern.",
   "segments": {
@@ -39,12 +39,21 @@
           "reason": "Investment laws protect against expropriation and guarantee profit transfer, though companies report corruption in dealing with state bodies."
         },
         "build": {
-          "rating": "not_rated",
-          "sources": []
+          "rating": "mixed",
+          "sources": [
+            "iclggh"
+          ],
+          "confidence": "low",
+          "reason": "Projects need a provisional licence, siting and construction permits from the Energy Commission and a connection agreement with GRIDCo under the grid code. Typical timelines are not published."
         },
         "stability": {
-          "rating": "not_rated",
-          "sources": []
+          "rating": "mixed",
+          "sources": [
+            "iclggh",
+            "tgghen"
+          ],
+          "confidence": "medium",
+          "reason": "Ghana froze new renewable supply licences from 2020 to 2023 and plans amendments to the Renewable Energy Act."
         }
       },
       "direction": {
@@ -64,8 +73,12 @@
           "reason": "In April 2023 Ghana lifted its 2020 moratorium on wholesale supply licences for renewable embedded generation, so companies can again build for private use."
         },
         "terms": {
-          "rating": "not_rated",
-          "sources": []
+          "rating": "supportive",
+          "sources": [
+            "iclggh"
+          ],
+          "confidence": "medium",
+          "reason": "A net metering code lets businesses offset their consumption with their own renewable output, supported by tax incentives and the Renewable Energy Fund."
         },
         "buyer": {
           "rating": "not_rated",
@@ -81,12 +94,21 @@
           "reason": "The same investment protections apply."
         },
         "build": {
-          "rating": "not_rated",
-          "sources": []
+          "rating": "supportive",
+          "sources": [
+            "iclggh"
+          ],
+          "confidence": "low",
+          "reason": "Net metering systems need a net metering licence and the distributor's technical sign-off, with an installation permit above about 10 kW."
         },
         "stability": {
-          "rating": "not_rated",
-          "sources": []
+          "rating": "mixed",
+          "sources": [
+            "iclggh",
+            "tgghen"
+          ],
+          "confidence": "medium",
+          "reason": "The 2020 to 2023 licence freeze and planned changes to the Renewable Energy Act show rules can shift."
         }
       },
       "direction": {
@@ -141,7 +163,48 @@
       ]
     }
   ],
-  "log": [],
+  "log": [
+    {
+      "date": "2026-12-09",
+      "segment": "utility",
+      "question": "Permitting & Grid Access",
+      "from": "Not Rated",
+      "to": "Mixed",
+      "reason": "Projects need a provisional licence, siting and construction permits from the Energy Commission and a connection agreement with GRIDCo under the grid code. Typical timelines are not published."
+    },
+    {
+      "date": "2026-12-09",
+      "segment": "utility",
+      "question": "Regulatory Stability",
+      "from": "Not Rated",
+      "to": "Mixed",
+      "reason": "Ghana froze new renewable supply licences from 2020 to 2023 and plans amendments to the Renewable Energy Act."
+    },
+    {
+      "date": "2026-12-09",
+      "segment": "ci",
+      "question": "Revenue Bankability",
+      "from": "Not Rated",
+      "to": "Supportive",
+      "reason": "A net metering code lets businesses offset their consumption with their own renewable output, supported by tax incentives and the Renewable Energy Fund."
+    },
+    {
+      "date": "2026-12-09",
+      "segment": "ci",
+      "question": "Permitting & Grid Access",
+      "from": "Not Rated",
+      "to": "Supportive",
+      "reason": "Net metering systems need a net metering licence and the distributor's technical sign-off, with an installation permit above about 10 kW."
+    },
+    {
+      "date": "2026-12-09",
+      "segment": "ci",
+      "question": "Regulatory Stability",
+      "from": "Not Rated",
+      "to": "Mixed",
+      "reason": "The 2020 to 2023 licence freeze and planned changes to the Renewable Energy Act show rules can shift."
+    }
+  ],
   "sources": [
     {
       "id": "tgghen",
@@ -187,6 +250,14 @@
       "accessed": "2026-11-28",
       "kind": "secondary",
       "published": "2026-03-24"
+    },
+    {
+      "id": "iclggh",
+      "title": "Renewable Energy Laws and Regulations 2025, Ghana",
+      "publisher": "ICLG",
+      "url": "https://iclg.com/practice-areas/renewable-energy-laws-and-regulations/ghana",
+      "accessed": "2026-12-09",
+      "kind": "secondary"
     }
   ],
   "gaps": "Contract terms, grid connection times and how often rules change were not covered by the sources read."

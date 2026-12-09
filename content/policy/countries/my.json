@@ -2,7 +2,7 @@
   "country": "MY",
   "status": "reviewed",
   "basis": "desk",
-  "lastReviewed": "2026-11-26",
+  "lastReviewed": "2026-12-09",
   "reviewer": "Perpetual",
   "summary": "Malaysia procures utility solar through Large Scale Solar rounds sold to TNB under 21-year PPAs, and lets companies buy renewable power over the grid through CRESS. Parts of each round are reserved for Bumiputera companies.",
   "segments": {
@@ -87,8 +87,12 @@
           "reason": "Foreign participation rules for corporate supply projects were not confirmed, and parts of national solar programmes are reserved for Bumiputera companies."
         },
         "build": {
-          "rating": "not_rated",
-          "sources": []
+          "rating": "mixed",
+          "sources": [
+            "glimy"
+          ],
+          "confidence": "low",
+          "reason": "Grid access and connection rules are still being refined to accommodate distributed generation and corporate PPAs."
         },
         "stability": {
           "rating": "mixed",
@@ -216,7 +220,16 @@
       ]
     }
   ],
-  "log": [],
+  "log": [
+    {
+      "date": "2026-12-09",
+      "segment": "ci",
+      "question": "Permitting & Grid Access",
+      "from": "Not Rated",
+      "to": "Mixed",
+      "reason": "Grid access and connection rules are still being refined to accommodate distributed generation and corporate PPAs."
+    }
+  ],
   "sources": [
     {
       "id": "rt",
@@ -325,6 +338,14 @@
       "accessed": "2026-11-28",
       "kind": "secondary",
       "published": "2026-05-22"
+    },
+    {
+      "id": "glimy",
+      "title": "Energy Laws and Regulations 2026, Malaysia",
+      "publisher": "Global Legal Insights",
+      "url": "https://www.globallegalinsights.com/practice-areas/energy-laws-and-regulations/malaysia/",
+      "accessed": "2026-12-09",
+      "kind": "secondary"
     }
   ],
   "gaps": "Foreign equity limits for power developers, TNB payment record, grid connection timelines and CRESS contract terms were not confirmed from primary sources. Whether LSS6 requires majority Malaysian ownership, which would raise a red flag, is not confirmed."

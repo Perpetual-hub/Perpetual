@@ -2,7 +2,7 @@
   "country": "SE",
   "status": "reviewed",
   "basis": "desk",
-  "lastReviewed": "2026-11-28",
+  "lastReviewed": "2026-12-09",
   "reviewer": "Perpetual",
   "summary": "Sweden built most of its renewables under a market-based electricity certificate scheme whose 46.4 TWh goal was met nine years early, and now relies mainly on market sales and PPAs. The target is 100% renewable electricity production by 2040, and there are no foreign exchange controls.",
   "segments": {
@@ -17,8 +17,12 @@
           "reason": "The certificate scheme met its goal in 2021 and was changed that year, so new projects rely mainly on market revenue and PPAs."
         },
         "terms": {
-          "rating": "not_rated",
-          "sources": []
+          "rating": "mixed",
+          "sources": [
+            "acer_ppa"
+          ],
+          "confidence": "medium",
+          "reason": "PPAs typically run 6 to 10 years with no contracts for difference, and more frequent negative prices make bankability harder to agree."
         },
         "buyer": {
           "rating": "not_rated",
@@ -62,8 +66,12 @@
           "reason": "Since 2021 small solar is supported through a tax reduction for green technology."
         },
         "terms": {
-          "rating": "not_rated",
-          "sources": []
+          "rating": "mixed",
+          "sources": [
+            "acer_ppa"
+          ],
+          "confidence": "medium",
+          "reason": "Corporate PPAs of 6 to 10 years are common, but negative prices make risk allocation harder."
         },
         "buyer": {
           "rating": "not_rated",
@@ -152,7 +160,24 @@
       ]
     }
   ],
-  "log": [],
+  "log": [
+    {
+      "date": "2026-12-09",
+      "segment": "utility",
+      "question": "Revenue Bankability",
+      "from": "Not Rated",
+      "to": "Mixed",
+      "reason": "PPAs typically run 6 to 10 years with no contracts for difference, and more frequent negative prices make bankability harder to agree."
+    },
+    {
+      "date": "2026-12-09",
+      "segment": "ci",
+      "question": "Revenue Bankability",
+      "from": "Not Rated",
+      "to": "Mixed",
+      "reason": "Corporate PPAs of 6 to 10 years are common, but negative prices make risk allocation harder."
+    }
+  ],
   "sources": [
     {
       "id": "cmsse",
@@ -192,6 +217,15 @@
       "published": "2026-07",
       "language": "Swedish",
       "originalTitle": "Nya beslut om havsbaserad vindkraft"
+    },
+    {
+      "id": "acer_ppa",
+      "title": "Power Purchase Agreements country sheets, Monitoring Report 2025",
+      "publisher": "ACER, EU Agency for the Cooperation of Energy Regulators",
+      "url": "https://www.acer.europa.eu/sites/default/files/documents/Publications_annex/ACER-PPA-Country-sheets-2025.pdf",
+      "accessed": "2026-12-09",
+      "kind": "secondary",
+      "published": "2025-11-05"
     }
   ],
   "gaps": "PPA practice, grid connection and permitting were not covered by the sources reviewed."

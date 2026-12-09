@@ -2,7 +2,7 @@
   "country": "CH",
   "status": "reviewed",
   "basis": "desk",
-  "lastReviewed": "2026-11-28",
+  "lastReviewed": "2026-12-09",
   "reviewer": "Perpetual",
   "summary": "Switzerland pays a sliding market premium to hydro, solar, wind and biomass and has given investment contributions to large solar and wind projects since 2023. Approvals across federal, cantonal and municipal levels are slow, and the corporate PPA market is still small.",
   "segments": {
@@ -29,8 +29,13 @@
           "sources": []
         },
         "ownership": {
-          "rating": "not_rated",
-          "sources": []
+          "rating": "supportive",
+          "sources": [
+            "oecd_fdirri",
+            "tgchtr"
+          ],
+          "confidence": "medium",
+          "reason": "The OECD index finds no restrictions on foreign investment in power generation, and the franc is freely convertible with no exchange controls."
         },
         "build": {
           "rating": "mixed",
@@ -76,8 +81,13 @@
           "sources": []
         },
         "ownership": {
-          "rating": "not_rated",
-          "sources": []
+          "rating": "supportive",
+          "sources": [
+            "oecd_fdirri",
+            "tgchtr"
+          ],
+          "confidence": "medium",
+          "reason": "The OECD index finds no restrictions on foreign investment in power generation, and the franc is freely convertible with no exchange controls."
         },
         "build": {
           "rating": "mixed",
@@ -151,7 +161,24 @@
       ]
     }
   ],
-  "log": [],
+  "log": [
+    {
+      "date": "2026-12-09",
+      "segment": "utility",
+      "question": "Ownership & Capital Mobility",
+      "from": "Not Rated",
+      "to": "Supportive",
+      "reason": "The OECD index finds no restrictions on foreign investment in power generation, and the franc is freely convertible with no exchange controls."
+    },
+    {
+      "date": "2026-12-09",
+      "segment": "ci",
+      "question": "Ownership & Capital Mobility",
+      "from": "Not Rated",
+      "to": "Supportive",
+      "reason": "The OECD index finds no restrictions on foreign investment in power generation, and the franc is freely convertible with no exchange controls."
+    }
+  ],
   "sources": [
     {
       "id": "l5ch",
@@ -179,6 +206,24 @@
       "accessed": "2026-11-28",
       "kind": "secondary",
       "published": "2026-04-23"
+    },
+    {
+      "id": "oecd_fdirri",
+      "title": "FDI Regulatory Restrictiveness Index 2023, electricity generation",
+      "publisher": "OECD",
+      "url": "https://data-explorer.oecd.org/vis?df[ds]=dsDisseminateFinalDMZ&df[id]=DSD_FDIRRI_SCORES%40DF_FDIRRI_SCORES&df[ag]=OECD.DAF.INV",
+      "accessed": "2026-12-09",
+      "kind": "secondary",
+      "published": "2024-01-01"
+    },
+    {
+      "id": "tgchtr",
+      "title": "Switzerland Country Commercial Guide, trade financing",
+      "publisher": "US International Trade Administration",
+      "url": "https://www.trade.gov/country-commercial-guides/switzerland-trade-financing",
+      "accessed": "2026-12-09",
+      "kind": "secondary",
+      "published": "2022-08-12"
     }
   ],
   "gaps": "Foreign ownership rules and transfer of profits were not covered by the sources reviewed, so the ownership gate is not rated."

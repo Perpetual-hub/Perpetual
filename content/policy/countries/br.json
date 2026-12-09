@@ -2,7 +2,7 @@
   "country": "BR",
   "status": "reviewed",
   "basis": "desk",
-  "lastReviewed": "2026-11-28",
+  "lastReviewed": "2026-12-09",
   "reviewer": "Perpetual",
   "summary": "Brazil's grid is 87% renewable and foreign investors are treated like local ones, but curtailment of wind and solar has become structural, with losses above US$370 million in 2025. Utility-scale solar investment has stalled, while distributed solar keeps growing.",
   "segments": {
@@ -99,8 +99,13 @@
           "reason": "Rapid growth of distributed generation adds to grid stress."
         },
         "stability": {
-          "rating": "not_rated",
-          "sources": []
+          "rating": "mixed",
+          "sources": [
+            "iclgbr",
+            "cam_br_14300"
+          ],
+          "confidence": "medium",
+          "reason": "Law 14,300 of 2022 phased in grid charges for new distributed generation, while keeping existing systems on the old net metering terms until 2045."
         }
       },
       "direction": {
@@ -242,7 +247,16 @@
       ]
     }
   ],
-  "log": [],
+  "log": [
+    {
+      "date": "2026-12-09",
+      "segment": "ci",
+      "question": "Regulatory Stability",
+      "from": "Not Rated",
+      "to": "Mixed",
+      "reason": "Law 14,300 of 2022 phased in grid charges for new distributed generation, while keeping existing systems on the old net metering terms until 2045."
+    }
+  ],
   "sources": [
     {
       "id": "tgbrin",
@@ -349,6 +363,14 @@
       "published": "2026-12-03",
       "language": "es",
       "originalTitle": "Brasil adjudica proyectos de baterías con una inversión total de 2.660 millones de dólares"
+    },
+    {
+      "id": "iclgbr",
+      "title": "Renewable Energy Laws and Regulations 2025, Brazil",
+      "publisher": "ICLG",
+      "url": "https://iclg.com/practice-areas/renewable-energy-laws-and-regulations/brazil",
+      "accessed": "2026-12-09",
+      "kind": "secondary"
     }
   ],
   "gaps": "Free market PPA terms, buyer credit and the details of curtailment compensation rules were not covered by the sources reviewed."

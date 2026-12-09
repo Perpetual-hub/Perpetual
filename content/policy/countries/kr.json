@@ -2,7 +2,7 @@
   "country": "KR",
   "status": "reviewed",
   "basis": "desk",
-  "lastReviewed": "2026-11-26",
+  "lastReviewed": "2026-12-09",
   "reviewer": "Perpetual",
   "summary": "South Korea supports renewables through its Renewable Portfolio Standard, with competitive auctions that award 20-year fixed-price REC contracts. Corporate PPAs are legal and growing, but grid limits slow offshore wind.",
   "segments": {
@@ -29,9 +29,13 @@
           "sources": []
         },
         "ownership": {
-          "rating": "not_rated",
-          "sources": [],
-          "reason": "Foreign ownership rules for generation were not confirmed from a source we could read."
+          "rating": "supportive",
+          "sources": [
+            "oecd_fdirri",
+            "tgkrtr"
+          ],
+          "confidence": "medium",
+          "reason": "The OECD index finds only a small foreign equity restriction in power generation, and foreign investors are guaranteed the right to remit proceeds under the Foreign Capital Promotion Act."
         },
         "build": {
           "rating": "mixed",
@@ -82,8 +86,13 @@
           "sources": []
         },
         "ownership": {
-          "rating": "not_rated",
-          "sources": []
+          "rating": "supportive",
+          "sources": [
+            "oecd_fdirri",
+            "tgkrtr"
+          ],
+          "confidence": "medium",
+          "reason": "The OECD index finds only a small foreign equity restriction in power generation, and foreign investors are guaranteed the right to remit proceeds under the Foreign Capital Promotion Act."
         },
         "build": {
           "rating": "mixed",
@@ -235,7 +244,24 @@
       ]
     }
   ],
-  "log": [],
+  "log": [
+    {
+      "date": "2026-12-09",
+      "segment": "utility",
+      "question": "Ownership & Capital Mobility",
+      "from": "Not Rated",
+      "to": "Supportive",
+      "reason": "The OECD index finds only a small foreign equity restriction in power generation, and foreign investors are guaranteed the right to remit proceeds under the Foreign Capital Promotion Act."
+    },
+    {
+      "date": "2026-12-09",
+      "segment": "ci",
+      "question": "Ownership & Capital Mobility",
+      "from": "Not Rated",
+      "to": "Supportive",
+      "reason": "The OECD index finds only a small foreign equity restriction in power generation, and foreign investors are guaranteed the right to remit proceeds under the Foreign Capital Promotion Act."
+    }
+  ],
   "sources": [
     {
       "id": "nrfkr",
@@ -314,6 +340,24 @@
       "accessed": "2026-11-28",
       "kind": "secondary",
       "published": "2026-04-23"
+    },
+    {
+      "id": "oecd_fdirri",
+      "title": "FDI Regulatory Restrictiveness Index 2023, electricity generation",
+      "publisher": "OECD",
+      "url": "https://data-explorer.oecd.org/vis?df[ds]=dsDisseminateFinalDMZ&df[id]=DSD_FDIRRI_SCORES%40DF_FDIRRI_SCORES&df[ag]=OECD.DAF.INV",
+      "accessed": "2026-12-09",
+      "kind": "secondary",
+      "published": "2024-01-01"
+    },
+    {
+      "id": "tgkrtr",
+      "title": "South Korea Country Commercial Guide, trade financing",
+      "publisher": "US International Trade Administration",
+      "url": "https://www.trade.gov/country-commercial-guides/south-korea-trade-financing",
+      "accessed": "2026-12-09",
+      "kind": "secondary",
+      "published": "2026-06-29"
     }
   ],
   "gaps": "Foreign ownership rules for generation, KEPCO payment practice and curtailment compensation were not confirmed, so the ownership gate is not rated."

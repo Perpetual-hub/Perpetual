@@ -1,10 +1,18 @@
 // Dataset metadata. Bump DATA_VERSION and add a changelog entry whenever /data changes.
-export const DATA_VERSION = "2026.12.2";
+export const DATA_VERSION = "2026.12.3";
 
 /** The date the dataset was last compiled. "Last 30 days" style stats are measured from here. */
 export const DATA_AS_OF = "2026-12-09";
 
 export const changelog: { version: string; date: string; changes: string[] }[] = [
+  {
+    version: "2026.12.3",
+    date: "2026-12-09",
+    changes: [
+      "105 Not Rated answers across 44 markets were filled from ICLG and Global Legal Insights country chapters, ACER's 2025 PPA country sheets, the OECD FDI Regulatory Restrictiveness Index and trade.gov guides. Not Yet Reviewed deal-type verdicts fell from 93 to 40.",
+      "Every newly filled answer is logged in each country's rating change log with its reason and source.",
+    ],
+  },
   {
     version: "2026.12.2",
     date: "2026-12-09",

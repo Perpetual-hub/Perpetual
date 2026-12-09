@@ -2,7 +2,7 @@
   "country": "ES",
   "status": "reviewed",
   "basis": "desk",
-  "lastReviewed": "2026-11-28",
+  "lastReviewed": "2026-12-09",
   "reviewer": "Perpetual",
   "summary": "Spain combines government auctions with one of the world's largest corporate PPA markets, and has streamlined permits for solar and wind. Grid access is the pinch point, with strict milestones that can cancel permits and tenders for capacity at congested nodes.",
   "segments": {
@@ -21,8 +21,12 @@
           "sources": []
         },
         "buyer": {
-          "rating": "not_rated",
-          "sources": []
+          "rating": "supportive",
+          "sources": [
+            "iclges"
+          ],
+          "confidence": "medium",
+          "reason": "Domestic judgments against the government are enforced without difficulty, though international awards face more obstacles."
         },
         "ownership": {
           "rating": "supportive",
@@ -41,8 +45,12 @@
           "reason": "Grid permits expire automatically if projects miss milestones set in 2020, and capacity at some nodes is allocated by tender."
         },
         "stability": {
-          "rating": "not_rated",
-          "sources": []
+          "rating": "mixed",
+          "sources": [
+            "iclges"
+          ],
+          "confidence": "medium",
+          "reason": "The regime is now described as reasonably stable, but Spain cut support for operating plants retroactively in 2013 and 2014."
         }
       },
       "direction": {
@@ -64,8 +72,12 @@
           "reason": "Spain ranks among the top countries for corporate PPAs."
         },
         "terms": {
-          "rating": "not_rated",
-          "sources": []
+          "rating": "supportive",
+          "sources": [
+            "iclges"
+          ],
+          "confidence": "medium",
+          "reason": "Royal Decree 244/2019 sets clear rules for individual and collective self-consumption, and recovery funds have subsidised self-consumption with storage."
         },
         "buyer": {
           "rating": "not_rated",
@@ -88,8 +100,12 @@
           "reason": "Grid access milestones and node tenders also apply to corporate projects."
         },
         "stability": {
-          "rating": "not_rated",
-          "sources": []
+          "rating": "mixed",
+          "sources": [
+            "iclges"
+          ],
+          "confidence": "medium",
+          "reason": "Self-consumption rules have been stable since 2019, but earlier retroactive cuts to operating plants weigh on confidence."
         }
       },
       "direction": {
@@ -166,7 +182,40 @@
       "detail": "Recovery plan funds support agrivoltaics, floating solar and solar built into infrastructure, all with storage, adding 299.6 MW of generation and 351.6 MWh of storage."
     }
   ],
-  "log": [],
+  "log": [
+    {
+      "date": "2026-12-09",
+      "segment": "utility",
+      "question": "Offtaker & Payment Risk",
+      "from": "Not Rated",
+      "to": "Supportive",
+      "reason": "Domestic judgments against the government are enforced without difficulty, though international awards face more obstacles."
+    },
+    {
+      "date": "2026-12-09",
+      "segment": "utility",
+      "question": "Regulatory Stability",
+      "from": "Not Rated",
+      "to": "Mixed",
+      "reason": "The regime is now described as reasonably stable, but Spain cut support for operating plants retroactively in 2013 and 2014."
+    },
+    {
+      "date": "2026-12-09",
+      "segment": "ci",
+      "question": "Revenue Bankability",
+      "from": "Not Rated",
+      "to": "Supportive",
+      "reason": "Royal Decree 244/2019 sets clear rules for individual and collective self-consumption, and recovery funds have subsidised self-consumption with storage."
+    },
+    {
+      "date": "2026-12-09",
+      "segment": "ci",
+      "question": "Regulatory Stability",
+      "from": "Not Rated",
+      "to": "Mixed",
+      "reason": "Self-consumption rules have been stable since 2019, but earlier retroactive cuts to operating plants weigh on confidence."
+    }
+  ],
   "sources": [
     {
       "id": "cmses",
@@ -247,6 +296,14 @@
       "published": "2026-12-03",
       "language": "es",
       "originalTitle": "El nuevo decreto de renovables de España amenaza con poner en riesgo 67.000 millones de euros en inversiones en centros de datos"
+    },
+    {
+      "id": "iclges",
+      "title": "Renewable Energy Laws and Regulations 2024, Spain",
+      "publisher": "ICLG",
+      "url": "https://iclg.com/practice-areas/renewable-energy-laws-and-regulations/spain",
+      "accessed": "2026-12-09",
+      "kind": "secondary"
     }
   ],
   "gaps": "Rule stability, including the 2013 and 2014 cuts to earlier support and the arbitrations that followed, was not covered by the sources reviewed. Auction contract terms and curtailment were not covered."
