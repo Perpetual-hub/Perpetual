@@ -116,6 +116,52 @@
   "redFlags": [],
   "events": [
     {
+      "date": "2026-12-08",
+      "precision": "day",
+      "kind": "law",
+      "effect": "positive",
+      "title": "Coalition agrees a compromise on the EEG 2027 reform and grid package, aiming for adoption before year end",
+      "segments": [
+        "utility",
+        "ci"
+      ],
+      "sources": [
+        "cew_de_eeg"
+      ],
+      "status": "announced",
+      "detail": "The law must be renewed before the European Commission's state aid approval for the current scheme ends with 2026. Solarserver reports the compromise keeps feed-in tariffs for small solar up to 20 kW and adds a tender segment for community energy."
+    },
+    {
+      "date": "2026-12-03",
+      "precision": "day",
+      "kind": "law",
+      "effect": "mixed",
+      "title": "Cabinet lets developers hand back offshore wind sites won in 2023 and 2024 for reallocation in special tenders",
+      "segments": [
+        "utility"
+      ],
+      "sources": [
+        "cew_de_off"
+      ],
+      "status": "proposed",
+      "detail": "The amendment to the Offshore Wind Energy Act gives a one-off exit for sites bid for at high prices, after TotalEnergies and BP pledged 12.6 billion euros in 2023 and later sought to withdraw. Returned sites would be retendered with the current holders excluded."
+    },
+    {
+      "date": "2026-12-01",
+      "precision": "day",
+      "kind": "auction",
+      "effect": "positive",
+      "title": "November onshore wind tender awards 2,518 MW at an average 4.48 cents per kWh, down from 4.79",
+      "segments": [
+        "utility"
+      ],
+      "sources": [
+        "ss_de_wind"
+      ],
+      "status": "active",
+      "detail": "The Federal Network Agency received 490 bids for 5,833 MW against 2,495 MW offered, and awarded 228. Every onshore wind round in 2026 was oversubscribed."
+    },
+    {
       "date": "2026-09-01",
       "precision": "month",
       "kind": "law",
@@ -393,6 +439,35 @@
       "accessed": "2026-11-28",
       "kind": "secondary",
       "published": "2026-04-23"
+    },
+    {
+      "id": "cew_de_eeg",
+      "title": "Germany's coalition parties make push for last-minute adoption of renewables support reform",
+      "publisher": "Clean Energy Wire",
+      "url": "https://www.cleanenergywire.org/news/germanys-coalition-parties-make-push-last-minute-adoption-renewables-support-reform",
+      "accessed": "2026-12-01",
+      "kind": "secondary",
+      "published": "2026-12-09"
+    },
+    {
+      "id": "ss_de_wind",
+      "title": "Onshore wind tender in November 2026",
+      "publisher": "Solarserver",
+      "url": "https://www.solarserver.de/2026/12/01/ausschreibung-wind-an-land-kosten-fuer-windstrom-sinken-weiter/",
+      "accessed": "2026-12-01",
+      "kind": "secondary",
+      "published": "2026-12-01",
+      "language": "de",
+      "originalTitle": "Ausschreibung Wind an Land im November 2026"
+    },
+    {
+      "id": "cew_de_off",
+      "title": "Germany to let oil majors hand back offshore wind sites, plans new tender",
+      "publisher": "Clean Energy Wire",
+      "url": "https://www.cleanenergywire.org/news/germany-let-oil-majors-hand-back-offshore-wind-sites-plans-new-tender",
+      "accessed": "2026-12-01",
+      "kind": "secondary",
+      "published": "2026-12-03"
     }
   ],
   "gaps": "Buyer credit, curtailment compensation and commercial & industrial contract terms were not covered by the sources reviewed."

@@ -158,6 +158,22 @@
       "detail": "The Energy Regulatory Commission examined proposals on storage, cost adjustments and retail competition at its open meeting on 12 November 2026."
     },
     {
+      "date": "2026-11-12",
+      "precision": "day",
+      "kind": "decree",
+      "effect": "positive",
+      "title": "Energy Regulatory Commission issues the first comprehensive rules for energy storage",
+      "segments": [
+        "utility",
+        "ci"
+      ],
+      "sources": [
+        "eb_ph_ess"
+      ],
+      "status": "active",
+      "detail": "Approved on 12 November and released in December, the rules set how storage is licensed, connected, paid for and operated, so a battery can earn from each service it provides."
+    },
+    {
       "date": "2026-08-01",
       "precision": "month",
       "kind": "tariff",
@@ -434,6 +450,15 @@
       "accessed": "2026-11-28",
       "kind": "secondary",
       "published": "2026-04-23"
+    },
+    {
+      "id": "eb_ph_ess",
+      "title": "Philippines issues first comprehensive rules for energy storage",
+      "publisher": "Eco-Business",
+      "url": "https://www.eco-business.com/news/philippines-issues-first-comprehensive-rules-for-energy-storage/",
+      "accessed": "2026-12-01",
+      "kind": "secondary",
+      "published": "2026-12-09"
     }
   ],
   "gaps": "Payment record of distribution utilities, curtailment compensation and commercial & industrial contract enforcement were not established from public sources."

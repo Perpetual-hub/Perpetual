@@ -100,6 +100,22 @@
   "redFlags": [],
   "events": [
     {
+      "date": "2026-12-01",
+      "precision": "month",
+      "kind": "plan",
+      "effect": "positive",
+      "title": "Seven-year statement plans 15.9 GW of solar and wind by 2032, including an 1,800 MW wind project",
+      "segments": [
+        "utility"
+      ],
+      "sources": [
+        "sq_om_7y"
+      ],
+      "status": "announced",
+      "expected": "2032-12-31",
+      "detail": "Nama PWP's 2026 to 2032 statement lifts standalone solar and wind from 1,550 MW in 2025 to 15,930 MW, with round-the-clock projects with storage adding about 4.8 GW more."
+    },
+    {
       "date": "2026-07-01",
       "precision": "month",
       "kind": "law",
@@ -184,6 +200,15 @@
       "accessed": "2026-11-28",
       "kind": "secondary",
       "published": "2026-07-28"
+    },
+    {
+      "id": "sq_om_7y",
+      "title": "Oman Targets 20.7 GW Renewable Energy Pipeline With 1,800 MW Wind Project By 2032",
+      "publisher": "SolarQuarter",
+      "url": "https://solarquarter.com/2026/12/02/oman-targets-20-7-gw-renewable-energy-pipeline-with-1800-mw-wind-project-by-2032/",
+      "accessed": "2026-12-01",
+      "kind": "secondary",
+      "published": "2026-12-02"
     }
   ],
   "gaps": "PPA terms, buyer credit, the Sahim rooftop scheme status and grid connection were not covered in detail by the sources reviewed."

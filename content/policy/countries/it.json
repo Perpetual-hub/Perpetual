@@ -124,12 +124,13 @@
       "precision": "day",
       "kind": "auction",
       "effect": "positive",
-      "title": "MACSE storage auction awards 16 GWh of batteries for delivery in 2029",
+      "title": "Second MACSE storage auction awards 16 GWh of batteries for delivery in 2029, with premiums 12% lower",
       "segments": [
         "utility"
       ],
       "sources": [
-        "epe_it_macse"
+        "epe_it_macse",
+        "epe_it_macse2"
       ],
       "status": "upcoming",
       "expected": "2029-01-01",
@@ -291,6 +292,17 @@
       "published": "2026-11-27",
       "language": "es",
       "originalTitle": "Enel arrasa en la subasta de baterías MACSE de Italia"
+    },
+    {
+      "id": "epe_it_macse2",
+      "title": "MACSE auction, Italy awards 16 GWh of batteries with premiums 12% lower",
+      "publisher": "El Periódico de la Energía",
+      "url": "https://elperiodicodelaenergia.com/la-segunda-subasta-macse-refuerza-el-valor-de-los-ingresos-contratados-para-las-baterias-en-italia/",
+      "accessed": "2026-12-09",
+      "kind": "secondary",
+      "published": "2026-11-30",
+      "language": "es",
+      "originalTitle": "Subasta MACSE: Italia adjudica 16 GWh de baterías con primas un 12% más bajas"
     }
   ],
   "gaps": "Contract length, grid connection times and corporate PPA practice were not covered by the sources reviewed."

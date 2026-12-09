@@ -113,18 +113,33 @@
   "redFlags": [],
   "events": [
     {
+      "date": "2026-12-01",
+      "precision": "month",
+      "kind": "auction",
+      "effect": "positive",
+      "title": "First battery capacity auction awards about 2,170 MW to 69 projects from 24 companies",
+      "segments": [
+        "utility"
+      ],
+      "sources": [
+        "epe_br_lrcap"
+      ],
+      "status": "active",
+      "detail": "ANEEL's auction gives 15-year capacity reserve contracts from August 2028 for about 2.66 billion dollars of investment in nine states. Winners must assemble part of the systems in Brazil and hire local staff."
+    },
+    {
       "date": "2026-03-01",
       "precision": "month",
       "kind": "auction",
       "effect": "positive",
-      "title": "Government confirms Brazil's first battery capacity auction, LRCAP Storage, for April 2026",
+      "title": "Government confirms Brazil's first battery capacity auction, LRCAP Storage",
       "segments": [
         "utility"
       ],
       "sources": [
         "ee_br_lrcap"
       ],
-      "status": "announced",
+      "status": "active",
       "detail": "The energy minister said the auction would launch in April 2026. The rules went to consultation in November 2025, with a 30 MW minimum, four hours of full output and central dispatch by the system operator."
     },
     {
@@ -323,6 +338,17 @@
       "published": "2026-03-13",
       "language": "es",
       "originalTitle": "El Gobierno de Brasil fija mes para el lanzamiento de la primera subasta de baterías pese a las demoras"
+    },
+    {
+      "id": "epe_br_lrcap",
+      "title": "Brazil awards battery projects with a total investment of 2.66 billion dollars",
+      "publisher": "El Periódico de la Energía",
+      "url": "https://elperiodicodelaenergia.com/brasil-adjudica-proyectos-de-baterias-con-una-inversion-total-de-2-660-millones-de-dolares/",
+      "accessed": "2026-12-01",
+      "kind": "secondary",
+      "published": "2026-12-03",
+      "language": "es",
+      "originalTitle": "Brasil adjudica proyectos de baterías con una inversión total de 2.660 millones de dólares"
     }
   ],
   "gaps": "Free market PPA terms, buyer credit and the details of curtailment compensation rules were not covered by the sources reviewed."

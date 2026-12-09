@@ -89,6 +89,22 @@
   "redFlags": [],
   "events": [
     {
+      "date": "2026-12-01",
+      "precision": "month",
+      "kind": "plan",
+      "effect": "positive",
+      "title": "Draft National Solar Energy Roadmap targets 4,026 MW of solar by 2030 and 9,801 MW by 2040",
+      "segments": [
+        "utility",
+        "ci"
+      ],
+      "sources": [
+        "sq_np_road"
+      ],
+      "status": "proposed",
+      "detail": "Presented by the energy ministry and the International Solar Alliance, the roadmap seeks more than 558 billion rupees of investment to reduce reliance on hydropower."
+    },
+    {
       "date": "2026-01-01",
       "precision": "month",
       "kind": "plan",
@@ -146,6 +162,15 @@
       "accessed": "2026-11-28",
       "kind": "secondary",
       "published": "2026-01-28"
+    },
+    {
+      "id": "sq_np_road",
+      "title": "Nepal Targets 9,801 MW Solar Capacity By 2040 With INR 558 Billion Investment Plan",
+      "publisher": "SolarQuarter",
+      "url": "https://solarquarter.com/2026/12/01/nepal-targets-9801-mw-solar-capacity-by-2040-with-inr-558-billion-investment-plan/",
+      "accessed": "2026-12-01",
+      "kind": "secondary",
+      "published": "2026-12-01"
     }
   ],
   "gaps": "Contract terms, foreign ownership, currency rules, grid access and commercial & industrial buying routes were not covered by the sources read."

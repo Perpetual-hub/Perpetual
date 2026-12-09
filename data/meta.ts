@@ -1,10 +1,19 @@
 // Dataset metadata. Bump DATA_VERSION and add a changelog entry whenever /data changes.
-export const DATA_VERSION = "2026.12.1";
+export const DATA_VERSION = "2026.12.2";
 
 /** The date the dataset was last compiled. "Last 30 days" style stats are measured from here. */
-export const DATA_AS_OF = "2026-12-01";
+export const DATA_AS_OF = "2026-12-09";
 
 export const changelog: { version: string; date: string; changes: string[] }[] = [
+  {
+    version: "2026.12.2",
+    date: "2026-12-09",
+    changes: [
+      "26 new deals from 24 November to 9 December, including TotalEnergies' 7 GW Enerparc purchase, ib vogt's sale of its 4 GW Australian business to HSBC Asset Management, Ormat's US$340 million Coso purchase, and deals read in Spanish and German.",
+      "TotalEnergies' purchase of Shell's European onshore renewables is now marked completed.",
+      "Eight new policy changes, including Brazil's first battery auction results, Germany's EEG 2027 compromise and November onshore wind tender, Germany's offshore site hand-back plan and the Philippines' first energy storage rules. Spain's data centre decree and Italy's MACSE auction entries were updated.",
+    ],
+  },
   {
     version: "2026.12.1",
     date: "2026-12-01",

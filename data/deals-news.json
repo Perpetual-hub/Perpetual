@@ -1,5 +1,1113 @@
 [
  {
+  "id": "news-941b42749bcd0119",
+  "slug": "anzana-electric-mandates-absa-to-arrange-up-to-us-80-million-for-the-27-mw-chimpili-hydro-941b42",
+  "isSample": false,
+  "date": "2026-12-09",
+  "type": "project finance",
+  "status": "announced",
+  "title": "Anzana Electric mandates Absa to arrange up to US$80 million for the 27 MW Chimpili hydro plant in Zambia",
+  "technologies": [
+   "hydro"
+  ],
+  "countries": [
+   "ZM"
+  ],
+  "region": "Africa",
+  "buyers": [
+   {
+    "name": "Absa",
+    "role": "lead arranger"
+   }
+  ],
+  "sellers": [
+   {
+    "name": "Anzana Electric Group",
+    "role": "borrower"
+   }
+  ],
+  "target": "Chimpili hydropower plant",
+  "value": {
+   "amount": 80000000,
+   "currency": "USD",
+   "usd": 80000000,
+   "disclosed": true
+  },
+  "capacityMW": 27,
+  "summary": "Anzana Electric Group has mandated Absa to arrange and underwrite up to 80 million US dollars of debt for Chimpili, a 27 MW run-of-river plant in northern Zambia.",
+  "details": "Power will travel over ZESCO's grid to First Quantum Minerals' copper mines. It is the first time Anzana has given a commercial bank the lead on a project financing.",
+  "context": "Mines are a growing source of bankable demand for private power in Zambia.",
+  "sources": [
+   {
+    "publisher": "Energy News Network",
+    "title": "Zambia hydropower financing: Absa to arrange up to $80m for Chimpili",
+    "url": "https://energy-news-network.com/industry-news/zambia-hydropower-financing-absa-chimpili/",
+    "retrievedAt": "2026-12-09"
+   }
+  ]
+ },
+ {
+  "id": "news-a2faf275c21eb480",
+  "slug": "vena-energy-signs-ppas-with-pln-for-the-130-mw-tolo-2-and-tolo-3-wind-farms-with-batteries-a2faf2",
+  "isSample": false,
+  "date": "2026-12-09",
+  "type": "PPA",
+  "status": "completed",
+  "title": "Vena Energy signs PPAs with PLN for the 130 MW Tolo 2 and Tolo 3 wind farms with batteries in South Sulawesi",
+  "technologies": [
+   "wind",
+   "storage"
+  ],
+  "countries": [
+   "ID"
+  ],
+  "region": "Asia",
+  "buyers": [
+   {
+    "name": "PLN",
+    "role": "offtaker"
+   }
+  ],
+  "sellers": [
+   {
+    "name": "Vena Energy",
+    "role": "seller"
+   }
+  ],
+  "target": "Tolo 2 and Tolo 3 wind farms",
+  "capacityMW": 130,
+  "summary": "Vena Energy signed two PPAs with PLN for the 70 MW Tolo 2 wind farm with a 30 MWh battery and the 60 MW Tolo 3 wind farm with a 13 MWh battery in South Sulawesi.",
+  "details": "Both are developed with PLN subsidiaries, Tolo 2 with PLN Nusantara Renewables. Katadata also reported the signing in Indonesian.",
+  "context": "Indonesia's 2025 to 2034 PLN business plan relies heavily on new wind and solar with storage.",
+  "sources": [
+   {
+    "publisher": "Energy Global",
+    "title": "Vena Energy and PLN sign PPAs for landmark wind and BESS projects in Indonesia",
+    "url": "https://www.energyglobal.com/wind/09122026/vena-energy-and-pln-sign-ppas-for-landmark-wind-and-bess-projects-in-indonesia/",
+    "retrievedAt": "2026-12-09"
+   }
+  ]
+ },
+ {
+  "id": "news-4a372d7c1cb79ab8",
+  "slug": "qualitas-energy-buys-a-225-mw-german-onshore-wind-portfolio-from-enertrag-4a372d",
+  "isSample": false,
+  "date": "2026-12-09",
+  "type": "M&A",
+  "status": "completed",
+  "title": "Qualitas Energy buys a 225 MW German onshore wind portfolio from ENERTRAG",
+  "technologies": [
+   "wind"
+  ],
+  "countries": [
+   "DE"
+  ],
+  "region": "Europe",
+  "buyers": [
+   {
+    "name": "Qualitas Energy",
+    "role": "acquirer"
+   }
+  ],
+  "sellers": [
+   {
+    "name": "ENERTRAG",
+    "role": "seller"
+   }
+  ],
+  "target": "Four onshore wind projects",
+  "capacityMW": 225,
+  "summary": "Qualitas Energy has acquired four onshore wind projects with 34 turbines and 225 MW across three German states from ENERTRAG.",
+  "details": "All four have 20-year EEG remuneration, are under construction and are due online in 2027, producing about 570 GWh a year. Solarserver also reported the deal in German.",
+  "context": "Germany's oversubscribed onshore wind tenders are feeding a busy market for projects under construction.",
+  "sources": [
+   {
+    "publisher": "Energy Global",
+    "title": "Qualitas Energy acquires 225 MW onshore wind portfolio in Germany from ENERTRAG",
+    "url": "https://www.energyglobal.com/wind/09122026/qualitas-energy-acquires-225-mw-onshore-wind-portfolio-in-germany-from-enertrag/",
+    "retrievedAt": "2026-12-09"
+   }
+  ]
+ },
+ {
+  "id": "news-05986f3f52866046",
+  "slug": "edf-power-solutions-and-gibb-crede-close-financing-on-77-mw-308-mwh-oasis-ararat-battery-i-05986f",
+  "isSample": false,
+  "date": "2026-12-08",
+  "type": "project finance",
+  "status": "completed",
+  "title": "EDF power solutions and Gibb-Crede close financing on 77 MW, 308 MWh Oasis Ararat battery in South Africa",
+  "technologies": [
+   "storage"
+  ],
+  "countries": [
+   "ZA"
+  ],
+  "region": "Africa",
+  "sellers": [
+   {
+    "name": "EDF power solutions",
+    "role": "sponsor"
+   },
+   {
+    "name": "Gibb-Crede",
+    "role": "sponsor"
+   }
+  ],
+  "target": "Oasis Ararat battery storage",
+  "capacityMW": 77,
+  "summary": "EDF power solutions and Gibb-Crede reached financial close on 30 November on Oasis Ararat, a 77 MW, 308 MWh battery at the Ararat substation in North West province.",
+  "details": "The battery provides up to four hours of dispatchable power under a long-term agreement with the National Transmission Company South Africa. Commercial close came on 13 November.",
+  "context": "It is one of the projects procured under South Africa's battery storage IPP programme.",
+  "sources": [
+   {
+    "publisher": "Energy News Network",
+    "title": "Oasis Ararat battery storage reaches financial close with 308MWh in North West",
+    "url": "https://energy-news-network.com/industry-news/oasis-ararat-battery-storage-financial-close/",
+    "retrievedAt": "2026-12-09"
+   }
+  ]
+ },
+ {
+  "id": "news-f3114b5762c8360e",
+  "slug": "energix-signs-up-to-240-million-of-project-finance-for-its-jonava-wind-solar-and-storage-p-f3114b",
+  "isSample": false,
+  "date": "2026-12-08",
+  "type": "project finance",
+  "status": "completed",
+  "title": "Energix signs up to €240 million of project finance for its Jonava wind, solar and storage project in Lithuania",
+  "technologies": [
+   "wind",
+   "solar",
+   "storage"
+  ],
+  "countries": [
+   "LT"
+  ],
+  "region": "Europe",
+  "sellers": [
+   {
+    "name": "Energix",
+    "role": "borrower"
+   }
+  ],
+  "target": "Jonava wind and solar project",
+  "value": {
+   "amount": 240000000,
+   "currency": "EUR",
+   "disclosed": true
+  },
+  "capacityMW": 472,
+  "summary": "Energix signed project financing of up to 240 million euros with a bank consortium for Jonava, combining about 142 MW of wind, 330 MWp of solar and up to 320 MWh of planned storage.",
+  "details": "Total construction cost is estimated at 400 to 420 million euros, Energix's largest investment in Lithuania. By the end of 2027 Energix expects to supply about 13% of Lithuania's power.",
+  "context": "Lithuania is building domestic generation after synchronising its grid with continental Europe.",
+  "sources": [
+   {
+    "publisher": "Energy Global",
+    "title": "Energix signs project financing agreements to advance wind and solar project in Lithuania",
+    "url": "https://www.energyglobal.com/solar/08122026/energix-signs-project-financing-agreements-to-advance-wind-and-solar-project-in-lithuania/",
+    "retrievedAt": "2026-12-09"
+   }
+  ]
+ },
+ {
+  "id": "news-66e41094aad77af0",
+  "slug": "ormat-agrees-to-buy-the-coso-geothermal-complex-and-two-batteries-for-us-340-million-66e410",
+  "isSample": false,
+  "date": "2026-12-08",
+  "type": "M&A",
+  "status": "announced",
+  "title": "Ormat agrees to buy the Coso geothermal complex and two batteries for US$340 million",
+  "technologies": [
+   "geothermal",
+   "storage"
+  ],
+  "countries": [
+   "US"
+  ],
+  "region": "North America",
+  "buyers": [
+   {
+    "name": "Ormat Technologies",
+    "role": "acquirer"
+   }
+  ],
+  "target": "Coso geothermal complex and Mordor I and II batteries",
+  "value": {
+   "amount": 340000000,
+   "currency": "USD",
+   "usd": 340000000,
+   "disclosed": true
+  },
+  "capacityMW": 150,
+  "advisors": [
+   {
+    "name": "PEI Global Partners",
+    "role": "financial advisor"
+   },
+   {
+    "name": "Norton Rose Fulbright",
+    "role": "legal advisor"
+   }
+  ],
+  "summary": "Ormat agreed to acquire the Coso geothermal complex, which averaged 105 MW net output in 2025, plus the 25 MW Mordor I and 20 MW Mordor II batteries, for 340 million US dollars.",
+  "details": "The price is 265 million dollars at closing and three deferred payments of 25 million. The deal includes leases that could support up to 470 MW of enhanced geothermal. Both batteries were completed in 2025 and are contracted to 2040.",
+  "context": "Interest in geothermal is rising with demand for firm clean power.",
+  "sources": [
+   {
+    "publisher": "Mercom",
+    "title": "Ormat to Acquire Energy Storage and Geothermal Assets for $340 Million",
+    "url": "https://www.mercomindia.com/ormat-to-acquire-energy-storage-and-geothermal-assets-for-340-million/",
+    "retrievedAt": "2026-12-09"
+   }
+  ]
+ },
+ {
+  "id": "news-cec02321c0a19c11",
+  "slug": "frv-sells-381-5-mw-of-ready-to-build-battery-projects-in-italy-cec023",
+  "isSample": false,
+  "date": "2026-12-08",
+  "type": "M&A",
+  "status": "completed",
+  "title": "FRV sells 381.5 MW of ready-to-build battery projects in Italy",
+  "technologies": [
+   "storage"
+  ],
+  "countries": [
+   "IT"
+  ],
+  "region": "Europe",
+  "sellers": [
+   {
+    "name": "FRV",
+    "role": "seller"
+   }
+  ],
+  "target": "Redipuglia and Fano battery projects",
+  "capacityMW": 381.5,
+  "summary": "FRV has sold two Italian battery projects, the 206.5 MW Redipuglia and 175 MW Fano, which have land, high-voltage connections and permits to start construction.",
+  "details": "The permits were granted under Italy's Autorizzazione Unica process. FRV did not disclose the buyer or the terms.",
+  "context": "Italy's MACSE auctions are raising demand for permitted battery projects.",
+  "sources": [
+   {
+    "publisher": "Mercom",
+    "title": "FRV Sells 381.5 MW of Battery Energy Storage Projects in Italy",
+    "url": "https://www.mercomindia.com/frv-sells-381-5-mw-of-battery-energy-storage-projects-in-italy/",
+    "retrievedAt": "2026-12-09"
+   }
+  ]
+ },
+ {
+  "id": "news-af5ecea73c8caef4",
+  "slug": "adb-approves-us-175-5-million-for-80-mw-of-rooftop-solar-in-tripura-india-af5ece",
+  "isSample": false,
+  "date": "2026-12-08",
+  "type": "development finance",
+  "status": "completed",
+  "title": "ADB approves US$175.5 million for 80 MW of rooftop solar in Tripura, India",
+  "technologies": [
+   "solar",
+   "storage"
+  ],
+  "countries": [
+   "IN"
+  ],
+  "region": "Asia",
+  "buyers": [
+   {
+    "name": "Asian Development Bank",
+    "role": "lender"
+   }
+  ],
+  "sellers": [
+   {
+    "name": "Government of Tripura",
+    "role": "borrower"
+   }
+  ],
+  "target": "TREAT rooftop solar programme",
+  "value": {
+   "amount": 175500000,
+   "currency": "USD",
+   "usd": 175500000,
+   "disclosed": true
+  },
+  "capacityMW": 80,
+  "summary": "The Asian Development Bank approved a 175.5 million US dollar loan for Tripura's TREAT programme, supporting 80 MW of rooftop solar and help with households' upfront costs.",
+  "details": "The programme also funds community-owned solar in at least 25 villages, rooftop systems on public buildings and distributed batteries.",
+  "context": "Upfront cost remains a barrier to Indian rooftop solar even with central subsidies.",
+  "sources": [
+   {
+    "publisher": "Mercom",
+    "title": "ADB Approves $175.5 Million Loan for Tripura's Rooftop Solar Expansion",
+    "url": "https://www.mercomindia.com/adb-approves-175-5-million-loan-tripuras-rooftop-solar-expansion/",
+    "retrievedAt": "2026-12-09"
+   }
+  ]
+ },
+ {
+  "id": "news-41f0c9d97b62d894",
+  "slug": "adb-approves-us-250-million-for-bhutan-s-180-mw-bunakha-storage-hydropower-plant-41f0c9",
+  "isSample": false,
+  "date": "2026-12-07",
+  "type": "development finance",
+  "status": "completed",
+  "title": "ADB approves US$250 million for Bhutan's 180 MW Bunakha storage hydropower plant",
+  "technologies": [
+   "hydro"
+  ],
+  "countries": [
+   "BT"
+  ],
+  "region": "Asia",
+  "buyers": [
+   {
+    "name": "Asian Development Bank",
+    "role": "lender"
+   }
+  ],
+  "sellers": [
+   {
+    "name": "Government of Bhutan",
+    "role": "borrower"
+   }
+  ],
+  "target": "Bunakha hydropower project",
+  "value": {
+   "amount": 250000000,
+   "currency": "USD",
+   "usd": 250000000,
+   "disclosed": true
+  },
+  "capacityMW": 180,
+  "summary": "The Asian Development Bank approved a 250 million US dollar loan for Bunakha, Bhutan's first major storage hydropower plant, a 180 MW project in the Wangchhu basin.",
+  "details": "It should produce at least 746 GWh a year, 176 GWh of it in the dry season, and raise dry-season output at the downstream Chukha and Tala plants by about 513 GWh.",
+  "context": "Bhutan's run-of-river plants fall short in winter, so storage improves supply and exports.",
+  "sources": [
+   {
+    "publisher": "Energy Global",
+    "title": "ADB approves loan for Bhutan's first hydropower project",
+    "url": "https://www.energyglobal.com/other-renewables/07122026/adb-approves-loan-for-bhutans-first-hydropower-project/",
+    "retrievedAt": "2026-12-09"
+   }
+  ]
+ },
+ {
+  "id": "news-178f23bc91258519",
+  "slug": "pne-sells-the-10-mw-che-ry-wind-project-in-france-to-jp-energie-environnement-178f23",
+  "isSample": false,
+  "date": "2026-12-07",
+  "type": "M&A",
+  "status": "completed",
+  "title": "PNE sells the 10 MW Chéry wind project in France to JP Energie Environnement",
+  "technologies": [
+   "wind"
+  ],
+  "countries": [
+   "FR"
+  ],
+  "region": "Europe",
+  "buyers": [
+   {
+    "name": "JP Energie Environnement",
+    "role": "acquirer"
+   }
+  ],
+  "sellers": [
+   {
+    "name": "PNE",
+    "role": "seller"
+   }
+  ],
+  "target": "Chéry wind farm project",
+  "capacityMW": 10,
+  "summary": "PNE has completed the sale of the two-turbine, 10 MW Chéry wind project in Centre-Val de Loire to JP Energie Environnement after a selective tender.",
+  "details": "An amended permit raised expected output by 22% with taller turbines and larger rotors. The project won a contract in the tenth French onshore wind tender in November 2025.",
+  "context": "No appeals were lodged against the project, which is unusual for French onshore wind.",
+  "sources": [
+   {
+    "publisher": "Energy Global",
+    "title": "PNE sells Chéry wind farm project in France to JP Energie Environnement",
+    "url": "https://www.energyglobal.com/wind/07122026/pne-sells-chry-wind-farm-project-in-france-to-jp-energie-environnement/",
+    "retrievedAt": "2026-12-09"
+   }
+  ]
+ },
+ {
+  "id": "news-f8a2f22cae24b43f",
+  "slug": "zelestra-secures-us-754-million-from-hsbc-and-natixis-for-three-texas-solar-projects-contr-f8a2f2",
+  "isSample": false,
+  "date": "2026-12-07",
+  "type": "project finance",
+  "status": "completed",
+  "title": "Zelestra secures US$754 million from HSBC and Natixis for three Texas solar projects contracted to Meta",
+  "technologies": [
+   "solar"
+  ],
+  "countries": [
+   "US"
+  ],
+  "region": "North America",
+  "buyers": [
+   {
+    "name": "HSBC",
+    "role": "lender"
+   },
+   {
+    "name": "Natixis",
+    "role": "lender"
+   }
+  ],
+  "sellers": [
+   {
+    "name": "Zelestra",
+    "role": "borrower"
+   }
+  ],
+  "target": "Solex Ridge, Skull Creek and Hancock Springs",
+  "value": {
+   "amount": 754000000,
+   "currency": "USD",
+   "usd": 754000000,
+   "disclosed": true
+  },
+  "capacityMW": 489,
+  "summary": "Zelestra secured 754 million US dollars from HSBC and Natixis for the 126 MW Solex Ridge, 176 MW Skull Creek and 187 MW Hancock Springs solar projects in Texas.",
+  "details": "All three are under construction and backed by long-term PPAs with Meta, with full operation from summer 2027 to summer 2028. It is Zelestra's fifth major US project financing.",
+  "context": "Technology company PPAs are anchoring a large share of new US solar.",
+  "sources": [
+   {
+    "publisher": "Mercom",
+    "title": "Zelestra Secures $754 Million Financing for Three Texas Solar Projects",
+    "url": "https://www.mercomindia.com/zelestra-secures-754-million-financing-for-three-texas-solar-projects/",
+    "retrievedAt": "2026-12-09"
+   }
+  ]
+ },
+ {
+  "id": "news-84b8fd13503bee23",
+  "slug": "statkraft-signs-solar-ppas-and-a-battery-tolling-deal-with-r-power-for-500-mw-of-solar-and-84b8fd",
+  "isSample": false,
+  "date": "2026-12-07",
+  "type": "PPA",
+  "status": "completed",
+  "title": "Statkraft signs solar PPAs and a battery tolling deal with R.Power for 500 MW of solar and 250 MW of storage in Poland",
+  "technologies": [
+   "solar",
+   "storage"
+  ],
+  "countries": [
+   "PL"
+  ],
+  "region": "Europe",
+  "buyers": [
+   {
+    "name": "Statkraft",
+    "role": "offtaker"
+   }
+  ],
+  "sellers": [
+   {
+    "name": "R.Power",
+    "role": "seller"
+   }
+  ],
+  "target": "R.Power solar and battery portfolio",
+  "capacityMW": 500,
+  "summary": "Statkraft signed 8 and 11-year PPAs for 200 MW of operating R.Power solar plants and an 8-year PPA for a permitted 300 MWp project, plus a long-term tolling contract for a 1 GWh battery.",
+  "details": "The solar plants hold Polish contracts for difference, and Statkraft takes on the solar profile risk in settling them. The battery tolling runs to 2038.",
+  "context": "Tolling contracts give battery owners fixed income while traders take market risk. Translated from Spanish.",
+  "sources": [
+   {
+    "publisher": "El Periódico de la Energía",
+    "title": "Statkraft compra la energía de 500 MW solares y 250 MW de baterías de R.Power en Polonia (Statkraft buys the output of 500 MW of solar and 250 MW of batteries from R.Power in Poland)",
+    "url": "https://elperiodicodelaenergia.com/statkraft-compra-la-energia-de-500-mw-solares-y-250-mw-de-baterias-de-r-power-en-polonia/",
+    "retrievedAt": "2026-12-09"
+   }
+  ]
+ },
+ {
+  "id": "news-a93b48c6c31b1c60",
+  "slug": "ox2-secures-financing-for-1-100-mwh-of-batteries-at-its-rajama-enkyla-and-honkakangas-wind-a93b48",
+  "isSample": false,
+  "date": "2026-12-04",
+  "type": "project finance",
+  "status": "completed",
+  "title": "OX2 secures financing for 1,100 MWh of batteries at its Rajamäenkylä and Honkakangas wind farms in Finland",
+  "technologies": [
+   "storage"
+  ],
+  "countries": [
+   "FI"
+  ],
+  "region": "Europe",
+  "buyers": [
+   {
+    "name": "Santander",
+    "role": "lender"
+   },
+   {
+    "name": "KfW IPEX-Bank",
+    "role": "lender"
+   },
+   {
+    "name": "NatWest",
+    "role": "lender"
+   },
+   {
+    "name": "ING",
+    "role": "lender"
+   },
+   {
+    "name": "ABN AMRO",
+    "role": "lender"
+   },
+   {
+    "name": "ICBC",
+    "role": "lender"
+   },
+   {
+    "name": "SEK",
+    "role": "lender"
+   }
+  ],
+  "sellers": [
+   {
+    "name": "OX2",
+    "role": "borrower"
+   }
+  ],
+  "target": "Rajamäenkylä and Honkakangas battery storage",
+  "capacityMW": 275,
+  "advisors": [
+   {
+    "name": "Watson Farley & Williams",
+    "role": "lenders' counsel"
+   },
+   {
+    "name": "Herbert Smith Freehills Kramer",
+    "role": "borrower's counsel"
+   }
+  ],
+  "summary": "A bank group led by Santander, KfW IPEX-Bank and NatWest has financed OX2's 275 MW, 1,100 MWh of batteries co-located with its Rajamäenkylä and Honkakangas wind farms in Finland.",
+  "details": "Construction starts in early 2027, with operation in early 2029. It is Finland's largest industrial-scale battery investment and OX2's second in the country.",
+  "context": "Adding batteries to wind farms helps Finnish projects capture more value as wind output grows.",
+  "sources": [
+   {
+    "publisher": "Energy Global",
+    "title": "WFW advises lenders on Finland's largest industrial scale BESS project financing",
+    "url": "https://www.energyglobal.com/energy-storage/04122026/wfw-advises-lenders-on-finlands-largest-industrial-scale-bess-project-financing/",
+    "retrievedAt": "2026-12-09"
+   }
+  ]
+ },
+ {
+  "id": "news-6b93a6a661d371e4",
+  "slug": "oriano-clean-energy-reaches-financial-close-on-57-mwac-gujarat-solar-with-232-55-crore-fro-6b93a6",
+  "isSample": false,
+  "date": "2026-12-03",
+  "type": "project finance",
+  "status": "completed",
+  "title": "Oriano Clean Energy reaches financial close on 57 MWac Gujarat solar with ₹232.55 crore from Aseem Infrastructure Finance",
+  "technologies": [
+   "solar"
+  ],
+  "countries": [
+   "IN"
+  ],
+  "region": "Asia",
+  "buyers": [
+   {
+    "name": "Aseem Infrastructure Finance",
+    "role": "lender"
+   }
+  ],
+  "sellers": [
+   {
+    "name": "Oriano Clean Energy",
+    "role": "borrower"
+   }
+  ],
+  "target": "57 MWac GUVNL solar project",
+  "value": {
+   "amount": 2325500000,
+   "currency": "INR",
+   "disclosed": true
+  },
+  "capacityMW": 57,
+  "summary": "Oriano Clean Energy reached financial close on a 57 MWac solar project in Gujarat with a 232.55 crore rupee term loan from Aseem Infrastructure Finance.",
+  "details": "The loan goes to project company Comiter Renewable and will supply Gujarat Urja Vikas Nigam. It marks Oriano's move into owning power plants.",
+  "context": "Indian EPC contractors are increasingly becoming independent power producers.",
+  "sources": [
+   {
+    "publisher": "SolarQuarter",
+    "title": "Oriano Clean Energy Secures INR 232.55 Crore Financing For 57 MW GUVNL Solar Project In Gujarat",
+    "url": "https://solarquarter.com/2026/12/03/oriano-clean-energy-secures-inr-232-55-crore-financing-for-57-mw-guvnl-solar-project-in-gujarat/",
+    "retrievedAt": "2026-12-09"
+   }
+  ]
+ },
+ {
+  "id": "news-e3c71d4fa5848b34",
+  "slug": "a-p-moller-capital-launches-aften-energy-and-closes-financing-for-300-mw-solar-in-karnatak-e3c71d",
+  "isSample": false,
+  "date": "2026-12-03",
+  "type": "project finance",
+  "status": "completed",
+  "title": "A.P. Moller Capital launches Aften Energy and closes financing for 300 MW solar in Karnataka",
+  "technologies": [
+   "solar"
+  ],
+  "countries": [
+   "IN"
+  ],
+  "region": "Asia",
+  "buyers": [
+   {
+    "name": "A.P. Moller Capital",
+    "role": "investor"
+   }
+  ],
+  "sellers": [
+   {
+    "name": "Aften Energy",
+    "role": "borrower"
+   }
+  ],
+  "target": "300 MW Tumkur solar project",
+  "capacityMW": 300,
+  "summary": "A.P. Moller Capital has launched Aften Energy, an Indian renewables platform, and reached financial close on its first project, a 300 MW solar plant in Tumkur, Karnataka.",
+  "details": "The project is developed with Rays Power Infra. The platform, backed by A.P. Moller Capital's Emerging Markets Infrastructure Fund II, targets up to 5,000 MW in India.",
+  "context": "Global infrastructure funds keep launching Indian platforms to tap fast growth in utility-scale renewables.",
+  "sources": [
+   {
+    "publisher": "SolarQuarter",
+    "title": "A.P. Moller Capital Launches Aften Energy, Secures Financial Close For 300 MW Solar Project In Karnataka",
+    "url": "https://solarquarter.com/2026/12/03/a-p-moller-capital-launches-aften-energy-secures-financial-close-for-300-mw-solar-project-in-karnataka/",
+    "retrievedAt": "2026-12-09"
+   }
+  ]
+ },
+ {
+  "id": "news-e672af10bea41348",
+  "slug": "maxsolar-signs-a-seven-year-subsidy-free-hybrid-ppa-with-incommodities-for-69-mw-of-solar-e672af",
+  "isSample": false,
+  "date": "2026-12-03",
+  "type": "PPA",
+  "status": "completed",
+  "title": "MaxSolar signs a seven-year subsidy-free hybrid PPA with InCommodities for 69 MW of solar and a 60 MWh battery in Germany",
+  "technologies": [
+   "solar",
+   "storage"
+  ],
+  "countries": [
+   "DE"
+  ],
+  "region": "Europe",
+  "buyers": [
+   {
+    "name": "InCommodities Asset Management",
+    "role": "offtaker"
+   }
+  ],
+  "sellers": [
+   {
+    "name": "MaxSolar",
+    "role": "seller"
+   }
+  ],
+  "target": "Großenwiehe solar and battery project",
+  "capacityMW": 69,
+  "summary": "MaxSolar agreed a subsidy-free hybrid PPA with Danish trader InCommodities for its Großenwiehe project in Schleswig-Holstein, a 69 MW solar park with a 30 MW, 60 MWh battery.",
+  "details": "The seven-year contract starts in early 2028. MaxSolar says it has now contracted about 200 MWp of solar and 190 MWh of batteries in hybrid projects.",
+  "context": "Pairing batteries with solar lets German projects sell power without EEG support. Translated from German.",
+  "sources": [
+   {
+    "publisher": "Solarserver",
+    "title": "Hybrid-PPA für Solarpark und Speicher in Großenwiehe (Hybrid PPA for a solar park and storage in Großenwiehe)",
+    "url": "https://www.solarserver.de/2026/12/03/hybrid-ppa-fuer-solarpark-und-speicher-in-grossenwiehe/",
+    "retrievedAt": "2026-12-09"
+   }
+  ]
+ },
+ {
+  "id": "news-c2fe309d6971132c",
+  "slug": "neoenergia-wins-15-year-capacity-contracts-for-four-30-mw-batteries-in-brazil-s-first-stor-c2fe30",
+  "isSample": false,
+  "date": "2026-12-03",
+  "type": "PPA",
+  "status": "completed",
+  "title": "Neoenergia wins 15-year capacity contracts for four 30 MW batteries in Brazil's first storage auction",
+  "technologies": [
+   "storage"
+  ],
+  "countries": [
+   "BR"
+  ],
+  "region": "South America",
+  "buyers": [
+   {
+    "name": "Brazilian power system (capacity reserve)",
+    "role": "offtaker"
+   }
+  ],
+  "sellers": [
+   {
+    "name": "Neoenergia",
+    "role": "seller"
+   }
+  ],
+  "target": "Four battery projects in Piauí",
+  "capacityMW": 120,
+  "summary": "Neoenergia, Iberdrola's Brazilian arm, won four 30 MW battery projects in Piauí in the first battery auction, with fixed revenue of 109.2 million reais a year.",
+  "details": "The capacity reserve contracts run 15 years from August 2028. The batteries sit near Neoenergia's Oitis wind complex. Contract signing is subject to the usual conditions.",
+  "context": "The auction awarded about 2,170 MW across 69 projects. Translated from Spanish.",
+  "sources": [
+   {
+    "publisher": "El Periódico de la Energía",
+    "title": "Iberdrola se adjudica cuatro proyectos en la primera subasta de almacenamiento en baterías en Brasil (Iberdrola wins four projects in Brazil's first battery storage auction)",
+    "url": "https://elperiodicodelaenergia.com/iberdrola-se-adjudica-cuatro-proyectos-en-la-primera-subasta-de-almacenamiento-en-baterias-en-brasil/",
+    "retrievedAt": "2026-12-09"
+   }
+  ]
+ },
+ {
+  "id": "news-de34067a9ec8fb63",
+  "slug": "totalenergies-agrees-to-buy-enerparc-s-assets-2-gw-operating-and-5-gw-of-solar-in-developm-de3406",
+  "isSample": false,
+  "date": "2026-12-02",
+  "type": "M&A",
+  "status": "announced",
+  "title": "TotalEnergies agrees to buy Enerparc's assets, 2 GW operating and 5 GW of solar in development, in insolvency sale",
+  "technologies": [
+   "solar"
+  ],
+  "countries": [
+   "DE"
+  ],
+  "region": "Europe",
+  "buyers": [
+   {
+    "name": "TotalEnergies",
+    "role": "acquirer"
+   }
+  ],
+  "sellers": [
+   {
+    "name": "Enerparc",
+    "role": "seller"
+   }
+  ],
+  "target": "Enerparc solar portfolio",
+  "capacityMW": 2000,
+  "summary": "TotalEnergies signed an agreement to acquire the assets of Enerparc, Germany's leading solar company, through its insolvency process, giving it a 7 GW solar portfolio in Germany.",
+  "details": "The deal covers 2 GW of operating solar under the EEG support scheme and a 5 GW pipeline of mid and late-stage projects, plus Enerparc's power aggregation and trading business, which will join TotalEnergies' Quadra Energy.",
+  "context": "It follows TotalEnergies' purchases of Shell's European onshore renewables and the Steeple project in England.",
+  "sources": [
+   {
+    "publisher": "ESG Today",
+    "title": "TotalEnergies Acquires 7 GW Solar Portfolio from Enerparc",
+    "url": "https://www.esgtoday.com/totalenergies-acquires-7-gw-solar-portfolio-from-enerparc/",
+    "retrievedAt": "2026-12-09"
+   }
+  ]
+ },
+ {
+  "id": "news-328a31f7883d3532",
+  "slug": "shell-energy-signs-15-year-ppas-for-a-quarter-of-norfolk-vanguard-east-and-west-offshore-w-328a31",
+  "isSample": false,
+  "date": "2026-12-02",
+  "type": "PPA",
+  "status": "completed",
+  "title": "Shell Energy signs 15-year PPAs for a quarter of Norfolk Vanguard East and West offshore wind output",
+  "technologies": [
+   "wind"
+  ],
+  "countries": [
+   "GB"
+  ],
+  "region": "Europe",
+  "buyers": [
+   {
+    "name": "Shell Energy Europe",
+    "role": "offtaker"
+   }
+  ],
+  "sellers": [
+   {
+    "name": "RWE",
+    "role": "seller"
+   },
+   {
+    "name": "KKR",
+    "role": "seller"
+   }
+  ],
+  "target": "Norfolk Vanguard East and West",
+  "capacityMW": 690,
+  "summary": "Shell Energy Europe signed 15-year PPAs with the RWE and KKR joint venture to buy 25% of the output of Norfolk Vanguard East and West, about 690 MW, from first power in 2028.",
+  "details": "The two wind farms, 50 to 80 km off England's east coast, are under construction and will total 2.8 GW. Shell also takes the environmental benefits.",
+  "context": "Corporate and trader offtake is filling the gap alongside government contracts for difference.",
+  "sources": [
+   {
+    "publisher": "Energy Global",
+    "title": "Shell Energy secures long-term renewable PPAs with UK offshore wind farms",
+    "url": "https://www.energyglobal.com/wind/02122026/shell-energy-secures-long-term-renewable-ppas-with-uk-offshore-wind-farms/",
+    "retrievedAt": "2026-12-09"
+   }
+  ]
+ },
+ {
+  "id": "news-f86b44ec0daa948c",
+  "slug": "swedfund-lends-18-million-for-okko-group-s-190-mw-wind-farm-in-ukraine-f86b44",
+  "isSample": false,
+  "date": "2026-12-02",
+  "type": "development finance",
+  "status": "completed",
+  "title": "Swedfund lends €18 million for OKKO Group's 190 MW wind farm in Ukraine",
+  "technologies": [
+   "wind"
+  ],
+  "countries": [
+   "UA"
+  ],
+  "region": "Europe",
+  "buyers": [
+   {
+    "name": "Swedfund",
+    "role": "lender"
+   }
+  ],
+  "sellers": [
+   {
+    "name": "OKKO Group",
+    "role": "borrower"
+   }
+  ],
+  "target": "190 MW wind farm",
+  "value": {
+   "amount": 18000000,
+   "currency": "EUR",
+   "disclosed": true
+  },
+  "capacityMW": 190,
+  "summary": "Swedfund has provided an 18 million euro loan to build and run a 190 MW wind farm in north-western Ukraine developed by OKKO Group.",
+  "details": "Swedfund said the loan supports Ukraine's resilience as war damage to its energy system causes shortages.",
+  "context": "Development lenders are backing decentralised renewables in Ukraine, which are harder to target than large plants.",
+  "sources": [
+   {
+    "publisher": "Energy Global",
+    "title": "Swedfund invests €18 million in wind power in Ukraine",
+    "url": "https://www.energyglobal.com/wind/02122026/swedfund-invests-18-million-in-wind-power-in-ukraine/",
+    "retrievedAt": "2026-12-09"
+   }
+  ]
+ },
+ {
+  "id": "news-b8b3ae016918e652",
+  "slug": "erg-signs-five-year-ppa-with-d-trading-for-about-650-gwh-from-its-corni-wind-farm-in-roman-b8b3ae",
+  "isSample": false,
+  "date": "2026-12-02",
+  "type": "PPA",
+  "status": "completed",
+  "title": "ERG signs five-year PPA with D.TRADING for about 650 GWh from its Corni wind farm in Romania",
+  "technologies": [
+   "wind"
+  ],
+  "countries": [
+   "RO"
+  ],
+  "region": "Europe",
+  "buyers": [
+   {
+    "name": "D.TRADING",
+    "role": "offtaker"
+   }
+  ],
+  "sellers": [
+   {
+    "name": "ERG",
+    "role": "seller"
+   }
+  ],
+  "target": "Corni Eolian wind farm",
+  "summary": "ERG, through Corni Eolian, signed a five-year baseload PPA with D.TRADING, DTEK's trading arm, for 131 GWh a year from 1 January 2027.",
+  "details": "The volume is about 70% of the wind farm's expected output and more than 650 GWh over the term.",
+  "context": "Short and mid-term baseload PPAs with traders are growing in Romania's power market.",
+  "sources": [
+   {
+    "publisher": "Energy Global",
+    "title": "ERG and D.TRADING sign five-year PPA for over 650 GWh of renewable energy in Romania",
+    "url": "https://www.energyglobal.com/wind/02122026/erg-and-dtrading-sign-five-year-ppa-for-over-650-gwh-of-renewable-energy-in-romania/",
+    "retrievedAt": "2026-12-09"
+   }
+  ]
+ },
+ {
+  "id": "news-cc35046a561e00bc",
+  "slug": "sonnedix-buys-four-operating-solar-plants-totalling-37-mwp-in-southern-france-cc3504",
+  "isSample": false,
+  "date": "2026-12-02",
+  "type": "M&A",
+  "status": "completed",
+  "title": "Sonnedix buys four operating solar plants totalling 37 MWp in southern France",
+  "technologies": [
+   "solar"
+  ],
+  "countries": [
+   "FR"
+  ],
+  "region": "Europe",
+  "buyers": [
+   {
+    "name": "Sonnedix",
+    "role": "acquirer"
+   }
+  ],
+  "target": "French solar portfolio",
+  "capacityMW": 37,
+  "advisors": [
+   {
+    "name": "Watson Farley & Williams",
+    "role": "legal advisor"
+   }
+  ],
+  "summary": "Sonnedix has acquired four operating solar plants with 37 MWp in Nouvelle-Aquitaine, Provence-Alpes-Côte d'Azur and Occitanie.",
+  "details": "The deal takes Sonnedix's operating capacity in France above 430 MWp. Watson Farley & Williams advised. The seller and price were not disclosed.",
+  "context": "Consolidation of small operating solar plants continues in France.",
+  "sources": [
+   {
+    "publisher": "Energy Global",
+    "title": "WFW advises Sonnedix on acquisition of 37 MWp French PV portfolio",
+    "url": "https://www.energyglobal.com/solar/02122026/wfw-advises-sonnedix-on-acquisition-of-37-mwp-french-pv-portfolio/",
+    "retrievedAt": "2026-12-09"
+   }
+  ]
+ },
+ {
+  "id": "news-6075066b6cca9c9d",
+  "slug": "ib-vogt-agrees-to-sell-its-australian-business-a-4-gw-solar-hybrid-and-battery-pipeline-to-607506",
+  "isSample": false,
+  "date": "2026-12-01",
+  "type": "M&A",
+  "status": "announced",
+  "title": "ib vogt agrees to sell its Australian business, a 4 GW solar, hybrid and battery pipeline, to HSBC Asset Management",
+  "technologies": [
+   "solar",
+   "storage"
+  ],
+  "countries": [
+   "AU"
+  ],
+  "region": "Oceania",
+  "buyers": [
+   {
+    "name": "HSBC Asset Management",
+    "role": "acquirer"
+   }
+  ],
+  "sellers": [
+   {
+    "name": "ib vogt",
+    "role": "seller"
+   }
+  ],
+  "target": "ib vogt Australia",
+  "capacityMW": 4000,
+  "summary": "ib vogt signed an agreement to sell its Australian renewable energy business to HSBC Asset Management, transferring more than 4 GW of solar, hybrid and battery projects.",
+  "details": "The projects are in New South Wales, Victoria and Tasmania, with about 2 GW at an advanced stage. Closing is expected by mid-December 2026, subject to customary conditions.",
+  "context": "Australia's Capacity Investment Scheme tenders are drawing large investors into late-stage solar and storage.",
+  "sources": [
+   {
+    "publisher": "SolarQuarter",
+    "title": "ib vogt Sells 4 GW Australian Renewable Energy Portfolio To HSBC Asset Management",
+    "url": "https://solarquarter.com/2026/12/01/ib-vogt-sells-4-gw-australian-renewable-energy-portfolio-to-hsbc-asset-management/",
+    "retrievedAt": "2026-12-09"
+   }
+  ]
+ },
+ {
+  "id": "news-7d7ca20610ba62e2",
+  "slug": "blue-elephant-energy-buys-two-german-wind-farms-totalling-33-mw-from-abo-energy-7d7ca2",
+  "isSample": false,
+  "date": "2026-12-01",
+  "type": "M&A",
+  "status": "completed",
+  "title": "Blue Elephant Energy buys two German wind farms totalling 33 MW from ABO Energy",
+  "technologies": [
+   "wind"
+  ],
+  "countries": [
+   "DE"
+  ],
+  "region": "Europe",
+  "buyers": [
+   {
+    "name": "Blue Elephant Energy",
+    "role": "acquirer"
+   }
+  ],
+  "sellers": [
+   {
+    "name": "ABO Energy",
+    "role": "seller"
+   }
+  ],
+  "target": "Heimbach-Vlatten and Ortenberg wind farms",
+  "capacityMW": 33,
+  "summary": "Blue Elephant Energy has acquired two onshore wind farms under construction from ABO Energy, the 12 MW Heimbach-Vlatten and 21 MW Ortenberg projects.",
+  "details": "Both won the August 2024 onshore wind tender and get a 20-year EEG market premium. They are due online in the first quarter of 2027, and ABO is building them turnkey. The price was not disclosed.",
+  "context": "The deal lifts Blue Elephant's German onshore wind portfolio to 498 MW.",
+  "sources": [
+   {
+    "publisher": "Energy Global",
+    "title": "Blue Elephant Energy acquires two wind farms from ABO Energy",
+    "url": "https://www.energyglobal.com/wind/01122026/blue-elephant-energy-acquires-two-wind-farms-from-abo-energy/",
+    "retrievedAt": "2026-12-09"
+   }
+  ]
+ },
+ {
+  "id": "news-77a08705e50df4e7",
+  "slug": "foresight-solar-sells-35-mw-port-farm-in-wiltshire-for-34-million-77a087",
+  "isSample": false,
+  "date": "2026-12-01",
+  "type": "M&A",
+  "status": "completed",
+  "title": "Foresight Solar sells 35 MW Port Farm in Wiltshire for £34 million",
+  "technologies": [
+   "solar"
+  ],
+  "countries": [
+   "GB"
+  ],
+  "region": "Europe",
+  "sellers": [
+   {
+    "name": "Foresight Solar",
+    "role": "seller"
+   }
+  ],
+  "target": "Port Farm solar",
+  "value": {
+   "amount": 34000000,
+   "currency": "GBP",
+   "disclosed": true
+  },
+  "capacityMW": 35,
+  "summary": "Foresight Solar completed the sale of Port Farm, a 35 MW operating solar farm in Wiltshire, for 34 million pounds, about 0.98 million pounds per MW.",
+  "details": "The price was a 5.3% premium to the September 2026 valuation and gave a 2.1x return on invested capital. The buyer, chosen through a competitive process, was not named.",
+  "context": "Listed UK solar funds are selling mature assets to show their portfolio values and cut debt.",
+  "sources": [
+   {
+    "publisher": "Energy Global",
+    "title": "Foresight Solar completes £34 million sale of Port Farm",
+    "url": "https://www.energyglobal.com/solar/01122026/foresight-solar-completes-34-million-sale-of-port-farm/",
+    "retrievedAt": "2026-12-09"
+   }
+  ]
+ },
+ {
   "id": "news-65b0c0ba785fcfa7",
   "slug": "totalenergies-agrees-to-buy-450-mw-steeple-solar-and-storage-project-in-england-from-res-65b0c0",
   "isSample": false,
@@ -208,6 +1316,57 @@
     "title": "WFW advises Aukera Energy on Scottish solar PV and BESS project financing",
     "url": "https://www.energyglobal.com/solar/30112026/wfw-advises-aukera-energy-on-scottish-solar-pv-and-bess-project-financing/",
     "retrievedAt": "2026-12-01"
+   }
+  ]
+ },
+ {
+  "id": "news-34d322cc918fc198",
+  "slug": "ib-vogt-secures-php-12-8-billion-from-china-bank-and-rcbc-for-290-mwp-titan-v-solar-and-st-34d322",
+  "isSample": false,
+  "date": "2026-11-30",
+  "type": "project finance",
+  "status": "completed",
+  "title": "ib vogt secures PHP 12.8 billion from China Bank and RCBC for 290 MWp Titan V solar and storage in the Philippines",
+  "technologies": [
+   "solar",
+   "storage"
+  ],
+  "countries": [
+   "PH"
+  ],
+  "region": "Asia",
+  "buyers": [
+   {
+    "name": "China Banking Corporation",
+    "role": "lender"
+   },
+   {
+    "name": "Rizal Commercial Banking Corporation",
+    "role": "lender"
+   }
+  ],
+  "sellers": [
+   {
+    "name": "ib vogt",
+    "role": "borrower"
+   }
+  ],
+  "target": "Titan V solar and storage project",
+  "value": {
+   "amount": 12800000000,
+   "currency": "PHP",
+   "disclosed": true
+  },
+  "capacityMW": 290,
+  "summary": "ib vogt, through Apolaki Four, signed a PHP 12.8 billion, about 200 million US dollar, loan with China Banking Corporation and RCBC for its 290 MWp Titan V project in Surigao del Sur.",
+  "details": "The agreement was signed on 26 November 2026. Titan V is ib vogt's largest project in the Philippines and combines solar with battery storage.",
+  "context": "Philippine banks are increasingly financing utility-scale solar paired with storage.",
+  "sources": [
+   {
+    "publisher": "SolarQuarter",
+    "title": "ib vogt Secures PHP 12.8 Billion Financing For 290-MWp Solar And Storage Project In Philippines",
+    "url": "https://solarquarter.com/2026/11/30/ib-vogt-secures-php-12-8-billion-financing-for-290-mwp-solar-and-storage-project-in-philippines/",
+    "retrievedAt": "2026-12-09"
    }
   ]
  },
@@ -6186,6 +7345,12 @@
     "title": "DEWA Completes $2.70 Billion Refinancing Of 950 MW Noor Energy 1 Solar Project",
     "url": "https://solarquarter.com/2026/09/28/dewa-completes-2-70-billion-refinancing-of-950-mw-noor-energy-1-solar-project/",
     "retrievedAt": "2026-11-26"
+   },
+   {
+    "publisher": "SolarQuarter",
+    "title": "Noor Energy 1 Completes USD 2.7 Billion Refinancing Ahead Of Schedule For Dubai's 950 MW Solar Project",
+    "url": "https://solarquarter.com/2026/12/01/noor-energy-1-completes-usd-2-7-billion-refinancing-ahead-of-schedule-for-dubais-950-mw-solar-project/",
+    "retrievedAt": "2026-12-09"
    }
   ]
  },
@@ -10100,8 +11265,8 @@
   "isSample": false,
   "date": "2026-08-03",
   "type": "M&A",
-  "status": "announced",
-  "title": "TotalEnergies agrees to buy Shell's European onshore renewables business",
+  "status": "completed",
+  "title": "TotalEnergies completes purchase of Shell's European onshore renewables business",
   "technologies": [
    "solar",
    "wind",
@@ -10135,6 +11300,12 @@
     "title": "TotalEnergies acquires Shell's renewables business",
     "url": "https://www.energyglobal.com/solar/03082026/totalenergies-acquires-shells-renewables-business/",
     "retrievedAt": "2026-11-26"
+   },
+   {
+    "publisher": "Energy Global",
+    "title": "Shell completes sale of European onshore renewables portfolio to TotalEnergies",
+    "url": "https://www.energyglobal.com/solar/01122026/shell-completes-sale-of-european-onshore-renewables-portfolio-to-totalenergies/",
+    "retrievedAt": "2026-12-09"
    }
   ]
  },

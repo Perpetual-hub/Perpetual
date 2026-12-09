@@ -112,6 +112,21 @@
   ],
   "events": [
     {
+      "date": "2025-12-01",
+      "precision": "month",
+      "kind": "auction",
+      "effect": "positive",
+      "title": "Government prepares AlmaSADI, a national battery tender of about 500 to 600 MW",
+      "segments": [
+        "utility"
+      ],
+      "sources": [
+        "ee_ar_sadi"
+      ],
+      "status": "announced",
+      "detail": "After AlmaGBA awarded more than 700 MW in Buenos Aires, the tender would place batteries at critical nodes of the national grid to replace forced fossil generation."
+    },
+    {
       "date": "2025-10-08",
       "precision": "day",
       "kind": "other",
@@ -261,6 +276,17 @@
       "published": "2025-10-08",
       "language": "es",
       "originalTitle": "El gobierno de Argentina abre las puertas a nuevas licitaciones renovables y BESS, pero sin ser el offtaker"
+    },
+    {
+      "id": "ee_ar_sadi",
+      "title": "New tender ahead, Argentina prepares to contract more battery projects",
+      "publisher": "Energía Estratégica",
+      "url": "https://www.energiaestrategica.com/strategicenergy/es/notes/nueva-licitacion-en-puerta-argentina-se-prepara-para-contratar-mas-proyectos-de-baterias",
+      "accessed": "2026-12-01",
+      "kind": "secondary",
+      "published": "2025-12-02",
+      "language": "es",
+      "originalTitle": "Nueva licitación en puerta: Argentina se prepara para contratar más proyectos de baterías"
     }
   ],
   "gaps": "Contract terms, buyer payment record and grid connection times were not covered by the sources read."
