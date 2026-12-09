@@ -2,7 +2,7 @@
   "country": "QA",
   "status": "reviewed",
   "basis": "desk",
-  "lastReviewed": "2026-11-28",
+  "lastReviewed": "2026-12-09",
   "reviewer": "Perpetual",
   "summary": "Qatar's solar build-out is projected to raise renewables to about 26% of power capacity by 2035, with natural gas still central.",
   "segments": {
@@ -21,8 +21,12 @@
           "sources": []
         },
         "ownership": {
-          "rating": "not_rated",
-          "sources": []
+          "rating": "supportive",
+          "sources": [
+            "iq_qa_own"
+          ],
+          "confidence": "medium",
+          "reason": "Law 1 of 2019 allows fully foreign-owned companies, with protection against expropriation and the right to repatriate profits."
         },
         "build": {
           "rating": "not_rated",
@@ -60,8 +64,12 @@
           "sources": []
         },
         "ownership": {
-          "rating": "not_rated",
-          "sources": []
+          "rating": "supportive",
+          "sources": [
+            "iq_qa_own"
+          ],
+          "confidence": "medium",
+          "reason": "The same foreign investment law and profit repatriation rights apply."
         },
         "build": {
           "rating": "not_rated",
@@ -97,7 +105,24 @@
       "expected": "2035-12-31"
     }
   ],
-  "log": [],
+  "log": [
+    {
+      "date": "2026-12-09",
+      "segment": "utility",
+      "question": "Ownership & Capital Mobility",
+      "from": "Not Rated",
+      "to": "Supportive",
+      "reason": "Law 1 of 2019 allows fully foreign-owned companies, with protection against expropriation and the right to repatriate profits."
+    },
+    {
+      "date": "2026-12-09",
+      "segment": "ci",
+      "question": "Ownership & Capital Mobility",
+      "from": "Not Rated",
+      "to": "Supportive",
+      "reason": "The same foreign investment law and profit repatriation rights apply."
+    }
+  ],
   "sources": [
     {
       "id": "sq_qa_2035",
@@ -107,6 +132,14 @@
       "accessed": "2026-11-28",
       "kind": "secondary",
       "published": "2026-10-26"
+    },
+    {
+      "id": "iq_qa_own",
+      "title": "100% Foreign Ownership in Qatar",
+      "publisher": "Invest Qatar",
+      "url": "https://www.invest.qa/en/resources/laws-and-regulations/foreign-ownership",
+      "accessed": "2026-12-09",
+      "kind": "primary"
     }
   ],
   "gaps": "Procurement routes, ownership rules and contract terms were not covered by the sources reviewed."

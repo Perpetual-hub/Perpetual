@@ -2,7 +2,7 @@
   "country": "KE",
   "status": "reviewed",
   "basis": "desk",
-  "lastReviewed": "2026-11-28",
+  "lastReviewed": "2026-12-09",
   "reviewer": "Perpetual",
   "summary": "Kenya gets about 90% of its capacity from renewables, a third of it from independent power producers. A freeze on new PPAs was lifted with a move to competitive auctions, but the auction rules are still unclear. There are no foreign exchange controls.",
   "segments": {
@@ -60,12 +60,20 @@
     "ci": {
       "ratings": {
         "access": {
-          "rating": "not_rated",
-          "sources": []
+          "rating": "mixed",
+          "sources": [
+            "epra_ke_nm"
+          ],
+          "confidence": "medium",
+          "reason": "The 2024 Net Metering Regulations let commercial and industrial customers install up to 1 MW, capped at their peak demand, but the sources read show no off-site corporate supply route."
         },
         "terms": {
-          "rating": "not_rated",
-          "sources": []
+          "rating": "mixed",
+          "sources": [
+            "epra_ke_nm"
+          ],
+          "confidence": "medium",
+          "reason": "Each exported unit earns credit for half a unit, and unused credits are forfeited at the end of the utility's financial year."
         },
         "buyer": {
           "rating": "not_rated",
@@ -80,8 +88,12 @@
           "reason": "No exchange controls."
         },
         "build": {
-          "rating": "not_rated",
-          "sources": []
+          "rating": "supportive",
+          "sources": [
+            "epra_ke_nm"
+          ],
+          "confidence": "medium",
+          "reason": "The utility must decide on net metering applications within 60 days."
         },
         "stability": {
           "rating": "mixed",
@@ -177,7 +189,32 @@
       ]
     }
   ],
-  "log": [],
+  "log": [
+    {
+      "date": "2026-12-09",
+      "segment": "ci",
+      "question": "Market Access",
+      "from": "Not Rated",
+      "to": "Mixed",
+      "reason": "The 2024 Net Metering Regulations let commercial and industrial customers install up to 1 MW, capped at their peak demand, but the sources read show no off-site corporate supply route."
+    },
+    {
+      "date": "2026-12-09",
+      "segment": "ci",
+      "question": "Revenue Bankability",
+      "from": "Not Rated",
+      "to": "Mixed",
+      "reason": "Each exported unit earns credit for half a unit, and unused credits are forfeited at the end of the utility's financial year."
+    },
+    {
+      "date": "2026-12-09",
+      "segment": "ci",
+      "question": "Permitting & Grid Access",
+      "from": "Not Rated",
+      "to": "Supportive",
+      "reason": "The utility must decide on net metering applications within 60 days."
+    }
+  ],
   "sources": [
     {
       "id": "tgketr",
@@ -223,6 +260,15 @@
       "accessed": "2026-11-28",
       "kind": "secondary",
       "published": "2026-04-23"
+    },
+    {
+      "id": "epra_ke_nm",
+      "title": "The Energy (Net-Metering) Regulations, 2024, Legal Notice 104",
+      "publisher": "Energy and Petroleum Regulatory Authority, Kenya",
+      "url": "https://www.epra.go.ke/sites/default/files/2024-11/LN104_2024.%20Net%20Metering%20Regulations.pdf",
+      "accessed": "2026-12-09",
+      "kind": "primary",
+      "published": "2024-07-26"
     }
   ],
   "gaps": "KPLC's payment record, the auction timetable and commercial & industrial buying routes were not covered by the sources reviewed."

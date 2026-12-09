@@ -9,12 +9,20 @@
     "utility": {
       "ratings": {
         "access": {
-          "rating": "not_rated",
-          "sources": []
+          "rating": "supportive",
+          "sources": [
+            "ceb_lk_165"
+          ],
+          "confidence": "medium",
+          "reason": "The Ceylon Electricity Board procures new renewable capacity through international competitive bidding, such as its 165 MW ground-mounted solar tender in 2024."
         },
         "terms": {
-          "rating": "not_rated",
-          "sources": []
+          "rating": "supportive",
+          "sources": [
+            "ceb_lk_165"
+          ],
+          "confidence": "medium",
+          "reason": "Winning projects get 20-year build, own and operate PPAs with the Ceylon Electricity Board."
         },
         "buyer": {
           "rating": "not_rated",
@@ -29,8 +37,12 @@
           "reason": "Exchange controls on current transactions were lifted in 1994 and projects approved by the Board of Investment are generally exempt from capital controls."
         },
         "build": {
-          "rating": "not_rated",
-          "sources": []
+          "rating": "mixed",
+          "sources": [
+            "ceb_lk_165"
+          ],
+          "confidence": "low",
+          "reason": "Projects can only connect up to the capacity left at each listed grid substation."
         },
         "stability": {
           "rating": "not_rated",
@@ -119,6 +131,30 @@
       "from": "Not Rated",
       "to": "Supportive",
       "reason": "Exchange controls on current transactions were lifted in 1994 and projects approved by the Board of Investment are generally exempt from capital controls."
+    },
+    {
+      "date": "2026-12-09",
+      "segment": "utility",
+      "question": "Market Access",
+      "from": "Not Rated",
+      "to": "Supportive",
+      "reason": "The Ceylon Electricity Board procures new renewable capacity through international competitive bidding, such as its 165 MW ground-mounted solar tender in 2024."
+    },
+    {
+      "date": "2026-12-09",
+      "segment": "utility",
+      "question": "Revenue Bankability",
+      "from": "Not Rated",
+      "to": "Supportive",
+      "reason": "Winning projects get 20-year build, own and operate PPAs with the Ceylon Electricity Board."
+    },
+    {
+      "date": "2026-12-09",
+      "segment": "utility",
+      "question": "Permitting & Grid Access",
+      "from": "Not Rated",
+      "to": "Mixed",
+      "reason": "Projects can only connect up to the capacity left at each listed grid substation."
     }
   ],
   "sources": [
@@ -139,6 +175,15 @@
       "accessed": "2026-12-09",
       "kind": "secondary",
       "published": "2026-06-12"
+    },
+    {
+      "id": "ceb_lk_165",
+      "title": "Request for proposals for 165 MW AC ground-mounted solar PV plants, tender TR/REP&PM/ICB/2023/006/C",
+      "publisher": "Ceylon Electricity Board",
+      "url": "https://www.ceb.lk/front_img/tender_pdf/240202100201Paper_Advertisement_All_GSS_English_165MW_Solar.pdf",
+      "accessed": "2026-12-09",
+      "kind": "primary",
+      "published": "2024-02-02"
     }
   ],
   "gaps": "Utility procurement, ownership rules and the utility's payment record were not covered by the sources reviewed."

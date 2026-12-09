@@ -60,8 +60,12 @@
     "ci": {
       "ratings": {
         "access": {
-          "rating": "not_rated",
-          "sources": []
+          "rating": "supportive",
+          "sources": [
+            "creg_co_3553"
+          ],
+          "confidence": "medium",
+          "reason": "CREG Resolution 174 of 2021 lets users with up to 1 MW of their own generation supply themselves and deliver surplus to the grid, in urban or rural areas."
         },
         "terms": {
           "rating": "not_rated",
@@ -80,8 +84,12 @@
           "reason": "Repatriation requires registration through the formal exchange market."
         },
         "build": {
-          "rating": "not_rated",
-          "sources": []
+          "rating": "supportive",
+          "sources": [
+            "creg_co_3553"
+          ],
+          "confidence": "low",
+          "reason": "Self-generators can connect anywhere that follows the CREG procedure, using a bidirectional hourly meter."
         },
         "stability": {
           "rating": "mixed",
@@ -183,6 +191,22 @@
       "from": "Not Rated",
       "to": "Supportive",
       "reason": "The July 2026 clean energy auction awarded 995 MW of solar and about 100 MW of batteries on 15-year contracts."
+    },
+    {
+      "date": "2026-12-09",
+      "segment": "ci",
+      "question": "Market Access",
+      "from": "Not Rated",
+      "to": "Supportive",
+      "reason": "CREG Resolution 174 of 2021 lets users with up to 1 MW of their own generation supply themselves and deliver surplus to the grid, in urban or rural areas."
+    },
+    {
+      "date": "2026-12-09",
+      "segment": "ci",
+      "question": "Permitting & Grid Access",
+      "from": "Not Rated",
+      "to": "Supportive",
+      "reason": "Self-generators can connect anywhere that follows the CREG procedure, using a bidirectional hourly meter."
     }
   ],
   "sources": [
@@ -242,6 +266,15 @@
       "published": "2025-09-22",
       "language": "es",
       "originalTitle": "La CREG publicó un nuevo proyecto de resolución para la integración de proyectos BESS en Colombia"
+    },
+    {
+      "id": "creg_co_3553",
+      "title": "Concept 3553 of 2025 on distributed generation and small-scale self-generation",
+      "publisher": "CREG, Energy and Gas Regulatory Commission",
+      "url": "https://gestornormativo.creg.gov.co/gestor/entorno/docs/concepto_creg_0003553_2025.htm",
+      "accessed": "2026-12-09",
+      "kind": "primary",
+      "published": "2025-05-02"
     }
   ],
   "gaps": "Contract terms, buyer credit, connection times and corporate buying rules were not covered by the sources reviewed."

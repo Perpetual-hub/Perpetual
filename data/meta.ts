@@ -9,7 +9,7 @@ export const changelog: { version: string; date: string; changes: string[] }[] =
     version: "2026.12.3",
     date: "2026-12-09",
     changes: [
-      "105 Not Rated answers across 44 markets were filled from ICLG and Global Legal Insights country chapters, ACER's 2025 PPA country sheets, the OECD FDI Regulatory Restrictiveness Index and trade.gov guides. Not Yet Reviewed deal-type verdicts fell from 93 to 40.",
+      "122 Not Rated answers across 44 markets were filled from ICLG and Global Legal Insights country chapters, ACER's 2025 PPA country sheets, the OECD FDI Regulatory Restrictiveness Index, trade.gov guides, national regulations and law firm briefings. Not Yet Reviewed deal-type verdicts fell from 93 to 34.",
       "Every newly filled answer is logged in each country's rating change log with its reason and source.",
     ],
   },
