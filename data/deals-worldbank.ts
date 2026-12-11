@@ -1176,49 +1176,5 @@ export const worldBankDeals: Deal[] = [
         "retrievedAt": "2026-11-11"
       }
     ]
-  },
-  {
-    "id": "wb-P174034",
-    "slug": "niger-accelerating-electricity-access-project-haske-p174034",
-    "isSample": false,
-    "date": "2021-12-10",
-    "type": "development finance",
-    "status": "completed",
-    "title": "Niger Accelerating Electricity Access Project (Haské)",
-    "technologies": [
-      "solar",
-      "geothermal"
-    ],
-    "countries": [
-      "NE"
-    ],
-    "region": "Western and Central Africa",
-    "buyers": [
-      {
-        "name": "World Bank (IDA)",
-        "role": "lender"
-      }
-    ],
-    "sellers": [
-      {
-        "name": "Republic of Niger",
-        "role": "Borrower"
-      }
-    ],
-    "value": {
-      "amount": 317500000,
-      "currency": "USD",
-      "usd": 317500000,
-      "disclosed": true
-    },
-    "summary": "The World Bank approved US$318 million of financing for this project in Niger on 10 December 2021. Renewable energy (solar and geothermal) makes up 27% of the project's sector allocation. The borrower is Republic of Niger, and the implementing agency is Agence Nationale d'Energie Solaire (ANERSOL), Soci�t� Nigerienne d'Electricit� (NIGELEC), Agence Nig�rienne pour la Promotion de l'Electrification en milieu Rural (ANPER). World Bank project status: active.",
-    "sources": [
-      {
-        "publisher": "World Bank",
-        "title": "Projects & Operations: Niger Accelerating Electricity Access Project (Haské) (P174034)",
-        "url": "https://projects.worldbank.org/en/projects-operations/project-detail/P174034",
-        "retrievedAt": "2026-11-11"
-      }
-    ]
   }
 ];
