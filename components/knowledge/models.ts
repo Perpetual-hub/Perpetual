@@ -567,6 +567,199 @@ function hub(): Built {
   return { group };
 }
 
+
+/* ---------- places where power is used ---------- */
+
+/** A gable roof as a triangular prism, with an optional solar array on the south slope. */
+function house(x: number, z: number, rot = 0, panels = true, colour = "#f7f8fa") {
+  const g = new THREE.Group();
+  const wall = std(colour);
+  g.add(B(1.1, 0.6, 0.9, wall, 0, 0, 0));
+  g.add(B(0.18, 0.28, 0.02, m().glass, -0.25, 0.18, 0.46), B(0.18, 0.28, 0.02, m().glass, 0.25, 0.18, 0.46));
+  const s = new THREE.Shape();
+  s.moveTo(-0.52, 0);
+  s.lineTo(0, 0.42);
+  s.lineTo(0.52, 0);
+  s.lineTo(-0.52, 0);
+  const geo = new THREE.ExtrudeGeometry(s, { depth: 1.2, bevelEnabled: false });
+  geo.translate(0, 0, -0.6);
+  const roof = shadow(new THREE.Mesh(geo, std("#cfd6df")));
+  roof.rotation.y = Math.PI / 2;
+  roof.position.y = 0.6;
+  g.add(roof);
+  if (panels) {
+    const tex = m().cells.map!.clone();
+    tex.repeat.set(3, 1);
+    tex.needsUpdate = true;
+    const cell = std("#ffffff", { map: tex, roughness: 0.25, metalness: 0.3 });
+    const p = B(0.9, 0.025, 0.42, [m().steel, m().steel, cell, m().steel, m().steel, m().steel], 0, 0, 0);
+    p.rotation.x = 0.68;
+    p.position.set(0, 0.84, 0.26);
+    g.add(p);
+  }
+  // heat pump by the wall
+  g.add(B(0.22, 0.2, 0.12, m().fins, 0.62, 0, 0.2));
+  g.position.set(x, 0.15, z);
+  g.rotation.y = rot;
+  return g;
+}
+
+/** A small car. EVs carry a green stripe. */
+export function car(colour: string, ev = false, len = 0.86) {
+  const g = new THREE.Group();
+  const body = std(colour, { roughness: 0.45, metalness: 0.1 });
+  g.add(B(len, 0.2, 0.42, body, 0, 0.07, 0));
+  g.add(B(len * 0.55, 0.17, 0.38, [m().glass, m().glass, body, body, m().glass, m().glass], -len * 0.06, 0.27, 0));
+  if (ev) g.add(B(len * 0.7, 0.03, 0.43, m().green, 0, 0.17, 0));
+  const tyre = std("#3a4452");
+  for (const [a, b] of [
+    [1, 1],
+    [1, -1],
+    [-1, 1],
+    [-1, -1],
+  ])
+    g.add(C(0.08, 0.08, 0.06, tyre, a * len * 0.32, 0.0, b * 0.2, 10).rotateX(Math.PI / 2));
+  g.traverse((c) => {
+    if (c instanceof THREE.Mesh && c.geometry instanceof THREE.CylinderGeometry) c.position.y = 0.08;
+  });
+  return g;
+}
+
+export function bus() {
+  const g = new THREE.Group();
+  g.add(B(2.0, 0.5, 0.5, [m().white, m().white, m().white, m().white, m().windows, m().windows], 0, 0.08, 0));
+  g.add(B(2.01, 0.06, 0.51, m().cyan, 0, 0.18, 0));
+  const tyre = std("#3a4452");
+  for (const a of [-0.65, 0.65]) for (const b of [-0.24, 0.24]) g.add(C(0.09, 0.09, 0.06, tyre, a, 0, b, 10));
+  g.traverse((c) => {
+    if (c instanceof THREE.Mesh && c.geometry instanceof THREE.CylinderGeometry) {
+      c.rotation.x = Math.PI / 2;
+      c.position.y = 0.09;
+    }
+  });
+  return g;
+}
+
+function homes(): Built {
+  const group = new THREE.Group();
+  group.add(plate(9, 7, m().grass));
+  // a quiet street through the middle
+  group.add(B(9, 0.02, 0.9, m().road, 0, 0.15, 0.2));
+  const colours = ["#f7f8fa", "#f3efe8", "#eef3f8", "#f7f8fa"];
+  for (let i = 0; i < 4; i++) {
+    const x = -3.2 + i * 2.15;
+    group.add(house(x, -2.0, 0, i !== 2, colours[i]), house(x, 2.3, Math.PI, i !== 1, colours[(i + 2) % 4]));
+    // driveways with an EV on most of them
+    group.add(B(0.55, 0.02, 0.8, m().concreteDark, x + 0.75, 0.15, -0.9), B(0.55, 0.02, 0.8, m().concreteDark, x + 0.75, 0.15, 1.3));
+    if (i !== 3) {
+      const a = car(["#2f6fb3", "#e8edf3", "#c2463a"][i], true, 0.7);
+      a.rotation.y = Math.PI / 2;
+      a.position.set(x + 0.75, 0.17, -0.95);
+      group.add(a);
+    }
+    if (i % 2 === 0) group.add(B(0.07, 0.3, 0.07, m().green, x + 1.08, 0.15, 1.6));
+  }
+  // trees
+  const leaf = std("#8fd19e");
+  for (const [x, z] of [
+    [-4.1, 0.2],
+    [4.1, 0.2],
+    [0, -3.1],
+    [-2.1, 3.2],
+    [2.2, 3.2],
+  ])
+    group.add(C(0.04, 0.05, 0.4, std("#b49a7c"), x, 0.15, z, 6), shadow(new THREE.Mesh(new THREE.SphereGeometry(0.3, 12, 10), leaf)).translateX(x).translateY(0.75).translateZ(z));
+  return { group };
+}
+
+function evHub(): Built {
+  const group = new THREE.Group();
+  group.add(plate(9, 7, m().concrete));
+  const tex = m().cells.map!.clone();
+  tex.repeat.set(5, 1);
+  tex.needsUpdate = true;
+  const cell = std("#ffffff", { map: tex, roughness: 0.25, metalness: 0.3 });
+  const glow: THREE.Mesh[] = [];
+  const lit = new THREE.MeshBasicMaterial({ color: "#22c55e" });
+  // two charging canopies with solar roofs
+  for (let r = 0; r < 2; r++) {
+    const z = -1.9 + r * 2.4;
+    const roof = B(6.4, 0.05, 1.3, [m().steel, m().steel, cell, m().steel, m().steel, m().steel], -0.6, 1.1, z);
+    group.add(roof);
+    for (const x of [-3.6, -0.6, 2.4]) group.add(C(0.05, 0.05, 0.95, m().steel, x, 0.15, z, 8));
+    for (let c = 0; c < 6; c++) {
+      const x = -3.3 + c * 1.08;
+      group.add(B(0.16, 0.5, 0.14, m().white, x + 0.4, 0.15, z + 0.55));
+      const g = B(0.1, 0.18, 0.02, lit, x + 0.4, 0.38, z + 0.47);
+      g.castShadow = false;
+      glow.push(g);
+      group.add(g);
+      if (c !== 2 && !(r === 1 && c === 4)) {
+        const a = car(["#e8edf3", "#2f6fb3", "#1f2937", "#c2463a", "#e8edf3", "#5b7fa6"][c], true, 0.74);
+        a.rotation.y = Math.PI / 2;
+        a.position.set(x, 0.15, z - 0.05);
+        group.add(a);
+      }
+    }
+  }
+  // grid connection, a battery and a small café
+  group.add(B(0.9, 0.6, 0.6, m().fins, 3.6, 0.15, -2.2), B(1.0, 0.45, 0.45, m().ribs, 3.6, 0.15, -1.0), B(1.01, 0.04, 0.46, m().green, 3.6, 0.6, -1.0));
+  group.add(building(1.6, 0.7, 1.2, 3.4, 0.15, 2.3));
+  return {
+    group,
+    tick: (t) => glow.forEach((g, i) => g.scale.set(1, 0.55 + 0.45 * Math.abs(Math.sin(t * 2 + i * 0.7)), 1)),
+  };
+}
+
+function city(): Built {
+  const group = new THREE.Group();
+  group.add(plate(9, 7, m().concrete));
+  const towers: [number, number, number, number, number][] = [
+    [-3.2, -2.0, 1.6, 4.6, 1.5],
+    [-1.2, -2.3, 1.4, 6.4, 1.3],
+    [1.0, -2.1, 1.8, 3.6, 1.6],
+    [3.2, -2.0, 1.5, 5.2, 1.5],
+    [-2.8, 1.0, 2.0, 2.6, 1.6],
+    [0.2, 0.9, 1.6, 3.2, 1.4],
+    [2.9, 1.2, 1.8, 2.2, 1.8],
+  ];
+  towers.forEach(([x, z, w, h, d]) => group.add(building(w, h, d, x, 0.15, z), B(w * 0.6, 0.18, d * 0.5, m().fins, x, 0.15 + h, z)));
+  // a glass tower and a plaza
+  group.add(B(1.1, 7.4, 1.1, m().glass, -0.1, 0.15, 2.6));
+  group.add(B(3.2, 0.03, 1.0, m().concreteDark, 2.2, 0.15, 2.9));
+  return { group };
+}
+
+function industry(): Built {
+  const group = new THREE.Group();
+  group.add(plate(9, 7, m().concrete));
+  // factory hall with a saw-tooth roof
+  group.add(B(4.6, 1.2, 2.6, m().ribs, -1.9, 0.15, -1.6));
+  for (let i = 0; i < 5; i++) {
+    const s = new THREE.Shape();
+    s.moveTo(0, 0);
+    s.lineTo(0, 0.45);
+    s.lineTo(0.9, 0);
+    s.lineTo(0, 0);
+    const geo = new THREE.ExtrudeGeometry(s, { depth: 2.6, bevelEnabled: false });
+    geo.translate(0, 0, -1.3);
+    const t = shadow(new THREE.Mesh(geo, m().white));
+    t.position.set(-4.2 + i * 0.92, 1.35, -1.6);
+    group.add(t, B(0.02, 0.4, 2.5, m().glass, -4.2 + i * 0.92 + 0.02, 1.36, -1.6));
+  }
+  // data centre with rooftop cooling
+  group.add(B(3.4, 0.9, 2.2, m().fins, 2.4, 0.15, 1.5), B(3.42, 0.05, 2.22, m().cyan, 2.4, 1.05, 1.5));
+  for (let i = 0; i < 4; i++) for (let k = 0; k < 2; k++) group.add(C(0.22, 0.22, 0.12, m().darkSteel, 1.3 + i * 0.72, 1.1, 1.0 + k * 1.0));
+  // heat pump plant, loading bay and a truck
+  group.add(B(1.2, 0.6, 0.8, m().fins, 2.6, 0.15, -2.2), C(0.12, 0.12, 1.6, m().white, 3.6, 0.15, -2.6));
+  group.add(B(2.4, 0.02, 1.4, m().concreteDark, -2.2, 0.15, 1.6));
+  const truck = new THREE.Group();
+  truck.add(B(1.2, 0.45, 0.42, m().white, 0, 0.17, 0), B(0.38, 0.38, 0.42, m().yellow, 0.82, 0.17, 0), B(0.3, 0.03, 0.43, m().green, -0.2, 0.5, 0));
+  truck.position.set(-2.4, 0, 1.6);
+  group.add(truck);
+  return { group };
+}
+
 export const BUILD: Record<SiteId, () => Built> = {
   hub,
   solar,
@@ -579,4 +772,8 @@ export const BUILD: Record<SiteId, () => Built> = {
   bioenergy: bio,
   marine: tidal,
   rooftop,
+  homes,
+  ev: evHub,
+  city,
+  industry,
 };

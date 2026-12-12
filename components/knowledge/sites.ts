@@ -1,5 +1,5 @@
 // The installations shown in the Knowledge world, their place on the plan and what they are.
-export type SiteId = "hub" | "solar" | "wind" | "offshore" | "hydro" | "geothermal" | "storage" | "hydrogen" | "bioenergy" | "marine" | "rooftop";
+export type SiteId = "hub" | "solar" | "wind" | "offshore" | "hydro" | "geothermal" | "storage" | "hydrogen" | "bioenergy" | "marine" | "rooftop" | "homes" | "ev" | "city" | "industry";
 
 export type Site = {
   id: SiteId;
@@ -15,6 +15,8 @@ export type Site = {
   sector?: string;
   /** model scale, so every installation has a similar footprint */
   scale?: number;
+  /** where power is used rather than made, so the pulses flow out to it */
+  demand?: boolean;
 };
 
 const BASE: Site[] = [
@@ -29,6 +31,10 @@ const BASE: Site[] = [
   { id: "hydrogen", name: "Green Hydrogen", blurb: "Electrolysers use renewable power to split water, making hydrogen for industry and transport.", color: "#06b6d4", pos: [-7.5, 14], size: [9, 7], lane: 0.6, labelY: 2.4, sector: "hydrogen" },
   { id: "bioenergy", name: "Bioenergy", blurb: "Biomass plants burn wood chips and crop waste to raise steam that drives a turbine.", color: "#84cc16", pos: [7.5, 14], size: [9, 7], lane: 0.6, labelY: 4.6, sector: "bioenergy" },
   { id: "marine", name: "Tidal and Marine", blurb: "A barrage across an estuary lets the rising and falling tide flow through turbines, a highly predictable source of power.", color: "#3b82f6", pos: [23, 14], size: [8.5, 7], lane: 1.6, labelY: 2.0, sector: "marine" },
+  { id: "homes", name: "Homes", blurb: "Homes with rooftop panels, heat pumps and electric cars both draw power from the grid and send surplus back.", color: "#f43f5e", pos: [-23, 28], size: [9, 7], lane: 2.4, labelY: 1.6, demand: true },
+  { id: "ev", name: "EV Charging", blurb: "Charging hubs fill electric vehicles, ideally when power is plentiful and cheap.", color: "#8b5cf6", pos: [-7.5, 28], size: [9, 7], lane: 1.2, labelY: 1.6, demand: true },
+  { id: "city", name: "City Centre", blurb: "Offices, shops and transport that run on electricity around the clock.", color: "#64748b", pos: [7.5, 28], size: [9, 7], lane: 1.2, labelY: 7.8, demand: true },
+  { id: "industry", name: "Industry and Data Centres", blurb: "Factories switching from fossil fuels to electric heat and data centres that draw power day and night.", color: "#eab308", pos: [23, 28], size: [9, 7], lane: 2.4, labelY: 2.2, demand: true },
 ];
 
 /** Every installation is scaled to the same width on the plan, about 10.5 units. */

@@ -15,12 +15,10 @@ export default function KnowledgePage() {
         photo={SECTION_PHOTOS.knowledge}
         eyebrow="Knowledge"
         title="How Renewable Energy Works"
-        lede="Explore how each renewable technology makes or stores power and how the grid brings it together. Select any installation to learn more."
+        lede="Scroll to follow clean power from where it is made, through the grid, to the homes, vehicles and industry that use it."
       />
       <section aria-label="The energy system" className="bg-white">
-        <div className="container-page overflow-x-clip pt-6 pb-12 md:pb-16">
-          <KnowledgeWorld />
-        </div>
+        <KnowledgeWorld />
       </section>
     </>
   );
