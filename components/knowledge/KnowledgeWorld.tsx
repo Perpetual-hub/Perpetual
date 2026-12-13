@@ -170,6 +170,7 @@ export function KnowledgeWorld() {
                       {p}
                     </p>
                   ))}
+                  {s.hint && <p className="mt-3 text-[13px] text-muted">{s.hint}</p>}
                   {sites.length > 0 && (
                     <div className="mt-4 flex flex-wrap gap-2">
                       {sites.map((x) => (

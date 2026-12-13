@@ -5,6 +5,8 @@ export type Step = {
   chapter: string;
   title?: string;
   text: string[];
+  /** a quiet line under the text, such as how to use the page */
+  hint?: string;
   /** installations in focus, or every one */
   focus: SiteId[] | "all";
   /** bring the traffic into focus too */
@@ -17,8 +19,8 @@ export const STEPS: Step[] = [
     title: "Follow the Power",
     text: [
       "Clean electricity is made in many places, carried by the grid and used in homes, vehicles and industry.",
-      "Scroll to follow it through the system.",
     ],
+    hint: "Scroll to follow it through the system",
     focus: "all",
     traffic: true,
   },
