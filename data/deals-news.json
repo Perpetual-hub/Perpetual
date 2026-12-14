@@ -1,5 +1,299 @@
 [
  {
+  "id": "news-dbcde270f60d968c",
+  "slug": "equitix-closes-uk-electricity-storage-fund-at-506-million-dbcde2",
+  "isSample": false,
+  "date": "2026-12-14",
+  "type": "fund close",
+  "status": "completed",
+  "title": "Equitix closes UK Electricity Storage Fund at £506 million",
+  "technologies": [
+   "storage"
+  ],
+  "countries": [
+   "GB"
+  ],
+  "region": "Europe",
+  "buyers": [
+   {
+    "name": "Equitix",
+    "role": "fund manager"
+   },
+   {
+    "name": "National Wealth Fund",
+    "role": "partner"
+   }
+  ],
+  "target": "Equitix UK Electricity Storage Fund",
+  "value": {
+   "amount": 506000000,
+   "currency": "GBP",
+   "disclosed": true
+  },
+  "summary": "Equitix has held the final close of its UK Electricity Storage Fund at 506 million pounds, about 651 million US dollars.",
+  "details": "The fund was launched in 2023 with the National Wealth Fund. Its commitments let Equitix lead a consortium with Aware Super and the National Wealth Fund that committed 500 million pounds to the battery platform Eelpower Energy.",
+  "context": "The fund aims to bring long-term private capital into UK storage as wind and solar grow.",
+  "sources": [
+   {
+    "publisher": "ESG Today",
+    "title": "Equitix Raises Over $650 Million for Electricity Storage Fund",
+    "url": "https://www.esgtoday.com/equitix-raises-over-650-million-for-electricity-storage-fund/",
+    "retrievedAt": "2026-12-14"
+   }
+  ]
+ },
+ {
+  "id": "news-b929231fabc75c7a",
+  "slug": "totalenergies-raises-its-stake-in-brazil-s-casa-dos-ventos-from-34-to-49-b92923",
+  "isSample": false,
+  "date": "2026-12-14",
+  "type": "M&A",
+  "status": "completed",
+  "title": "TotalEnergies raises its stake in Brazil's Casa dos Ventos from 34% to 49%",
+  "technologies": [
+   "wind",
+   "solar"
+  ],
+  "countries": [
+   "BR"
+  ],
+  "region": "South America",
+  "buyers": [
+   {
+    "name": "TotalEnergies",
+    "role": "buyer"
+   }
+  ],
+  "sellers": [
+   {
+    "name": "Casa dos Ventos",
+    "role": "company"
+   }
+  ],
+  "target": "Casa dos Ventos",
+  "stakePct": 15,
+  "summary": "TotalEnergies has raised its holding in Brazilian renewables developer Casa dos Ventos to 49% by exercising an option over a further 15%.",
+  "details": "The deal brings in about 300 MW of operating Brazilian assets that TotalEnergies inherited from Total Eren. Casa dos Ventos operates or is building about 7.5 GW and targets 12 GW by 2030.",
+  "context": "TotalEnergies first bought 34% in 2022. Chief executive Patrick Pouyanné announced the option in September, when CNN Brasil reported the price was still being negotiated.",
+  "sources": [
+   {
+    "publisher": "GuruFocus",
+    "title": "TotalEnergies (TTE) Lifts Casa dos Ventos Stake to 49%, Sells Congo Fields",
+    "url": "https://www.gurufocus.com/news/9254422/totalenergies-tte-lifts-casa-dos-ventos-stake-to-49-sells-congo-fields",
+    "retrievedAt": "2026-12-14"
+   }
+  ]
+ },
+ {
+  "id": "news-256bd58b9e300779",
+  "slug": "scatec-reaches-financial-close-on-123-mw-haru-battery-in-south-africa-256bd5",
+  "isSample": false,
+  "date": "2026-12-14",
+  "type": "project finance",
+  "status": "completed",
+  "title": "Scatec reaches financial close on 123 MW Haru battery in South Africa",
+  "technologies": [
+   "storage"
+  ],
+  "countries": [
+   "ZA"
+  ],
+  "region": "Africa",
+  "buyers": [
+   {
+    "name": "Standard Bank",
+    "role": "lender"
+   }
+  ],
+  "sellers": [
+   {
+    "name": "Scatec",
+    "role": "sponsor"
+   },
+   {
+    "name": "Kukhula Infrastructure",
+    "role": "co-investor"
+   },
+   {
+    "name": "Stanlib Infrastructure",
+    "role": "co-investor"
+   }
+  ],
+  "target": "Haru battery storage project",
+  "value": {
+   "amount": 121000000,
+   "currency": "USD",
+   "usd": 121000000,
+   "disclosed": true
+  },
+  "capacityMW": 123,
+  "summary": "Scatec has reached financial close and started building Haru, a battery project in South Africa with an estimated capex of 121 million US dollars.",
+  "details": "Standard Bank provides non-recourse debt for 90% of the cost. Scatec holds 50.01%, Kukhula Infrastructure with Stanlib Infrastructure 44.99% and a community trust 5%. Operation is expected in the second half of 2028.",
+  "context": "Haru won a 15-year capacity agreement with the National Transmission Company of South Africa in the third round of the battery storage procurement programme.",
+  "sources": [
+   {
+    "publisher": "Renewable Energy Magazine",
+    "title": "Scatec has reached financial close and starts construction of battery storage project in South Africa",
+    "url": "https://www.renewableenergymagazine.com/storage/scatec-has-reached-financial-close-and-starts-20261214",
+    "retrievedAt": "2026-12-14"
+   }
+  ]
+ },
+ {
+  "id": "news-90da4a9e6acc8dd5",
+  "slug": "linea-energy-closes-us-350-million-corporate-credit-facility-with-six-banks-90da4a",
+  "isSample": false,
+  "date": "2026-12-11",
+  "type": "refinancing",
+  "status": "completed",
+  "title": "Linea Energy closes US$350 million corporate credit facility with six banks",
+  "technologies": [
+   "solar",
+   "wind",
+   "storage"
+  ],
+  "countries": [
+   "US"
+  ],
+  "region": "North America",
+  "buyers": [
+   {
+    "name": "Truist Securities",
+    "role": "coordinating lead arranger"
+   },
+   {
+    "name": "ICBC Standard Bank",
+    "role": "coordinating lead arranger"
+   },
+   {
+    "name": "Nomura",
+    "role": "coordinating lead arranger"
+   },
+   {
+    "name": "Santander",
+    "role": "joint lead arranger"
+   },
+   {
+    "name": "Bank Hapoalim",
+    "role": "joint lead arranger"
+   },
+   {
+    "name": "Texas Capital",
+    "role": "joint lead arranger"
+   }
+  ],
+  "sellers": [
+   {
+    "name": "Linea Energy",
+    "role": "borrower"
+   }
+  ],
+  "target": "Linea Energy corporate credit facility",
+  "value": {
+   "amount": 350000000,
+   "currency": "USD",
+   "usd": 350000000,
+   "disclosed": true
+  },
+  "summary": "Linea Energy, a US developer and power producer backed by EnCap Investments, has closed a 350 million US dollar corporate credit facility with a syndicate of six banks.",
+  "details": "The facility has 325 million dollars of letter of credit capacity and 25 million dollars of cash capacity. It replaces Linea's previous 145 million dollar facility.",
+  "context": "Linea says the credit will help it advance interconnection and offtake across a 7 GW pipeline of solar, wind and storage in 11 states.",
+  "sources": [
+   {
+    "publisher": "PR Newswire",
+    "title": "Linea Energy Closes $350 Million Corporate Credit Facility to Support Growth of its Renewables Platform",
+    "url": "https://www.prnewswire.com/news-releases/linea-energy-closes-350-million-corporate-credit-facility-to-support-growth-of-its-renewables-platform-302964951.html",
+    "retrievedAt": "2026-12-14"
+   }
+  ]
+ },
+ {
+  "id": "news-08a13d37501c8c2d",
+  "slug": "cip-raises-2-5-billion-for-ci-green-credit-fund-ii-08a13d",
+  "isSample": false,
+  "date": "2026-12-10",
+  "type": "fund close",
+  "status": "announced",
+  "title": "CIP raises €2.5 billion for CI Green Credit Fund II",
+  "technologies": [
+   "solar",
+   "wind",
+   "storage"
+  ],
+  "countries": [],
+  "region": "Global",
+  "buyers": [
+   {
+    "name": "Copenhagen Infrastructure Partners",
+    "role": "fund manager"
+   }
+  ],
+  "target": "CI Green Credit Fund II",
+  "value": {
+   "amount": 2500000000,
+   "currency": "EUR",
+   "disclosed": true
+  },
+  "summary": "Copenhagen Infrastructure Partners has raised 2.5 billion euros for CI Green Credit Fund II, above its 2 billion euro target, with a final close expected in the first half of 2027.",
+  "details": "The fund lends mainly senior secured debt to renewable projects and energy transition companies in OECD markets, especially Europe, North America and parts of Asia Pacific. It has committed 540 million euros across five investments so far.",
+  "context": "CIP's credit platform has raised about 3.9 billion euros since it started in 2022.",
+  "sources": [
+   {
+    "publisher": "ESG Today",
+    "title": "Copenhagen Infrastructure Partners Raises €2.5 Billion for Energy Transition Credit Fund",
+    "url": "https://www.esgtoday.com/copenhagen-infrastructure-partners-raises-e2-5-billion-for-energy-transition-credit-fund/",
+    "retrievedAt": "2026-12-14"
+   }
+  ]
+ },
+ {
+  "id": "news-2b7301026371dbe5",
+  "slug": "fp-lux-european-battery-storage-fund-buys-103-mw-do-rpen-battery-project-from-trianel-2b7301",
+  "isSample": false,
+  "date": "2026-12-10",
+  "type": "M&A",
+  "status": "completed",
+  "title": "FP Lux European Battery Storage fund buys 103 MW Dörpen battery project from Trianel",
+  "technologies": [
+   "storage"
+  ],
+  "countries": [
+   "DE"
+  ],
+  "region": "Europe",
+  "buyers": [
+   {
+    "name": "FP Lux European Battery Storage Fund",
+    "role": "buyer"
+   }
+  ],
+  "sellers": [
+   {
+    "name": "Trianel",
+    "role": "seller"
+   }
+  ],
+  "target": "Dörpen battery storage project",
+  "capacityMW": 103,
+  "advisors": [
+   {
+    "name": "re:cap global investors",
+    "role": "investment adviser to the buyer"
+   }
+  ],
+  "summary": "The FP Lux European Battery Storage fund has bought a ready-to-build 103 MW, 309 MWh battery project in Dörpen, Emsland, from the municipal utility cooperation Trianel.",
+  "details": "Trianel secured the land, grid connection and building permit. Construction is due to start in 2027 with operation in 2028. The price was not disclosed.",
+  "context": "Trianel stays involved and will market the battery and optimise its operation in a wind-heavy region. Read in German.",
+  "sources": [
+   {
+    "publisher": "Solarserver",
+    "title": "FP-Lux-Fonds übernimmt 103-MW-Batteriespeicherprojekt von Trianel",
+    "url": "https://www.solarserver.de/2026/12/10/fonds-kauft-batteriespeicherprojekt-von-trianel/",
+    "retrievedAt": "2026-12-14"
+   }
+  ]
+ },
+ {
   "id": "news-941b42749bcd0119",
   "slug": "anzana-electric-mandates-absa-to-arrange-up-to-us-80-million-for-the-27-mw-chimpili-hydro-941b42",
   "isSample": false,
@@ -126,6 +420,95 @@
     "title": "Qualitas Energy acquires 225 MW onshore wind portfolio in Germany from ENERTRAG",
     "url": "https://www.energyglobal.com/wind/09122026/qualitas-energy-acquires-225-mw-onshore-wind-portfolio-in-germany-from-enertrag/",
     "retrievedAt": "2026-12-09"
+   }
+  ]
+ },
+ {
+  "id": "news-910bdb27a2cda50a",
+  "slug": "waters-signs-15-year-virtual-ppa-with-x-elio-for-jackson-ranch-solar-and-storage-in-texas-910bdb",
+  "isSample": false,
+  "date": "2026-12-09",
+  "type": "PPA",
+  "status": "completed",
+  "title": "Waters signs 15-year virtual PPA with X-Elio for Jackson Ranch solar and storage in Texas",
+  "technologies": [
+   "solar",
+   "storage"
+  ],
+  "countries": [
+   "US"
+  ],
+  "region": "North America",
+  "buyers": [
+   {
+    "name": "Waters Corporation",
+    "role": "offtaker"
+   }
+  ],
+  "sellers": [
+   {
+    "name": "X-Elio",
+    "role": "developer"
+   }
+  ],
+  "target": "Jackson Ranch solar and battery project",
+  "capacityMW": 180,
+  "summary": "X-Elio has signed a 15-year virtual power purchase agreement with Waters Corporation tied to Jackson Ranch, a solar and battery project in Limestone County, Texas.",
+  "details": "Jackson Ranch is under construction with 180 MWdc of solar and a 100 MW, 200 MWh battery, for operation at the end of 2027. The deal was arranged through SR Inc's Buyers Consortium.",
+  "context": "It is the second virtual PPA for Waters, taking its contracted renewable supply above 67,000 MWh a year, about 80% of its US power use. Read in Spanish.",
+  "sources": [
+   {
+    "publisher": "El Periódico de la Energía",
+    "title": "X-Elio firma un 'PPA' virtual para un proyecto solar con baterías en Estados Unidos",
+    "url": "https://elperiodicodelaenergia.com/x-elio-firma-un-ppa-virtual-para-un-proyecto-solar-con-baterias-en-estados-unidos/",
+    "retrievedAt": "2026-12-14"
+   }
+  ]
+ },
+ {
+  "id": "news-7dbcf908df8afccb",
+  "slug": "island-green-power-reaches-financial-close-on-476-million-for-593-mwp-west-burton-solar-7dbcf9",
+  "isSample": false,
+  "date": "2026-12-09",
+  "type": "project finance",
+  "status": "completed",
+  "title": "Island Green Power reaches financial close on £476 million for 593 MWp West Burton solar",
+  "technologies": [
+   "solar",
+   "storage"
+  ],
+  "countries": [
+   "GB"
+  ],
+  "region": "Europe",
+  "sellers": [
+   {
+    "name": "Island Green Power",
+    "role": "sponsor"
+   }
+  ],
+  "target": "West Burton solar project",
+  "value": {
+   "amount": 476000000,
+   "currency": "GBP",
+   "disclosed": true
+  },
+  "capacityMW": 593,
+  "advisors": [
+   {
+    "name": "DNV",
+    "role": "lenders' technical adviser"
+   }
+  ],
+  "summary": "Island Green Power has reached financial close on its 593 MWp West Burton solar project in Lincolnshire with total facilities of 476 million pounds.",
+  "details": "Construction is planned to start in early 2027, with full output in mid 2029. The scheme won three Contracts for Difference in the seventh allocation round, covering its whole connection capacity.",
+  "context": "West Burton will be the UK's largest operating solar farm and is Island Green Power's first project as an independent power producer.",
+  "sources": [
+   {
+    "publisher": "DNV",
+    "title": "DNV supports financial close of West Burton solar project in UK",
+    "url": "https://www.dnv.com/news/2026/dnv-supports-financial-close-of-west-burton-solar-project-in-uk/",
+    "retrievedAt": "2026-12-14"
    }
   ]
  },
@@ -527,6 +910,56 @@
   ]
  },
  {
+  "id": "news-7c1b9c1bb8d23257",
+  "slug": "cleargen-commits-us-200-million-to-wunder-for-commercial-solar-7c1b9c",
+  "isSample": false,
+  "date": "2026-12-07",
+  "type": "equity raise",
+  "status": "announced",
+  "title": "ClearGen commits US$200 million to Wunder for commercial solar",
+  "technologies": [
+   "solar"
+  ],
+  "countries": [
+   "US"
+  ],
+  "region": "North America",
+  "buyers": [
+   {
+    "name": "ClearGen",
+    "role": "investor"
+   },
+   {
+    "name": "CBRE Investment Management",
+    "role": "fund manager backing ClearGen"
+   }
+  ],
+  "sellers": [
+   {
+    "name": "Wunder",
+    "role": "developer"
+   }
+  ],
+  "target": "Wunder commercial solar pipeline",
+  "value": {
+   "amount": 200000000,
+   "currency": "USD",
+   "usd": 200000000,
+   "disclosed": true
+  },
+  "summary": "Commercial solar provider Wunder has agreed a new 200 million US dollar partnership with ClearGen, which is backed by funds managed by CBRE Investment Management.",
+  "details": "The capital will support Wunder's project pipeline of rooftop and commercial solar across the US and its deployment in 2027 and beyond. It builds on an earlier relationship between the two companies.",
+  "context": "Wunder says it signed more deals in 2026 than in any earlier year as rising power prices lift demand for commercial solar.",
+  "sources": [
+   {
+    "publisher": "PR Newswire",
+    "title": "Wunder Announces Follow-on $200 Million Partnership with ClearGen and CBRE Investment Management to Scale Up Commercial Solar",
+    "url": "https://www.prnewswire.com/news-releases/wunder-announces-follow-on-200-million-partnership-with-cleargen-and-cbre-investment-management-to-scale-up-commercial-solar-302958479.html",
+    "retrievedAt": "2026-12-14"
+   }
+  ]
+ },
+ {
   "id": "news-a93b48c6c31b1c60",
   "slug": "ox2-secures-financing-for-1-100-mwh-of-batteries-at-its-rajama-enkyla-and-honkakangas-wind-a93b48",
   "isSample": false,
@@ -772,6 +1205,54 @@
   ]
  },
  {
+  "id": "news-03fc9a7dbc20e705",
+  "slug": "dogger-bank-a-agrees-to-sell-its-offshore-transmission-assets-to-equitix-and-kyuden-03fc9a",
+  "isSample": false,
+  "date": "2026-12-03",
+  "type": "M&A",
+  "status": "announced",
+  "title": "Dogger Bank A agrees to sell its offshore transmission assets to Equitix and Kyuden",
+  "technologies": [
+   "wind"
+  ],
+  "countries": [
+   "GB"
+  ],
+  "region": "Europe",
+  "buyers": [
+   {
+    "name": "Equitix",
+    "role": "buyer"
+   },
+   {
+    "name": "Kyuden International",
+    "role": "buyer"
+   },
+   {
+    "name": "Kyushu Electric Power Transmission and Distribution",
+    "role": "buyer"
+   }
+  ],
+  "sellers": [
+   {
+    "name": "Dogger Bank A",
+    "role": "seller"
+   }
+  ],
+  "target": "Dogger Bank A offshore transmission assets",
+  "summary": "Dogger Bank A has signed agreements to sell its subsea cables and offshore and onshore converter stations to DBA OFTO Project Limited, a consortium of Equitix and Kyuden Group.",
+  "details": "Completion is expected before the end of 2026. The buyers will own the assets for 25 years, while Dogger Bank A runs day-to-day operations under a service agreement.",
+  "context": "It is Great Britain's first offshore transmission owner project to use high voltage direct current, as the regime requires wind farm owners to hand transmission links to a licensed owner.",
+  "sources": [
+   {
+    "publisher": "Equinor",
+    "title": "Dogger Bank A signs agreements to divest offshore transmission assets",
+    "url": "https://www.equinor.com/news/uk/dogger-bank-a-signs-agreements-to-divest-offshore-transmission-assets",
+    "retrievedAt": "2026-12-14"
+   }
+  ]
+ },
+ {
   "id": "news-de34067a9ec8fb63",
   "slug": "totalenergies-agrees-to-buy-enerparc-s-assets-2-gw-operating-and-5-gw-of-solar-in-developm-de3406",
   "isSample": false,
@@ -985,6 +1466,109 @@
   ]
  },
  {
+  "id": "news-d2daa6cbbdcf4f72",
+  "slug": "plt-energia-closes-about-us-215-million-of-debt-plus-preferred-equity-for-240-mw-indigo-ba-d2daa6",
+  "isSample": false,
+  "date": "2026-12-02",
+  "type": "project finance",
+  "status": "completed",
+  "title": "PLT energia closes about US$215 million of debt plus preferred equity for 240 MW Indigo battery in Texas",
+  "technologies": [
+   "storage"
+  ],
+  "countries": [
+   "US"
+  ],
+  "region": "North America",
+  "buyers": [
+   {
+    "name": "MUFG",
+    "role": "lead arranger"
+   },
+   {
+    "name": "Captona",
+    "role": "preferred equity investor"
+   }
+  ],
+  "sellers": [
+   {
+    "name": "PLT energia",
+    "role": "sponsor"
+   },
+   {
+    "name": "GGS Energy",
+    "role": "joint venture partner"
+   }
+  ],
+  "target": "Project Indigo battery storage",
+  "value": {
+   "amount": 215000000,
+   "currency": "USD",
+   "usd": 215000000,
+   "disclosed": true
+  },
+  "capacityMW": 240,
+  "summary": "Italian operator PLT energia has reached financial close on Project Indigo, a 240 MW, 480 MWh standalone battery in Fisher County, Texas.",
+  "details": "MUFG arranged about 215 million US dollars of construction and bridge loans. Captona made a preferred equity investment and arranged the sale of the project's federal tax credits. RES is building it with Tesla Megapacks, for operation in September 2027.",
+  "context": "It is PLT energia's first utility-scale storage project in the US, developed with GGS Energy and connected to the ERCOT grid.",
+  "sources": [
+   {
+    "publisher": "PR Newswire",
+    "title": "PLT energia, Project Indigo BESS (Texas) complete financing led by MUFG and Captona",
+    "url": "https://www.prnewswire.com/news-releases/plt-energia-project-indigo-bess-texas-complete-financing-led-by-mufg-and-captona-302954813.html",
+    "retrievedAt": "2026-12-14"
+   }
+  ]
+ },
+ {
+  "id": "news-8eb94e60e6dd50c7",
+  "slug": "mn8-energy-completes-its-purchase-of-greenbacker-renewable-energy-for-up-to-about-us-375-m-8eb94e",
+  "isSample": false,
+  "date": "2026-12-02",
+  "type": "M&A",
+  "status": "completed",
+  "title": "MN8 Energy completes its purchase of Greenbacker Renewable Energy for up to about US$375 million",
+  "technologies": [
+   "solar",
+   "storage",
+   "wind"
+  ],
+  "countries": [
+   "US"
+  ],
+  "region": "North America",
+  "buyers": [
+   {
+    "name": "MN8 Energy",
+    "role": "buyer"
+   }
+  ],
+  "sellers": [
+   {
+    "name": "Greenbacker Renewable Energy Company",
+    "role": "target"
+   }
+  ],
+  "target": "Greenbacker Renewable Energy Company",
+  "value": {
+   "amount": 375000000,
+   "currency": "USD",
+   "usd": 375000000,
+   "disclosed": true
+  },
+  "summary": "MN8 Energy has completed its cash and equity acquisition of Greenbacker Renewable Energy Company, valued at up to about 375 million US dollars.",
+  "details": "The combined company owns more than 6 GW of solar, storage, wind and distributed generation operating or under construction in 33 states, with 9.3 GW in development. It keeps the MN8 name under chief executive Jon Yoder.",
+  "context": "About 94% of the combined capacity is sold under long-term contracts to more than 250 enterprise customers.",
+  "sources": [
+   {
+    "publisher": "Institutional Real Estate, Inc.",
+    "title": "MN8 Energy closes acquisition of Greenbacker, creating a top-tier American power platform",
+    "url": "https://irei.com/news/mn8-energy-closes-acquisition-of-greenbacker-creating-a-top-tier-american-power-platform/",
+    "retrievedAt": "2026-12-14"
+   }
+  ]
+ },
+ {
   "id": "news-6075066b6cca9c9d",
   "slug": "ib-vogt-agrees-to-sell-its-australian-business-a-4-gw-solar-hybrid-and-battery-pipeline-to-607506",
   "isSample": false,
@@ -1104,6 +1688,53 @@
     "title": "Foresight Solar completes £34 million sale of Port Farm",
     "url": "https://www.energyglobal.com/solar/01122026/foresight-solar-completes-34-million-sale-of-port-farm/",
     "retrievedAt": "2026-12-09"
+   }
+  ]
+ },
+ {
+  "id": "news-b37a2a90a03511c3",
+  "slug": "ultra-capital-commits-us-50-million-of-equity-to-solar-and-storage-developer-delafield-ene-b37a2a",
+  "isSample": false,
+  "date": "2026-12-01",
+  "type": "equity raise",
+  "status": "completed",
+  "title": "Ultra Capital commits US$50 million of equity to solar and storage developer Delafield Energy",
+  "technologies": [
+   "solar",
+   "storage"
+  ],
+  "countries": [
+   "US"
+  ],
+  "region": "North America",
+  "buyers": [
+   {
+    "name": "Ultra Capital",
+    "role": "investor"
+   }
+  ],
+  "sellers": [
+   {
+    "name": "Delafield Energy",
+    "role": "developer"
+   }
+  ],
+  "target": "Delafield Energy",
+  "value": {
+   "amount": 50000000,
+   "currency": "USD",
+   "usd": 50000000,
+   "disclosed": true
+  },
+  "summary": "Ultra Capital has committed 50 million US dollars of equity to Delafield Energy, a North Carolina developer of utility-scale solar and battery storage.",
+  "details": "The money will pay interconnection and equipment deposits and development work across a pipeline of about 3 GW of storage in Virginia and Maryland plus solar and storage in the Carolinas.",
+  "context": "Delafield has taken 32 projects of about 400 MWac to operation and won 17 projects in Duke Energy procurements.",
+  "sources": [
+   {
+    "publisher": "PR Newswire",
+    "title": "Delafield Energy Secures $50 Million Equity Commitment from Ultra Capital to Accelerate Its Solar and Storage Development Portfolio",
+    "url": "https://www.prnewswire.com/news-releases/delafield-energy-secures-50-million-equity-commitment-from-ultra-capital-to-accelerate-its-solar-and-storage-development-portfolio-302948305.html",
+    "retrievedAt": "2026-12-14"
    }
   ]
  },
@@ -9778,6 +10409,52 @@
   ]
  },
  {
+  "id": "news-d96c9e7236b1476c",
+  "slug": "ireda-lends-11-35-billion-for-hindustan-power-s-435-mw-lalitpur-solar-project-d96c9e",
+  "isSample": false,
+  "date": "2026-08-21",
+  "type": "project finance",
+  "status": "completed",
+  "title": "IREDA lends ₹11.35 billion for Hindustan Power's 435 MW Lalitpur solar project",
+  "technologies": [
+   "solar"
+  ],
+  "countries": [
+   "IN"
+  ],
+  "region": "Asia",
+  "buyers": [
+   {
+    "name": "Indian Renewable Energy Development Agency",
+    "role": "lender"
+   }
+  ],
+  "sellers": [
+   {
+    "name": "Hindustan Power",
+    "role": "borrower"
+   }
+  ],
+  "target": "Lalitpur solar project",
+  "value": {
+   "amount": 11350000000,
+   "currency": "INR",
+   "disclosed": true
+  },
+  "capacityMW": 435,
+  "summary": "Hindustan Power has reached financial close on its 435 MW solar project in Lalitpur, Uttar Pradesh, with 11.35 billion rupees of debt from IREDA.",
+  "details": "The debt is about 113.5 million US dollars. Hindustan Power is focusing on combined solar and battery projects, and its subsidiary MB Power won 100 MW in a Punjab solar auction in April.",
+  "context": "India added a record 27 GW of solar in the first half of 2026, according to Mercom.",
+  "sources": [
+   {
+    "publisher": "Mercom India",
+    "title": "Hindustan Power Closes Financing for 435 MW Solar Project",
+    "url": "https://www.mercomindia.com/hindustan-power-closes-financing-for-435-mw-solar-project/",
+    "retrievedAt": "2026-12-14"
+   }
+  ]
+ },
+ {
   "id": "news-c04aed2eea204318",
   "slug": "mahindra-susten-reaches-financial-close-with-india-exim-bank-on-150-8-mw-hybrid-project-c04aed",
   "isSample": false,
@@ -12442,6 +13119,57 @@
     "title": "Fidra Energy reaches financial close on 500 MW West Burton C BESS project",
     "url": "https://www.energyglobal.com/energy-storage/17072026/fidra-energy-reaches-financial-close-on-500-mw-west-burton-c-bess-project/",
     "retrievedAt": "2026-11-26"
+   }
+  ]
+ },
+ {
+  "id": "news-81d592e5805ac37d",
+  "slug": "natixis-and-smbc-underwrite-up-to-a-280-million-of-debt-for-frontier-energy-s-waroona-sola-81d592",
+  "isSample": false,
+  "date": "2026-07-17",
+  "type": "project finance",
+  "status": "announced",
+  "title": "Natixis and SMBC underwrite up to A$280 million of debt for Frontier Energy's Waroona solar and battery project",
+  "technologies": [
+   "solar",
+   "storage"
+  ],
+  "countries": [
+   "AU"
+  ],
+  "region": "Oceania",
+  "buyers": [
+   {
+    "name": "Natixis",
+    "role": "underwriter"
+   },
+   {
+    "name": "Sumitomo Mitsui Banking Corporation",
+    "role": "underwriter"
+   }
+  ],
+  "sellers": [
+   {
+    "name": "Frontier Energy",
+    "role": "borrower"
+   }
+  ],
+  "target": "Waroona Renewable Energy Project stage one",
+  "value": {
+   "amount": 280000000,
+   "currency": "AUD",
+   "disclosed": true
+  },
+  "capacityMW": 132,
+  "summary": "Frontier Energy has credit-approved commitments for up to 280 million Australian dollars of project finance debt for stage one of its Waroona project in Western Australia.",
+  "details": "The package is a 250 million dollar construction and term facility, a 13 million dollar bank guarantee facility and a 17 million dollar debt service reserve facility. With a 110 million dollar share placement it fully funds the 132 MW solar farm and 81.5 MW, 565 MWh battery.",
+  "context": "RenewEconomy describes it as the largest solar and battery hybrid planned for Western Australia's main grid.",
+  "sources": [
+   {
+    "publisher": "Kalkine Media",
+    "title": "Frontier Energy Secures $280 Million Debt Financing to Fully Fund Waroona Renewable Energy Project Stage One",
+    "url": "https://kalkinemedia.com/au/news/announcements/frontier-energy-secures-280-million-debt-financing-to-fully-fund-waroona-renewable-energy-project-stage-one",
+    "retrievedAt": "2026-12-14"
    }
   ]
  },
@@ -31352,6 +32080,47 @@
     "title": "Norton Rose Fulbright advises lenders on €2 billion project financing for offshore wind farm",
     "url": "https://www.energyglobal.com/wind/16122025/norton-rose-fulbright-advises-lenders-on-2-billion-project-financing-for-offshore-wind-farm/",
     "retrievedAt": "2026-11-26"
+   }
+  ]
+ },
+ {
+  "id": "news-519e73c8d7e489ec",
+  "slug": "virya-energy-buys-baywa-r-e-s-japan-solar-platform-519e73",
+  "isSample": false,
+  "date": "2025-12-16",
+  "type": "M&A",
+  "status": "completed",
+  "title": "Virya Energy buys BayWa r.e.'s Japan solar platform",
+  "technologies": [
+   "solar"
+  ],
+  "countries": [
+   "JP"
+  ],
+  "region": "Asia",
+  "buyers": [
+   {
+    "name": "Virya Energy",
+    "role": "buyer"
+   }
+  ],
+  "sellers": [
+   {
+    "name": "BayWa r.e.",
+    "role": "seller"
+   }
+  ],
+  "target": "BayWa r.e. Japan solar platform",
+  "capacityMW": 60,
+  "summary": "Virya Energy has bought BayWa r.e.'s Japanese solar platform, with a development and operating portfolio of more than 60 MWdc across several prefectures.",
+  "details": "The deal includes BayWa r.e. Japan's senior management and development team, who now work under the Virya Energy brand.",
+  "context": "It is Virya Energy's first entry into power generation in Japan.",
+  "sources": [
+   {
+    "publisher": "Mercom India",
+    "title": "Virya Energy Acquires BayWa r.e.'s Japan Solar Platform",
+    "url": "https://www.mercomindia.com/virya-energy-acquires-baywa-r-e-s-japan-solar-platform/",
+    "retrievedAt": "2026-12-14"
    }
   ]
  },

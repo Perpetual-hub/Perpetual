@@ -1,10 +1,19 @@
 // Dataset metadata. Bump DATA_VERSION and add a changelog entry whenever /data changes.
-export const DATA_VERSION = "2026.12.3";
+export const DATA_VERSION = "2026.12.4";
 
 /** The date the dataset was last compiled. "Last 30 days" style stats are measured from here. */
-export const DATA_AS_OF = "2026-12-09";
+export const DATA_AS_OF = "2026-12-14";
 
 export const changelog: { version: string; date: string; changes: string[] }[] = [
+  {
+    version: "2026.12.4",
+    date: "2026-12-14",
+    changes: [
+      "16 new deals were added, including fund closes from Equitix and CIP, the West Burton solar financial close, TotalEnergies raising its stake in Casa dos Ventos and battery deals in Germany, Texas and South Africa. Some were read in Spanish and German.",
+      "7 policy events were added, covering Germany's EEG 2027 and grid package, a new US federal law, Korea's offshore wind auction, DEWA's seventh solar park phase, Brazil's second battery auction and Ireland's RESS 6 results.",
+      "18 more Not Rated answers were filled from trade.gov guides, development bank releases and national news reports. Not Yet Reviewed deal-type verdicts fell from 34 to 27.",
+    ],
+  },
   {
     version: "2026.12.3",
     date: "2026-12-09",

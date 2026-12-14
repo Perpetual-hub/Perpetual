@@ -116,6 +116,22 @@
   "redFlags": [],
   "events": [
     {
+      "date": "2026-12-03",
+      "precision": "day",
+      "kind": "law",
+      "effect": "positive",
+      "title": "Bipartisan American Affordability and Jobs Act signed into law, speeding federal permitting for energy and transmission",
+      "segments": [
+        "utility",
+        "ci"
+      ],
+      "sources": [
+        "wh_us_baaja"
+      ],
+      "status": "active",
+      "detail": "The law streamlines reviews under the National Environmental Policy Act, the Clean Water Act, the Endangered Species Act and the National Historic Preservation Act, and expands federal authority over interstate transmission. El Periódico de la Energía, citing Wood Mackenzie, notes grid connection and tax credit access remain bottlenecks for solar."
+    },
+    {
       "date": "2026-11-01",
       "precision": "month",
       "kind": "law",
@@ -248,6 +264,15 @@
       "published": "2026-11-25",
       "language": "es",
       "originalTitle": "Eólica marina: EEUU blinda sus permisos con una reforma"
+    },
+    {
+      "id": "wh_us_baaja",
+      "title": "Fact Sheet: President Trump Signs Bipartisan American Affordability and Jobs Act into Law",
+      "publisher": "The White House",
+      "url": "https://www.whitehouse.gov/fact-sheets/2026/12/fact-sheet-president-trump-signs-bipartisan-american-affordability-and-jobs-act-into-law/",
+      "accessed": "2026-12-14",
+      "kind": "primary",
+      "published": "2026-12-03"
     }
   ],
   "gaps": "Buyer credit, state by state rules and the exact credit deadlines were not covered in detail by the sources reviewed."

@@ -116,6 +116,37 @@
   "redFlags": [],
   "events": [
     {
+      "date": "2026-12-10",
+      "precision": "day",
+      "kind": "law",
+      "effect": "positive",
+      "title": "Bundestag passes the EEG 2027 and grid connection package, keeping feed-in tariffs for new small rooftop solar until 2030",
+      "segments": [
+        "utility",
+        "ci"
+      ],
+      "sources": [
+        "ss_de_eeg27"
+      ],
+      "status": "announced",
+      "detail": "The Bundesrat must still approve it on 18 December and the European Commission must clear its state aid parts, so support for new plants can continue without a gap from 1 January 2027. The package adds a grid connection capacity rule for congested areas, where network operators must catch up on grid expansion within seven years."
+    },
+    {
+      "date": "2026-12-10",
+      "precision": "day",
+      "kind": "law",
+      "effect": "mixed",
+      "title": "EEG 2027 caps grid feed-in from new 20 to 100 kW rooftop systems at half their capacity",
+      "segments": [
+        "ci"
+      ],
+      "sources": [
+        "ss_de_cap"
+      ],
+      "status": "announced",
+      "detail": "The community energy alliance BBEn says larger rooftop systems also lose the fixed feed-in tariff and face lower support and new marketing duties, while systems under 20 kW keep it. Onshore wind tenders reserve up to 7% of volume for community wind projects up to 18 MW."
+    },
+    {
       "date": "2026-12-08",
       "precision": "day",
       "kind": "law",
@@ -468,6 +499,28 @@
       "accessed": "2026-12-01",
       "kind": "secondary",
       "published": "2026-12-03"
+    },
+    {
+      "id": "ss_de_eeg27",
+      "title": "EEG and grid package passed in the Bundestag",
+      "publisher": "Solarserver",
+      "url": "https://www.solarserver.de/2026/12/10/eeg-und-netzpaket-im-bundestag-beschlossen/",
+      "accessed": "2026-12-14",
+      "kind": "secondary",
+      "published": "2026-12-10",
+      "language": "de",
+      "originalTitle": "EEG und Netzpaket im Bundestag beschlossen"
+    },
+    {
+      "id": "ss_de_cap",
+      "title": "EEG 2027, alliance criticises feed-in limit for rooftop solar",
+      "publisher": "Solarserver",
+      "url": "https://www.solarserver.de/2026/12/11/eeg-2027-kritik-an-einspeisegrenze-fuer-dachanlagen/",
+      "accessed": "2026-12-14",
+      "kind": "secondary",
+      "published": "2026-12-11",
+      "language": "de",
+      "originalTitle": "EEG 2027: Bündnis kritisiert Einspeisegrenze für Dach-PV"
     }
   ],
   "gaps": "Buyer credit, curtailment compensation and commercial & industrial contract terms were not covered by the sources reviewed."

@@ -110,6 +110,21 @@
   "redFlags": [],
   "events": [
     {
+      "date": "2026-11-01",
+      "precision": "month",
+      "kind": "auction",
+      "effect": "positive",
+      "title": "Sixth RESS auction provisionally awards 1,555 MW of solar and onshore wind",
+      "segments": [
+        "utility"
+      ],
+      "sources": [
+        "mi_ie_ress6"
+      ],
+      "status": "active",
+      "detail": "EirGrid's provisional results award 28 projects, 1,367 MW of solar at a weighted average 102.42 euros per MWh and 188 MW of onshore wind at 99.35 euros. Bids totalled 2,621 MW."
+    },
+    {
       "date": "2024-05-01",
       "precision": "month",
       "kind": "tariff",
@@ -184,6 +199,15 @@
       "accessed": "2026-12-09",
       "kind": "secondary",
       "published": "2025-11-05"
+    },
+    {
+      "id": "mi_ie_ress6",
+      "title": "Ireland Awards 1.55 GW of Solar and Wind Capacity in Sixth RESS Auction",
+      "publisher": "Mercom India",
+      "url": "https://www.mercomindia.com/ireland-awards-1-55-gw-of-solar-and-wind-capacity-in-sixth-ress-auction",
+      "accessed": "2026-12-14",
+      "kind": "secondary",
+      "published": "2026-11-27"
     }
   ],
   "gaps": "Utility-scale auction terms, grid connection and permitting were not covered by the sources reviewed."

@@ -118,6 +118,21 @@
   "redFlags": [],
   "events": [
     {
+      "date": "2026-12-04",
+      "precision": "day",
+      "kind": "auction",
+      "effect": "positive",
+      "title": "Second battery capacity auction awards 824 MW to 24 projects and allows imported equipment",
+      "segments": [
+        "utility"
+      ],
+      "sources": [
+        "tn_br_lrcap2"
+      ],
+      "status": "active",
+      "detail": "The average price of 738,168 reais per MW per year was 53% below the ceiling. With the first round, Brazil has contracted nearly 3 GW across 93 projects and about 20.4 billion reais of investment."
+    },
+    {
       "date": "2026-12-01",
       "precision": "month",
       "kind": "auction",
@@ -371,6 +386,15 @@
       "url": "https://iclg.com/practice-areas/renewable-energy-laws-and-regulations/brazil",
       "accessed": "2026-12-09",
       "kind": "secondary"
+    },
+    {
+      "id": "tn_br_lrcap2",
+      "title": "Brazil Awards 824 MW In Second Battery Storage Auction",
+      "publisher": "TaiyangNews",
+      "url": "https://taiyangnews.info/storage/brazil-awards-824-mw-second-battery-storage-auction",
+      "accessed": "2026-12-14",
+      "kind": "secondary",
+      "published": "2026-12-08"
     }
   ],
   "gaps": "Free market PPA terms, buyer credit and the details of curtailment compensation rules were not covered by the sources reviewed."

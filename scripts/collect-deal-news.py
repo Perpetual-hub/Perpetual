@@ -46,12 +46,13 @@ def get(url):
 
 
 def months_back(n):
+    """The current month first (its index is updated as the month goes on), then earlier ones."""
     y, m = date.today().year, date.today().month
     for _ in range(n):
+        yield y, m
         m -= 1
         if m == 0:
             y, m = y - 1, 12
-        yield y, m
 
 
 def main():

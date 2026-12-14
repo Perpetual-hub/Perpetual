@@ -118,6 +118,21 @@
   "redFlags": [],
   "events": [
     {
+      "date": "2026-12-01",
+      "precision": "month",
+      "kind": "auction",
+      "effect": "positive",
+      "title": "DEWA picks Masdar for the 3,200 MW solar and 1,600 MW battery seventh phase of the Mohammed bin Rashid Al Maktoum Solar Park",
+      "segments": [
+        "utility"
+      ],
+      "sources": [
+        "mecn_ae_p7"
+      ],
+      "status": "active",
+      "detail": "The 2.98 billion US dollar independent power project set a tariff of 2.485 US cents per kWh. DEWA raised the solar capacity from 2,000 MW and the six-hour battery from 1,400 MW, taking the park to 9,460 MW by 2030."
+    },
+    {
       "date": "2026-04-01",
       "precision": "month",
       "kind": "tariff",
@@ -189,6 +204,15 @@
       "url": "https://iclg.com/practice-areas/renewable-energy-laws-and-regulations/united-arab-emirates",
       "accessed": "2026-12-09",
       "kind": "secondary"
+    },
+    {
+      "id": "mecn_ae_p7",
+      "title": "DEWA selects Masdar for US $2.98bn Dubai solar and battery storage project",
+      "publisher": "Middle East Construction News",
+      "url": "https://meconstructionnews.com/69966/dewa-selects-masdar-for-us-2-98bn-dubai-solar-and-battery-storage-project",
+      "accessed": "2026-12-14",
+      "kind": "secondary",
+      "published": "2026-12-14"
     }
   ],
   "gaps": "Grid connection times and the exact foreign ownership rules for energy companies were not covered by the sources reviewed."

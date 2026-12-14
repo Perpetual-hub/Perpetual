@@ -2,7 +2,7 @@
   "country": "AO",
   "status": "reviewed",
   "basis": "desk",
-  "lastReviewed": "2026-11-28",
+  "lastReviewed": "2026-12-14",
   "reviewer": "Perpetual",
   "summary": "Angola is building hydro and solar through public partnerships and external finance, but still lacks specific renewable energy legislation to protect private investment and set tariffs. Companies must operate in kwanza, and dividends face taxes that rise with early repatriation.",
   "segments": {
@@ -21,8 +21,12 @@
           "sources": []
         },
         "buyer": {
-          "rating": "not_rated",
-          "sources": []
+          "rating": "mixed",
+          "sources": [
+            "tgaoen"
+          ],
+          "confidence": "low",
+          "reason": "Bankable power purchase agreements are expected to need government support and credit enhancements against offtaker, currency and political risks."
         },
         "ownership": {
           "rating": "mixed",
@@ -33,8 +37,12 @@
           "reason": "Companies must operate in kwanza through local banks, and dividend tax ranges from 15% to 50% depending on value and timing of repatriation."
         },
         "build": {
-          "rating": "not_rated",
-          "sources": []
+          "rating": "mixed",
+          "sources": [
+            "tgaoen"
+          ],
+          "confidence": "low",
+          "reason": "Many new projects will need new transmission lines because the grid has to be expanded to reach them."
         },
         "stability": {
           "rating": "mixed",
@@ -91,7 +99,24 @@
   },
   "redFlags": [],
   "events": [],
-  "log": [],
+  "log": [
+    {
+      "date": "2026-12-14",
+      "segment": "utility",
+      "question": "Offtaker & Payment Risk",
+      "from": "Not Rated",
+      "to": "Mixed",
+      "reason": "Bankable power purchase agreements are expected to need government support and credit enhancements against offtaker, currency and political risks."
+    },
+    {
+      "date": "2026-12-14",
+      "segment": "utility",
+      "question": "Permitting & Grid Access",
+      "from": "Not Rated",
+      "to": "Mixed",
+      "reason": "Many new projects will need new transmission lines because the grid has to be expanded to reach them."
+    }
+  ],
   "sources": [
     {
       "id": "cmsao",

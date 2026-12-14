@@ -117,6 +117,21 @@
   "redFlags": [],
   "events": [
     {
+      "date": "2026-12-10",
+      "precision": "day",
+      "kind": "auction",
+      "effect": "mixed",
+      "title": "Second-half offshore wind auction closes at lower ceiling prices, and CIP withdraws three projects of 1,456 MW",
+      "segments": [
+        "utility"
+      ],
+      "sources": [
+        "et_kr_ow"
+      ],
+      "status": "active",
+      "detail": "Bids closed on 10 December in the last fixed-price round with REC weightings before the RPS ends next year. Ceiling prices fell to 168,937 won per MWh for fixed-bottom and 174,003 won for floating projects, and non-price scoring on local supply chains and security grew. Only CIP's 399 MW Jeonnam 2 joint project with SK Innovation E&S entered."
+    },
+    {
       "date": "2026-10-01",
       "precision": "month",
       "kind": "plan",
@@ -358,6 +373,17 @@
       "accessed": "2026-12-09",
       "kind": "secondary",
       "published": "2026-06-29"
+    },
+    {
+      "id": "et_kr_ow",
+      "title": "CIP pulls 1.4 GW of projects from second-half offshore wind auction",
+      "publisher": "Electric Times",
+      "url": "https://www.electimes.com/news/articleView.html?idxno=376035",
+      "accessed": "2026-12-14",
+      "kind": "secondary",
+      "published": "2026-12-14",
+      "language": "ko",
+      "originalTitle": "하반기 해상풍력 입찰서 CIP 프로젝트 1.4GW 대거 이탈...입찰 판도 지각변동"
     }
   ],
   "gaps": "Foreign ownership rules for generation, KEPCO payment practice and curtailment compensation were not confirmed, so the ownership gate is not rated."

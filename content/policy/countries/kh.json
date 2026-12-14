@@ -2,7 +2,7 @@
   "country": "KH",
   "status": "reviewed",
   "basis": "desk",
-  "lastReviewed": "2026-12-09",
+  "lastReviewed": "2026-12-14",
   "reviewer": "Perpetual",
   "summary": "Cambodia's utility-scale solar grew faster than planned to about 1.5 GW, beating targets set for 2030 and 2035, and project bonds now help finance it. Rooftop solar growth faces policy roadblocks.",
   "segments": {
@@ -17,8 +17,12 @@
           "reason": "Large utility solar projects have grown faster than expected, reaching about 1.5 GW."
         },
         "terms": {
-          "rating": "not_rated",
-          "sources": []
+          "rating": "supportive",
+          "sources": [
+            "adb_kh_nsp"
+          ],
+          "confidence": "low",
+          "reason": "The National Solar Park auction awarded a long term power purchase agreement with the state utility at 3.877 US cents per kWh."
         },
         "buyer": {
           "rating": "not_rated",
@@ -33,8 +37,12 @@
           "reason": "The OECD index finds virtually no restrictions on foreign investment in power generation. Currency rules were not covered by the sources read."
         },
         "build": {
-          "rating": "not_rated",
-          "sources": []
+          "rating": "supportive",
+          "sources": [
+            "adb_kh_nsp"
+          ],
+          "confidence": "low",
+          "reason": "At the National Solar Park the state utility provides the land and the transmission access, with the grid link financed by a development bank loan."
         },
         "stability": {
           "rating": "supportive",
@@ -140,6 +148,22 @@
       "from": "Not Rated",
       "to": "Supportive",
       "reason": "The OECD index finds virtually no restrictions on foreign investment in power generation. Currency rules were not covered by the sources read."
+    },
+    {
+      "date": "2026-12-14",
+      "segment": "utility",
+      "question": "Revenue Bankability",
+      "from": "Not Rated",
+      "to": "Supportive",
+      "reason": "The National Solar Park auction awarded a long term power purchase agreement with the state utility at 3.877 US cents per kWh."
+    },
+    {
+      "date": "2026-12-14",
+      "segment": "utility",
+      "question": "Permitting & Grid Access",
+      "from": "Not Rated",
+      "to": "Supportive",
+      "reason": "At the National Solar Park the state utility provides the land and the transmission access, with the grid link financed by a development bank loan."
     }
   ],
   "sources": [
@@ -169,6 +193,15 @@
       "accessed": "2026-12-09",
       "kind": "secondary",
       "published": "2024-01-01"
+    },
+    {
+      "id": "adb_kh_nsp",
+      "title": "ADB-Supported Solar Project in Cambodia Achieves Lowest-Ever Tariff in ASEAN",
+      "publisher": "Asian Development Bank",
+      "url": "https://www.adb.org/news/adb-supported-solar-project-cambodia-achieves-lowest-ever-tariff-asean",
+      "accessed": "2026-12-14",
+      "kind": "secondary",
+      "published": "2019-09-05"
     }
   ],
   "gaps": "Ownership rules, PPA terms and the utility's payment record were not covered by the sources reviewed."

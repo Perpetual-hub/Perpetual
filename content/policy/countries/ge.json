@@ -2,7 +2,7 @@
   "country": "GE",
   "status": "reviewed",
   "basis": "desk",
-  "lastReviewed": "2026-11-28",
+  "lastReviewed": "2026-12-14",
   "reviewer": "Perpetual",
   "summary": "Georgia's market operator ESCO is a guaranteed buyer for new power plants, grid-connected projects can join competitive auctions or state support, and money can be converted and moved abroad without limit. Corporate PPAs are legally possible but lack standard templates, and regulatory instruments are still being finalised.",
   "segments": {
@@ -17,8 +17,12 @@
           "reason": "Grid-connected projects may enter competitive auctions or state-supported schemes, and ESCO is a guaranteed purchaser for new plants."
         },
         "terms": {
-          "rating": "not_rated",
-          "sources": []
+          "rating": "supportive",
+          "sources": [
+            "l5ge"
+          ],
+          "confidence": "medium",
+          "reason": "The Contract for Difference scheme gives winners a 15-year agreement with ESCO that pays or recovers the gap between the auction tariff and the day-ahead price."
         },
         "buyer": {
           "rating": "not_rated",
@@ -84,8 +88,12 @@
           "reason": "Proceeds can be transferred abroad without limitation."
         },
         "build": {
-          "rating": "not_rated",
-          "sources": []
+          "rating": "mixed",
+          "sources": [
+            "l5ge"
+          ],
+          "confidence": "low",
+          "reason": "Plants above 50 kW go through a three-phase construction permit, and grid constraints and connection studies often slow projects down."
         },
         "stability": {
           "rating": "supportive",
@@ -105,7 +113,24 @@
   },
   "redFlags": [],
   "events": [],
-  "log": [],
+  "log": [
+    {
+      "date": "2026-12-14",
+      "segment": "utility",
+      "question": "Revenue Bankability",
+      "from": "Not Rated",
+      "to": "Supportive",
+      "reason": "The Contract for Difference scheme gives winners a 15-year agreement with ESCO that pays or recovers the gap between the auction tariff and the day-ahead price."
+    },
+    {
+      "date": "2026-12-14",
+      "segment": "ci",
+      "question": "Permitting & Grid Access",
+      "from": "Not Rated",
+      "to": "Mixed",
+      "reason": "Plants above 50 kW go through a three-phase construction permit, and grid constraints and connection studies often slow projects down."
+    }
+  ],
   "sources": [
     {
       "id": "l5ge",

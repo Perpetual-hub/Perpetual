@@ -2,7 +2,7 @@
   "country": "AZ",
   "status": "reviewed",
   "basis": "desk",
-  "lastReviewed": "2026-11-28",
+  "lastReviewed": "2026-12-14",
   "reviewer": "Perpetual",
   "summary": "Azerbaijan targets 30% renewable capacity by 2030 and is building utility-scale solar and wind with foreign developers such as Masdar and ACWA Power, under long-term PPAs with tax exemptions of up to 30 years. Currency can be converted and transferred freely.",
   "segments": {
@@ -39,8 +39,12 @@
           "reason": "There are generally no restrictions on converting or transferring funds, and the renewable energy agency helps foreign investors."
         },
         "build": {
-          "rating": "not_rated",
-          "sources": []
+          "rating": "supportive",
+          "sources": [
+            "l5az"
+          ],
+          "confidence": "low",
+          "reason": "Renewable producers get priority access to transmission and distribution grids on non-discriminatory terms, under a grid connection agreement with the system operator."
         },
         "stability": {
           "rating": "supportive",
@@ -87,8 +91,12 @@
           "reason": "No restrictions on converting or transferring funds."
         },
         "build": {
-          "rating": "not_rated",
-          "sources": []
+          "rating": "supportive",
+          "sources": [
+            "l5az"
+          ],
+          "confidence": "low",
+          "reason": "Rooftop systems up to 200 kW need no permit for own off-grid use, and renewable producers that sell to the grid get priority grid access."
         },
         "stability": {
           "rating": "supportive",
@@ -122,7 +130,24 @@
       ]
     }
   ],
-  "log": [],
+  "log": [
+    {
+      "date": "2026-12-14",
+      "segment": "utility",
+      "question": "Permitting & Grid Access",
+      "from": "Not Rated",
+      "to": "Supportive",
+      "reason": "Renewable producers get priority access to transmission and distribution grids on non-discriminatory terms, under a grid connection agreement with the system operator."
+    },
+    {
+      "date": "2026-12-14",
+      "segment": "ci",
+      "question": "Permitting & Grid Access",
+      "from": "Not Rated",
+      "to": "Supportive",
+      "reason": "Rooftop systems up to 200 kW need no permit for own off-grid use, and renewable producers that sell to the grid get priority grid access."
+    }
+  ],
   "sources": [
     {
       "id": "l5az",

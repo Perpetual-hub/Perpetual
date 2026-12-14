@@ -2,7 +2,7 @@
   "country": "MT",
   "status": "reviewed",
   "basis": "desk",
-  "lastReviewed": "2026-11-28",
+  "lastReviewed": "2026-12-14",
   "reviewer": "Perpetual",
   "summary": "Malta subsidises solar for homes and businesses and offers Contracts for Difference for larger projects, but lack of space is the main barrier, and the government is looking to offshore sites. A corporate PPA market has not developed.",
   "segments": {
@@ -66,8 +66,12 @@
           "reason": "Solar subsidies exist for non-residential buildings, but green tariffs and direct corporate PPAs have not developed."
         },
         "terms": {
-          "rating": "not_rated",
-          "sources": []
+          "rating": "mixed",
+          "sources": [
+            "l5mt"
+          ],
+          "confidence": "low",
+          "reason": "Feed-in tariffs are paid for solar systems up to 40 kW, either for all output or for exported surplus, but larger business projects rely on competitive support rounds."
         },
         "buyer": {
           "rating": "not_rated",
@@ -82,8 +86,12 @@
           "reason": "No foreign exchange controls that affect trade."
         },
         "build": {
-          "rating": "not_rated",
-          "sources": []
+          "rating": "mixed",
+          "sources": [
+            "l5mt"
+          ],
+          "confidence": "low",
+          "reason": "Projects need development, environmental and grid connection consents, and lack of space is the main barrier to larger installations."
         },
         "stability": {
           "rating": "supportive",
@@ -103,7 +111,24 @@
   },
   "redFlags": [],
   "events": [],
-  "log": [],
+  "log": [
+    {
+      "date": "2026-12-14",
+      "segment": "ci",
+      "question": "Revenue Bankability",
+      "from": "Not Rated",
+      "to": "Mixed",
+      "reason": "Feed-in tariffs are paid for solar systems up to 40 kW, either for all output or for exported surplus, but larger business projects rely on competitive support rounds."
+    },
+    {
+      "date": "2026-12-14",
+      "segment": "ci",
+      "question": "Permitting & Grid Access",
+      "from": "Not Rated",
+      "to": "Mixed",
+      "reason": "Projects need development, environmental and grid connection consents, and lack of space is the main barrier to larger installations."
+    }
+  ],
   "sources": [
     {
       "id": "l5mt",

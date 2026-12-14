@@ -2,7 +2,7 @@
   "country": "NP",
   "status": "reviewed",
   "basis": "desk",
-  "lastReviewed": "2026-12-09",
+  "lastReviewed": "2026-12-14",
   "reviewer": "Perpetual",
   "summary": "Nepal's power is mostly hydro, the state utility has started auctioning solar, and a green energy policy framework is being prepared.",
   "segments": {
@@ -18,8 +18,12 @@
           "reason": "The Nepal Electricity Authority ran solar auctions in 2024, reported at 960 MW offered and 800 MW awarded."
         },
         "terms": {
-          "rating": "not_rated",
-          "sources": []
+          "rating": "mixed",
+          "sources": [
+            "kp_np_ppa281"
+          ],
+          "confidence": "low",
+          "reason": "The state utility has delayed new purchase agreements since 2022, and a take and pay model replaced take or pay terms for new run of river projects."
         },
         "buyer": {
           "rating": "not_rated",
@@ -158,6 +162,14 @@
       "from": "Not Rated",
       "to": "Supportive",
       "reason": "The rupee is convertible for current transactions, and since December 2025 investors can repatriate profits through commercial banks without central bank approval."
+    },
+    {
+      "date": "2026-12-14",
+      "segment": "utility",
+      "question": "Revenue Bankability",
+      "from": "Not Rated",
+      "to": "Mixed",
+      "reason": "The state utility has delayed new purchase agreements since 2022, and a take and pay model replaced take or pay terms for new run of river projects."
     }
   ],
   "sources": [
@@ -205,6 +217,15 @@
       "accessed": "2026-12-09",
       "kind": "secondary",
       "published": "2026-06-15"
+    },
+    {
+      "id": "kp_np_ppa281",
+      "title": "Nepal power monopoly yet to commit purchases from 281 projects worth 16,425.77 MW",
+      "publisher": "The Kathmandu Post",
+      "url": "https://kathmandupost.com/money/2026/07/26/nepal-power-monopoly-yet-to-commit-purchases-from-281-projects-worth-16-425-77-mw",
+      "accessed": "2026-12-14",
+      "kind": "secondary",
+      "published": "2026-07-26"
     }
   ],
   "gaps": "Contract terms, foreign ownership, currency rules, grid access and commercial & industrial buying routes were not covered by the sources read."
