@@ -1133,48 +1133,5 @@ export const worldBankDeals: Deal[] = [
         "retrievedAt": "2026-11-11"
       }
     ]
-  },
-  {
-    "id": "wb-P172827",
-    "slug": "turkey-geothermal-development-project-additional-financing-p172827",
-    "isSample": false,
-    "date": "2021-12-16",
-    "type": "development finance",
-    "status": "completed",
-    "title": "Turkey Geothermal Development Project Additional Financing",
-    "technologies": [
-      "geothermal"
-    ],
-    "countries": [
-      "TR"
-    ],
-    "region": "Europe and Central Asia",
-    "buyers": [
-      {
-        "name": "World Bank (IBRD)",
-        "role": "lender"
-      }
-    ],
-    "sellers": [
-      {
-        "name": "Turkiye Kalkinma ve Yatirim Bankasi A.S. (TKYB), Turkiye Sinai Kalkinma Bankasi A.S. (TSKB)",
-        "role": "Borrower"
-      }
-    ],
-    "value": {
-      "amount": 300350000,
-      "currency": "USD",
-      "usd": 300350000,
-      "disclosed": true
-    },
-    "summary": "The World Bank approved US$300 million of financing for this project in Turkiye on 16 December 2021. Renewable energy (geothermal) makes up 100% of the project's sector allocation. The borrower is Turkiye Kalkinma ve Yatirim Bankasi A.S. (TKYB), Turkiye Sinai Kalkinma Bankasi A.S. (TSKB), and the implementing agency is Turkiye Kalkinma ve Yatirim Bankasi A.S. (TKYB), Turkiye Sinai Kalkinma Bankasi A.S. (TSKB). World Bank project status: active.",
-    "sources": [
-      {
-        "publisher": "World Bank",
-        "title": "Projects & Operations: Turkey Geothermal Development Project Additional Financing (P172827)",
-        "url": "https://projects.worldbank.org/en/projects-operations/project-detail/P172827",
-        "retrievedAt": "2026-11-11"
-      }
-    ]
   }
 ];
