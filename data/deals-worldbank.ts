@@ -1090,48 +1090,5 @@ export const worldBankDeals: Deal[] = [
         "retrievedAt": "2026-11-11"
       }
     ]
-  },
-  {
-    "id": "wb-P177609",
-    "slug": "additional-financing-to-nurek-phase-2-p177609",
-    "isSample": false,
-    "date": "2021-12-21",
-    "type": "development finance",
-    "status": "completed",
-    "title": "Additional Financing to Nurek Phase 2",
-    "technologies": [
-      "hydro"
-    ],
-    "countries": [
-      "TJ"
-    ],
-    "region": "Europe and Central Asia",
-    "buyers": [
-      {
-        "name": "World Bank (IDA)",
-        "role": "lender"
-      }
-    ],
-    "sellers": [
-      {
-        "name": "Ministry of Energy and Water Resources, Ministry of Finance",
-        "role": "Borrower"
-      }
-    ],
-    "value": {
-      "amount": 65000000,
-      "currency": "USD",
-      "usd": 65000000,
-      "disclosed": true
-    },
-    "summary": "The World Bank approved US$65 million of financing for this project in Tajikistan on 21 December 2021. Renewable energy (hydropower) makes up 100% of the project's sector allocation. The borrower is Ministry of Energy and Water Resources, Ministry of Finance, and the implementing agency is Barqi Tojik. World Bank project status: active.",
-    "sources": [
-      {
-        "publisher": "World Bank",
-        "title": "Projects & Operations: Additional Financing to Nurek Phase 2 (P177609)",
-        "url": "https://projects.worldbank.org/en/projects-operations/project-detail/P177609",
-        "retrievedAt": "2026-11-11"
-      }
-    ]
   }
 ];
