@@ -92,6 +92,12 @@ h4 {
   text-wrap: balance;
 }
 
+/* Display headings use tight negative tracking, which also narrows the spaces between words.
+   A little word spacing gives the words room again without loosening the letters. */
+:where(h1, h2, h3, h4, .font-display) {
+  word-spacing: 0.08em;
+}
+
 p {
   text-wrap: pretty;
 }
