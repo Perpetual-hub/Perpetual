@@ -137,7 +137,7 @@ export function KnowledgeWorld() {
             {site.id !== "hub" && site.sector && <p className="mt-4 rounded-[10px] bg-[#f3f7fc] px-3.5 py-2.5 text-[13px] text-[#33475f]">A full guide to this technology is coming soon.</p>}
             {site.sector && (
               <Link href={`/sectors/${site.sector}`} className="mt-4 inline-flex items-center gap-1.5 text-[14px] font-medium text-brand-blue hover:underline">
-                See deals and statistics
+                See Deals and Statistics
                 <ArrowUpRight className="size-4" aria-hidden />
               </Link>
             )}
