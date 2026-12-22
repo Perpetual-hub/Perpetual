@@ -104,17 +104,19 @@
   ],
   "events": [
     {
-      "date": "2022-01-01",
+      "date": "2026-12-01",
       "precision": "month",
       "kind": "auction",
       "effect": "positive",
-      "title": "Tender for 1 GW of private solar plants across 11 sites",
+      "title": "Sonelgaz tenders 300 MW of battery storage at three solar plants",
       "segments": [
         "utility"
       ],
       "sources": [
-        "sq_dz_1gw"
-      ]
+        "mi_dz_bess"
+      ],
+      "status": "active",
+      "detail": "Sonelgaz-Énergies Renouvelables split the tender into three 100 MW lots at the 300 MW Foulia, 200 MW Tendla and 220 MW Leghrous solar plants, to support renewable integration and supply stability."
     },
     {
       "date": "2025-03-01",
@@ -127,6 +129,19 @@
       ],
       "sources": [
         "mi_dz_32"
+      ]
+    },
+    {
+      "date": "2022-01-01",
+      "precision": "month",
+      "kind": "auction",
+      "effect": "positive",
+      "title": "Tender for 1 GW of private solar plants across 11 sites",
+      "segments": [
+        "utility"
+      ],
+      "sources": [
+        "sq_dz_1gw"
       ]
     }
   ],
@@ -158,6 +173,15 @@
       "accessed": "2026-11-28",
       "kind": "secondary",
       "published": "2023-01-31"
+    },
+    {
+      "id": "mi_dz_bess",
+      "title": "MENA Weekly Round-Up: Egypt Achieves Financial Close for 900 MW Wind Project",
+      "publisher": "Mercom India",
+      "url": "https://www.mercomindia.com/mena-weekly-round-up-egypt-achieves-financial-close-for-900-mw-wind-project/",
+      "accessed": "2026-12-22",
+      "kind": "secondary",
+      "published": "2026-12-15"
     }
   ],
   "gaps": "PPA terms, buyer credit and foreign ownership rules for power were not covered by the sources reviewed."

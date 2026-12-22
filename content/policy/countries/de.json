@@ -116,6 +116,22 @@
   "redFlags": [],
   "events": [
     {
+      "date": "2026-12-18",
+      "precision": "day",
+      "kind": "law",
+      "effect": "positive",
+      "title": "Bundesrat approves the EEG 2027 and grid connection package, leaving only EU state aid clearance",
+      "segments": [
+        "utility",
+        "ci"
+      ],
+      "sources": [
+        "ss_de_br27"
+      ],
+      "status": "announced",
+      "detail": "State aid approval for the EEG 2023 expires at the end of the year. BDEW says new solar systems under 75 kW can be connected but grid operators may only pay zero support until the European Commission approves, and 2027 onshore wind and solar tender awards can only be issued after approval."
+    },
+    {
       "date": "2026-12-10",
       "precision": "day",
       "kind": "law",
@@ -521,6 +537,17 @@
       "published": "2026-12-11",
       "language": "de",
       "originalTitle": "EEG 2027: Bündnis kritisiert Einspeisegrenze für Dach-PV"
+    },
+    {
+      "id": "ss_de_br27",
+      "title": "Bundesrat passes EEG 2027, associations urge Brussels to hurry",
+      "publisher": "Solarserver",
+      "url": "https://www.solarserver.de/2026/12/18/bundesrat-verabschiedet-eeg-2027-verbaende-mahnen-bruessel-zur-eile/",
+      "accessed": "2026-12-22",
+      "kind": "secondary",
+      "published": "2026-12-18",
+      "language": "de",
+      "originalTitle": "Bundesrat verabschiedet EEG 2027 - Verbände mahnen Brüssel zur Eile"
     }
   ],
   "gaps": "Buyer credit, curtailment compensation and commercial & industrial contract terms were not covered by the sources reviewed."

@@ -118,6 +118,21 @@
   "redFlags": [],
   "events": [
     {
+      "date": "2026-12-21",
+      "precision": "day",
+      "kind": "decree",
+      "effect": "positive",
+      "title": "Ministry of Mines and Energy sends the offshore wind regulation decree to the Casa Civil",
+      "segments": [
+        "utility"
+      ],
+      "sources": [
+        "ce_br_offw"
+      ],
+      "status": "announced",
+      "detail": "The sector has waited for the decree that sets the rules and guidelines for offshore wind since the law was signed on 11 January 2025."
+    },
+    {
       "date": "2026-12-04",
       "precision": "day",
       "kind": "auction",
@@ -395,6 +410,17 @@
       "accessed": "2026-12-14",
       "kind": "secondary",
       "published": "2026-12-08"
+    },
+    {
+      "id": "ce_br_offw",
+      "title": "MME sends offshore wind decree to the Casa Civil",
+      "publisher": "CanalEnergia",
+      "url": "https://www.canalenergia.com.br/noticias/53363416/mme-encaminha-decreto-da-eolica-offshore-a-casa-civil",
+      "accessed": "2026-12-22",
+      "kind": "secondary",
+      "published": "2026-12-21",
+      "language": "pt",
+      "originalTitle": "MME encaminha decreto da eólica offshore à Casa Civil"
     }
   ],
   "gaps": "Free market PPA terms, buyer credit and the details of curtailment compensation rules were not covered by the sources reviewed."

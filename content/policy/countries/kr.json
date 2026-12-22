@@ -117,6 +117,21 @@
   "redFlags": [],
   "events": [
     {
+      "date": "2026-12-21",
+      "precision": "day",
+      "kind": "auction",
+      "effect": "positive",
+      "title": "Last onshore wind fixed-price auction under the RPS opens 300 MW with a new public track",
+      "segments": [
+        "utility"
+      ],
+      "sources": [
+        "et_kr_onw"
+      ],
+      "status": "active",
+      "detail": "The Ministry of Climate, Energy and Environment offers about 300 MW, with 70 MW in a public-led track and 230 MW in the general track. The ceiling price is 162,552 won per MWh, and financial support for resident participation projects is expanded."
+    },
+    {
       "date": "2026-12-10",
       "precision": "day",
       "kind": "auction",
@@ -384,6 +399,17 @@
       "published": "2026-12-14",
       "language": "ko",
       "originalTitle": "하반기 해상풍력 입찰서 CIP 프로젝트 1.4GW 대거 이탈...입찰 판도 지각변동"
+    },
+    {
+      "id": "et_kr_onw",
+      "title": "Last onshore wind auction under the RPS adds a public track and more resident participation",
+      "publisher": "Electric Times",
+      "url": "https://www.electimes.com/news/articleView.html?idxno=376336",
+      "accessed": "2026-12-22",
+      "kind": "secondary",
+      "published": "2026-12-21",
+      "language": "ko",
+      "originalTitle": "RPS 마지막 육상풍력 입찰…공공트랙 신설·주민참여 확대"
     }
   ],
   "gaps": "Foreign ownership rules for generation, KEPCO payment practice and curtailment compensation were not confirmed, so the ownership gate is not rated."

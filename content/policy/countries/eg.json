@@ -114,6 +114,21 @@
   "redFlags": [],
   "events": [
     {
+      "date": "2026-12-01",
+      "precision": "month",
+      "kind": "plan",
+      "effect": "positive",
+      "title": "Ministry of Industry launches Shams El-Senaa to put 1 GW of rooftop solar on 7,000 factories with subsidised loans",
+      "segments": [
+        "ci"
+      ],
+      "sources": [
+        "mi_eg_shams"
+      ],
+      "status": "active",
+      "detail": "Factories can borrow at a subsidised 14% interest rate to install rooftop solar, aiming to cut industrial energy costs and raise the renewable share of the power mix."
+    },
+    {
       "date": "2026-11-01",
       "precision": "month",
       "kind": "plan",
@@ -234,6 +249,15 @@
       "accessed": "2026-12-01",
       "kind": "secondary",
       "published": "2026-11-26"
+    },
+    {
+      "id": "mi_eg_shams",
+      "title": "MENA Weekly Round-Up: Egypt Eyes 1 GW Rooftop Solar with Financing Program",
+      "publisher": "Mercom India",
+      "url": "https://www.mercomindia.com/mena-weekly-round-up-egypt-eyes-1-gw-rooftop-solar-with-financing-program/",
+      "accessed": "2026-12-22",
+      "kind": "secondary",
+      "published": "2026-12-08"
     }
   ],
   "gaps": "EETC's payment record, currency conversion delays and grid connection times were not covered in detail by the sources reviewed."

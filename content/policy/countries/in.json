@@ -126,6 +126,22 @@
   "redFlags": [],
   "events": [
     {
+      "date": "2026-12-18",
+      "precision": "day",
+      "kind": "circular",
+      "effect": "mixed",
+      "title": "MNRE raises minimum solar module efficiency for the ALMM list in two steps from April 2027 and January 2029",
+      "segments": [
+        "utility",
+        "ci"
+      ],
+      "sources": [
+        "mi_in_almm"
+      ],
+      "status": "announced",
+      "detail": "Modules must meet the higher thresholds to be enlisted in ALMM List I."
+    },
+    {
       "date": "2026-11-23",
       "precision": "day",
       "kind": "decree",
@@ -546,6 +562,15 @@
       "url": "https://iclg.com/practice-areas/renewable-energy-laws-and-regulations/india",
       "accessed": "2026-12-09",
       "kind": "secondary"
+    },
+    {
+      "id": "mi_in_almm",
+      "title": "MNRE Raises Minimum Solar Module Efficiency Thresholds Under ALMM",
+      "publisher": "Mercom India",
+      "url": "https://www.mercomindia.com/mnre-raises-minimum-solar-module-efficiency-thresholds-under-almm/",
+      "accessed": "2026-12-22",
+      "kind": "secondary",
+      "published": "2026-12-18"
     }
   ],
   "gaps": "PPA terms, curtailment compensation and state-level open access rules were not covered by the sources reviewed."

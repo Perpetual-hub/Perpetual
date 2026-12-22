@@ -1,0 +1,21 @@
+# Update of 2026-12-22: policy news read in English, German and Korean (translated).
+EVENTS = [
+  ("DE", "2026-12-18", "law", "positive", "Bundesrat approves the EEG 2027 and grid connection package, leaving only EU state aid clearance", ["utility", "ci"],
+   ("ss_de_br27", "Bundesrat passes EEG 2027, associations urge Brussels to hurry", "Solarserver", "https://www.solarserver.de/2026/12/18/bundesrat-verabschiedet-eeg-2027-verbaende-mahnen-bruessel-zur-eile/", "2026-12-18", "s", "de", "Bundesrat verabschiedet EEG 2027 - Verbände mahnen Brüssel zur Eile"),
+   {"status": "announced", "detail": "State aid approval for the EEG 2023 expires at the end of the year. BDEW says new solar systems under 75 kW can be connected but grid operators may only pay zero support until the European Commission approves, and 2027 onshore wind and solar tender awards can only be issued after approval."}),
+  ("KR", "2026-12-21", "auction", "positive", "Last onshore wind fixed-price auction under the RPS opens 300 MW with a new public track", ["utility"],
+   ("et_kr_onw", "Last onshore wind auction under the RPS adds a public track and more resident participation", "Electric Times", "https://www.electimes.com/news/articleView.html?idxno=376336", "2026-12-21", "s", "ko", "RPS 마지막 육상풍력 입찰…공공트랙 신설·주민참여 확대"),
+   {"status": "active", "detail": "The Ministry of Climate, Energy and Environment offers about 300 MW, with 70 MW in a public-led track and 230 MW in the general track. The ceiling price is 162,552 won per MWh, and financial support for resident participation projects is expanded."}),
+  ("EG", "2026-12", "plan", "positive", "Ministry of Industry launches Shams El-Senaa to put 1 GW of rooftop solar on 7,000 factories with subsidised loans", ["ci"],
+   ("mi_eg_shams", "MENA Weekly Round-Up: Egypt Eyes 1 GW Rooftop Solar with Financing Program", "Mercom India", "https://www.mercomindia.com/mena-weekly-round-up-egypt-eyes-1-gw-rooftop-solar-with-financing-program/", "2026-12-08", "s"),
+   {"status": "active", "detail": "Factories can borrow at a subsidised 14% interest rate to install rooftop solar, aiming to cut industrial energy costs and raise the renewable share of the power mix."}),
+  ("DZ", "2026-12", "auction", "positive", "Sonelgaz tenders 300 MW of battery storage at three solar plants", ["utility"],
+   ("mi_dz_bess", "MENA Weekly Round-Up: Egypt Achieves Financial Close for 900 MW Wind Project", "Mercom India", "https://www.mercomindia.com/mena-weekly-round-up-egypt-achieves-financial-close-for-900-mw-wind-project/", "2026-12-15", "s"),
+   {"status": "active", "detail": "Sonelgaz-Énergies Renouvelables split the tender into three 100 MW lots at the 300 MW Foulia, 200 MW Tendla and 220 MW Leghrous solar plants, to support renewable integration and supply stability."}),
+  ("IN", "2026-12-18", "circular", "mixed", "MNRE raises minimum solar module efficiency for the ALMM list in two steps from April 2027 and January 2029", ["utility", "ci"],
+   ("mi_in_almm", "MNRE Raises Minimum Solar Module Efficiency Thresholds Under ALMM", "Mercom India", "https://www.mercomindia.com/mnre-raises-minimum-solar-module-efficiency-thresholds-under-almm/", "2026-12-18", "s"),
+   {"status": "announced", "detail": "Modules must meet the higher thresholds to be enlisted in ALMM List I."}),
+  ("BR", "2026-12-21", "decree", "positive", "Ministry of Mines and Energy sends the offshore wind regulation decree to the Casa Civil", ["utility"],
+   ("ce_br_offw", "MME sends offshore wind decree to the Casa Civil", "CanalEnergia", "https://www.canalenergia.com.br/noticias/53363416/mme-encaminha-decreto-da-eolica-offshore-a-casa-civil", "2026-12-21", "s", "pt", "MME encaminha decreto da eólica offshore à Casa Civil"),
+   {"status": "announced", "detail": "The sector has waited for the decree that sets the rules and guidelines for offshore wind since the law was signed on 11 January 2025."}),
+]

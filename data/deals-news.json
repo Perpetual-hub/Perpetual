@@ -1,5 +1,824 @@
 [
  {
+  "id": "news-4fd7952e310c187c",
+  "slug": "nadara-buys-four-spanish-wind-farms-of-about-100-mw-from-nuveen-infrastructure-4fd795",
+  "isSample": false,
+  "date": "2026-12-21",
+  "type": "M&A",
+  "status": "completed",
+  "title": "Nadara buys four Spanish wind farms of about 100 MW from Nuveen Infrastructure",
+  "technologies": [
+   "wind"
+  ],
+  "countries": [
+   "ES"
+  ],
+  "region": "Europe",
+  "buyers": [
+   {
+    "name": "Nadara",
+    "role": "acquirer"
+   }
+  ],
+  "sellers": [
+   {
+    "name": "Nuveen Infrastructure",
+    "role": "seller"
+   }
+  ],
+  "capacityMW": 98.7,
+  "summary": "Nadara completed the purchase of four operating onshore wind farms in Spain, close to 100 MW, from Nuveen Infrastructure.",
+  "details": "The portfolio is Barrax at 39.9 MW and Chinchilla at 27.3 MW in Albacete, La Escalereta II at 23.6 MW in Málaga and La Estancia at 7.9 MW in Cádiz. Nuveen had owned the assets since 2021.",
+  "context": "The deal lifts Nadara's installed capacity in Spain to over 1 GW in 2027, and the sites may later add solar and batteries.",
+  "sources": [
+   {
+    "publisher": "Energy Global",
+    "title": "Nadara acquires Spanish wind portfolio from Nuveen Infrastructure",
+    "url": "https://www.energyglobal.com/wind/21122026/nadara-acquires-spanish-wind-portfolio-from-nuveen-infrastructure/",
+    "retrievedAt": "2026-12-22"
+   }
+  ]
+ },
+ {
+  "id": "news-f8118243dc317fb1",
+  "slug": "oikocredit-lends-us-3-5-million-to-grips-energy-for-african-commercial-industrial-solar-f81182",
+  "isSample": false,
+  "date": "2026-12-18",
+  "type": "development finance",
+  "status": "completed",
+  "title": "Oikocredit lends US$3.5 million to GRIPS Energy for African Commercial & Industrial solar",
+  "technologies": [
+   "solar",
+   "storage"
+  ],
+  "countries": [
+   "SN",
+   "BW",
+   "ZM",
+   "UG"
+  ],
+  "region": "Multi-country",
+  "buyers": [
+   {
+    "name": "Oikocredit",
+    "role": "lender"
+   }
+  ],
+  "sellers": [
+   {
+    "name": "GRIPS Energy",
+    "role": "borrower"
+   }
+  ],
+  "value": {
+   "amount": 3500000,
+   "currency": "USD",
+   "usd": 3500000,
+   "disclosed": true
+  },
+  "capacityMW": 10,
+  "summary": "Oikocredit signed a US$3.5 million debt agreement with GRIPS Energy to grow its Commercial & Industrial solar and battery business in sub-Saharan Africa.",
+  "details": "The facility supports operating assets in Senegal, Botswana, Zambia and Uganda and funds new projects, with about 10 MW of solar across 20 business projects planned over the next 12 months.",
+  "context": "The aim is to help businesses cut reliance on grid power and diesel generation.",
+  "sources": [
+   {
+    "publisher": "SolarQuarter",
+    "title": "Oikocredit Invests USD 3.5 Million In GRIPS Energy To Expand C&I Solar Projects Across Africa",
+    "url": "https://solarquarter.com/2026/12/18/oikocredit-invests-usd-3-5-million-in-grips-energy-to-expand-ci-solar-projects-across-africa/",
+    "retrievedAt": "2026-12-22"
+   }
+  ]
+ },
+ {
+  "id": "news-4a1ae7778ca71ab6",
+  "slug": "positive-zero-buys-majority-of-125-mwp-amin-solar-plant-in-oman-from-marubeni-4a1ae7",
+  "isSample": false,
+  "date": "2026-12-18",
+  "type": "M&A",
+  "status": "completed",
+  "title": "Positive Zero buys majority of 125 MWp Amin solar plant in Oman from Marubeni",
+  "technologies": [
+   "solar"
+  ],
+  "countries": [
+   "OM"
+  ],
+  "region": "Middle East",
+  "buyers": [
+   {
+    "name": "Positive Zero",
+    "role": "acquirer"
+   }
+  ],
+  "sellers": [
+   {
+    "name": "Marubeni Corporation",
+    "role": "seller"
+   }
+  ],
+  "target": "Amin Renewable Energy Company SAOC",
+  "capacityMW": 125,
+  "summary": "Positive Zero acquired a majority stake in Amin Renewable Energy Company, owner of a 125 MWp solar plant near Nimr in Oman, from Marubeni.",
+  "details": "The plant sells power to Petroleum Development Oman under a long term power purchase agreement and generates about 340 GWh a year. OQ and Bahwan Renewable Energy Company are among the other shareholders.",
+  "context": "It is Positive Zero's largest single solar asset investment so far.",
+  "sources": [
+   {
+    "publisher": "SolarQuarter",
+    "title": "Positive Zero Acquires Majority Stake In 125 MWp Operational Solar Plant In Oman",
+    "url": "https://solarquarter.com/2026/12/18/positive-zero-acquires-majority-stake-in-125-mwp-operational-solar-plant-in-oman/",
+    "retrievedAt": "2026-12-22"
+   }
+  ]
+ },
+ {
+  "id": "news-98649e5aabf000fd",
+  "slug": "iberdrola-agrees-to-buy-403-mw-greek-wind-portfolio-from-aer-sole-ir-98649e",
+  "isSample": false,
+  "date": "2026-12-18",
+  "type": "M&A",
+  "status": "announced",
+  "title": "Iberdrola agrees to buy 403 MW Greek wind portfolio from Aer Soléir",
+  "technologies": [
+   "wind"
+  ],
+  "countries": [
+   "GR"
+  ],
+  "region": "Europe",
+  "buyers": [
+   {
+    "name": "Iberdrola",
+    "role": "acquirer"
+   }
+  ],
+  "sellers": [
+   {
+    "name": "Aer Soléir",
+    "role": "seller"
+   }
+  ],
+  "capacityMW": 403,
+  "summary": "Iberdrola agreed to buy a 403 MW onshore wind portfolio in Greece from Aer Soléir, of which 360 MW is operating.",
+  "details": "The assets are the Vermio 293 MW, Mesokorfi 36 MW and Koukouras 31 MW wind farms plus Panachaiko III at 43 MW, due online in 2028. The deal nearly doubles Iberdrola's Greek capacity to 847 MW.",
+  "context": "Iberdrola would become Greece's second largest wind producer by installed capacity.",
+  "sources": [
+   {
+    "publisher": "ESG Today",
+    "title": "Iberdrola Acquires More than 400 MW of Wind Capacity in Greece",
+    "url": "https://www.esgtoday.com/iberdrola-acquires-more-than-400-mw-of-wind-capacity-in-greece/",
+    "retrievedAt": "2026-12-22"
+   }
+  ]
+ },
+ {
+  "id": "news-12035a5b9c2e9695",
+  "slug": "edp-agrees-to-sell-49-of-its-469-mwdc-iberian-distributed-solar-portfolio-to-an-ares-fund-12035a",
+  "isSample": false,
+  "date": "2026-12-18",
+  "type": "M&A",
+  "status": "announced",
+  "title": "EDP agrees to sell 49% of its 469 MWdc Iberian distributed solar portfolio to an Ares fund",
+  "technologies": [
+   "solar"
+  ],
+  "countries": [
+   "ES",
+   "PT"
+  ],
+  "region": "Multi-country",
+  "buyers": [
+   {
+    "name": "Ares Infrastructure",
+    "role": "acquirer"
+   }
+  ],
+  "sellers": [
+   {
+    "name": "EDP Comercial",
+    "role": "seller"
+   }
+  ],
+  "stakePct": 49,
+  "value": {
+   "amount": 100000000,
+   "currency": "EUR",
+   "disclosed": true
+  },
+  "capacityMW": 469,
+  "summary": "EDP, through EDP Comercial, agreed to sell 49% of its distributed solar portfolio in Spain and Portugal to an Ares Infrastructure fund for €100 million.",
+  "details": "The portfolio has 469 MWdc of operating self consumption systems serving business customers and energy communities under long term revenue contracts. EDP keeps control and management of the assets.",
+  "context": "The portfolio includes a 10.3 MWp plant just commissioned for Exide in Manzanares. The report was read in Spanish.",
+  "sources": [
+   {
+    "publisher": "El Periódico de la Energía",
+    "title": "EDP vende a Ares el 49% de su cartera de autoconsumo solar en España y Portugal por 100 millones",
+    "url": "https://elperiodicodelaenergia.com/edp-vende-a-ares-el-49-de-su-cartera-de-autoconsumo-solar-en-espana-y-portugal-por-100-millones/",
+    "retrievedAt": "2026-12-22"
+   }
+  ]
+ },
+ {
+  "id": "news-17428e1e3ca4bfd2",
+  "slug": "solarcentury-africa-closes-financing-for-59-mwp-mailo-3-solar-in-zambia-17428e",
+  "isSample": false,
+  "date": "2026-12-17",
+  "type": "project finance",
+  "status": "completed",
+  "title": "Solarcentury Africa closes financing for 59 MWp Mailo 3 solar in Zambia",
+  "technologies": [
+   "solar"
+  ],
+  "countries": [
+   "ZM"
+  ],
+  "region": "Africa",
+  "buyers": [
+   {
+    "name": "Standard Bank South Africa",
+    "role": "lender"
+   },
+   {
+    "name": "FMO",
+    "role": "lender"
+   }
+  ],
+  "sellers": [
+   {
+    "name": "Solarcentury Africa",
+    "role": "borrower"
+   }
+  ],
+  "target": "Mailo 3",
+  "capacityMW": 59,
+  "summary": "Solarcentury Africa reached financial close on the third phase of its Mailo solar plant in Zambia, adding about 59 MWp.",
+  "details": "The phase is funded through Solarcentury Africa's new loan facility with Standard Bank South Africa, partly syndicated to FMO and announced in November 2026. Once built the plant will total about 119 MWp, including 59.5 MWp already operating.",
+  "context": "Construction of the third phase is expected to start shortly.",
+  "sources": [
+   {
+    "publisher": "SolarQuarter",
+    "title": "Solarcentury Africa Achieves Financial Close For 59 MWp Mailo 3 Solar Project In Zambia",
+    "url": "https://solarquarter.com/2026/12/17/solarcentury-africa-achieves-financial-close-for-59-mwp-mailo-3-solar-project-in-zambia/",
+    "retrievedAt": "2026-12-22"
+   }
+  ]
+ },
+ {
+  "id": "news-4e40c478b3005aff",
+  "slug": "alcazar-energy-holds-341-million-first-close-of-its-third-renewables-fund-4e40c4",
+  "isSample": false,
+  "date": "2026-12-17",
+  "type": "fund close",
+  "status": "announced",
+  "title": "Alcazar Energy holds €341 million first close of its third renewables fund",
+  "technologies": [
+   "solar",
+   "wind"
+  ],
+  "countries": [],
+  "region": "Global",
+  "buyers": [
+   {
+    "name": "European Bank for Reconstruction and Development",
+    "role": "investor"
+   },
+   {
+    "name": "European Investment Bank",
+    "role": "investor"
+   },
+   {
+    "name": "International Finance Corporation",
+    "role": "investor"
+   },
+   {
+    "name": "The Arab Energy Fund",
+    "role": "investor"
+   },
+   {
+    "name": "DEG",
+    "role": "investor"
+   },
+   {
+    "name": "Development Bank of Austria",
+    "role": "investor"
+   }
+  ],
+  "sellers": [
+   {
+    "name": "Alcazar Energy Partners",
+    "role": "fund manager"
+   }
+  ],
+  "target": "Alcazar Energy Partners III",
+  "value": {
+   "amount": 341000000,
+   "currency": "EUR",
+   "disclosed": true
+  },
+  "summary": "Alcazar Energy raised €341 million at the first close of Alcazar Energy Partners III, which targets €850 million.",
+  "details": "A further €82 million of conditional commitments from existing investors would take it halfway to target. The fund will build and run utility scale wind and solar in Eastern Europe, Türkiye, North Africa and Central Asia.",
+  "context": "Alcazar says more than 90% of current commitments come from existing investors, and its pipeline is about 3.4 GW.",
+  "sources": [
+   {
+    "publisher": "ESG Today",
+    "title": "Alcazar Energy Raises $365 Million for New Renewable Energy Infrastructure Fund",
+    "url": "https://www.esgtoday.com/alcazar-energy-raises-365-million-for-new-renewable-energy-infrastructure-fund/",
+    "retrievedAt": "2026-12-22"
+   }
+  ]
+ },
+ {
+  "id": "news-d1b6c0afe120411d",
+  "slug": "octopus-energy-generation-buys-250-mw-of-solar-farms-in-california-and-illinois-d1b6c0",
+  "isSample": false,
+  "date": "2026-12-17",
+  "type": "M&A",
+  "status": "completed",
+  "title": "Octopus Energy Generation buys 250 MW of solar farms in California and Illinois",
+  "technologies": [
+   "solar",
+   "storage"
+  ],
+  "countries": [
+   "US"
+  ],
+  "region": "North America",
+  "buyers": [
+   {
+    "name": "Octopus Energy Generation",
+    "role": "acquirer"
+   }
+  ],
+  "capacityMW": 250,
+  "summary": "Octopus Energy Generation bought two US solar farms totalling 250 MW through its Sky fund.",
+  "details": "They are a 67 MW California farm with 200 MWh of batteries, Octopus's first US storage investment, and a 183 MW operating farm in Illinois. The sellers were not named.",
+  "context": "Octopus plans to invest US$2 billion in US clean energy by 2030.",
+  "sources": [
+   {
+    "publisher": "ESG Today",
+    "title": "Octopus Expands U.S. Clean Energy Footprint with Acquisition of California, Illinois Solar Farms",
+    "url": "https://www.esgtoday.com/octopus-expands-u-s-clean-energy-footprint-with-acquisition-of-two-new-solar-farms/",
+    "retrievedAt": "2026-12-22"
+   }
+  ]
+ },
+ {
+  "id": "news-b3cf84740da3f347",
+  "slug": "ocean-winds-agrees-to-take-50-of-pge-s-1-3-gw-baltica-9-offshore-wind-project-b3cf84",
+  "isSample": false,
+  "date": "2026-12-17",
+  "type": "joint venture",
+  "status": "announced",
+  "title": "Ocean Winds agrees to take 50% of PGE's 1.3 GW Baltica 9+ offshore wind project",
+  "technologies": [
+   "wind"
+  ],
+  "countries": [
+   "PL"
+  ],
+  "region": "Europe",
+  "buyers": [
+   {
+    "name": "Ocean Winds",
+    "role": "acquirer"
+   }
+  ],
+  "sellers": [
+   {
+    "name": "PGE Baltica",
+    "role": "seller"
+   }
+  ],
+  "target": "Baltica 9+",
+  "stakePct": 50,
+  "capacityMW": 1300,
+  "summary": "Ocean Winds, the EDPR and Engie joint venture, will buy 50% of the companies developing PGE's 1.3 GW Baltica 9+ offshore wind project in the Polish Baltic.",
+  "details": "The fixed bottom project combines Baltica 9 at about 1 GW and Baltica + at about 0.3 GW, both of which won contracts for difference in Poland's first offshore wind auction in December 2025. The partners will develop, build and run it together.",
+  "context": "Commercial operation is planned for the end of 2032 with at least 45% local content. The report was read in Spanish.",
+  "sources": [
+   {
+    "publisher": "El Periódico de la Energía",
+    "title": "Ocean Winds compra el 50% del proyecto eólico marino Baltica 9+ de PGE, de 1,3 GW, en el Báltico polaco",
+    "url": "https://elperiodicodelaenergia.com/ocean-winds-compra-el-50-del-proyecto-eolico-marino-baltica-9-de-pge-de-1-3-gw-en-el-baltico-polaco/",
+    "retrievedAt": "2026-12-22"
+   }
+  ]
+ },
+ {
+  "id": "news-00e95ffb47c59ad7",
+  "slug": "virya-energy-and-les-saules-join-a-15-million-capital-increase-in-lhyfe-00e95f",
+  "isSample": false,
+  "date": "2026-12-17",
+  "type": "equity raise",
+  "status": "announced",
+  "title": "Virya Energy and Les Saules join a €15 million capital increase in Lhyfe",
+  "technologies": [
+   "hydrogen"
+  ],
+  "countries": [
+   "FR"
+  ],
+  "region": "Europe",
+  "buyers": [
+   {
+    "name": "Virya Energy",
+    "role": "investor"
+   },
+   {
+    "name": "Les Saules",
+    "role": "investor"
+   }
+  ],
+  "sellers": [
+   {
+    "name": "Lhyfe",
+    "role": "issuer"
+   }
+  ],
+  "target": "Lhyfe",
+  "value": {
+   "amount": 15000000,
+   "currency": "EUR",
+   "disclosed": true
+  },
+  "summary": "French renewable hydrogen producer Lhyfe is raising €15 million in new capital from Virya Energy and its historic shareholder Les Saules.",
+  "details": "After the deal Virya Energy, the wind and solar producer owned by the Colruyt family, will hold 5.42% and Les Saules 17.5%. It follows a €21 million investment by Messer in four Lhyfe sites a few days earlier.",
+  "context": "It is the second large investment in Lhyfe within a few days. The report was read in French.",
+  "sources": [
+   {
+    "publisher": "GreenUnivers",
+    "title": "Le producteur EnR détenu par Colruyt investit dans Lhyfe",
+    "url": "https://www.greenunivers.com/2026/12/le-producteur-enr-de-colruyt-investit-dans-lhyfe-442119/",
+    "retrievedAt": "2026-12-22"
+   }
+  ]
+ },
+ {
+  "id": "news-8164766f8b6dbe12",
+  "slug": "acwa-signs-25-year-ppa-with-pln-for-100-mwac-kedungombo-floating-solar-816476",
+  "isSample": false,
+  "date": "2026-12-16",
+  "type": "PPA",
+  "status": "completed",
+  "title": "ACWA signs 25-year PPA with PLN for 100 MWac Kedungombo floating solar",
+  "technologies": [
+   "solar"
+  ],
+  "countries": [
+   "ID"
+  ],
+  "region": "Asia",
+  "buyers": [
+   {
+    "name": "PT PLN (Persero)",
+    "role": "offtaker"
+   }
+  ],
+  "sellers": [
+   {
+    "name": "PT Hijaunesia Acwa Kedungombo",
+    "role": "seller"
+   },
+   {
+    "name": "ACWA",
+    "role": "developer"
+   }
+  ],
+  "target": "Kedungombo Floating Solar PV Power Plant",
+  "capacityMW": 100,
+  "summary": "ACWA signed a 25-year power purchase agreement with PLN for the 100 MWac Kedungombo floating solar plant in Central Java.",
+  "details": "The project company is owned 51% by PLN Indonesia Power, 44% by ACWA and 5% by Perum Jasa Tirta I. ACWA was selected through the Hijaunesia 2023 partner tender, and PLN issued a letter of intent on 7 August 2026.",
+  "context": "The agreement was signed at the New Asia Forum in Bali, with PLN's president director and ACWA's founder present.",
+  "sources": [
+   {
+    "publisher": "SolarQuarter",
+    "title": "ACWA Signs 25-Year PPA With PLN For 100 MW Floating Solar Project In Indonesia",
+    "url": "https://solarquarter.com/2026/12/16/acwa-signs-25-year-ppa-with-pln-for-100-mw-floating-solar-project-in-indonesia/",
+    "retrievedAt": "2026-12-22"
+   }
+  ]
+ },
+ {
+  "id": "news-191b37e1bf84c52a",
+  "slug": "fervo-gets-conditional-us-4-8-billion-doe-loan-commitment-for-cape-station-geothermal-191b37",
+  "isSample": false,
+  "date": "2026-12-16",
+  "type": "project finance",
+  "status": "announced",
+  "title": "Fervo gets conditional US$4.8 billion DOE loan commitment for Cape Station geothermal",
+  "technologies": [
+   "geothermal"
+  ],
+  "countries": [
+   "US"
+  ],
+  "region": "North America",
+  "buyers": [
+   {
+    "name": "U.S. Department of Energy",
+    "role": "lender"
+   }
+  ],
+  "sellers": [
+   {
+    "name": "Fervo Energy",
+    "role": "borrower"
+   }
+  ],
+  "target": "Cape Station",
+  "value": {
+   "amount": 4800000000,
+   "currency": "USD",
+   "usd": 4800000000,
+   "disclosed": true
+  },
+  "capacityMW": 1000,
+  "summary": "Fervo Energy secured a conditional commitment for a loan of up to US$4.8 billion from the US Department of Energy to expand its Cape Station project in Utah.",
+  "details": "The commitment covers US$4.3 billion of eligible project costs and up to US$500 million of capitalised interest during construction. Fervo plans to scale the enhanced geothermal project to 1 GW and calls it the largest geothermal financing commitment ever.",
+  "context": "Fervo uses horizontal drilling and fibre optic sensing from the oil and gas industry to develop enhanced geothermal systems.",
+  "sources": [
+   {
+    "publisher": "ESG Today",
+    "title": "Fervo Scores $4.8 Billion Loan Commitment from U.S. DOE to Scale Geothermal Energy Project",
+    "url": "https://www.esgtoday.com/fervo-scores-4-8-billion-loan-commitment-from-u-s-doe-to-scale-geothermal-energy-project/",
+    "retrievedAt": "2026-12-22"
+   }
+  ]
+ },
+ {
+  "id": "news-b5a6f37b15de93e9",
+  "slug": "headwater-energy-closes-financing-for-107-mwdc-sleepy-creek-solar-in-north-carolina-b5a6f3",
+  "isSample": false,
+  "date": "2026-12-15",
+  "type": "project finance",
+  "status": "completed",
+  "title": "Headwater Energy closes financing for 107 MWdc Sleepy Creek solar in North Carolina",
+  "technologies": [
+   "solar"
+  ],
+  "countries": [
+   "US"
+  ],
+  "region": "North America",
+  "buyers": [
+   {
+    "name": "Pinnacle Financial Partners",
+    "role": "lead arranger"
+   },
+   {
+    "name": "Monarch Private Capital",
+    "role": "tax credit investor"
+   }
+  ],
+  "sellers": [
+   {
+    "name": "Headwater Energy",
+    "role": "developer"
+   }
+  ],
+  "target": "Sleepy Creek Solar",
+  "capacityMW": 107.25,
+  "summary": "Headwater Energy reached financial close on the 107.25 MWdc Sleepy Creek Solar project in Bladen County, North Carolina.",
+  "details": "Pinnacle Financial Partners is lead arranger for a bank syndicate providing construction and permanent debt, and Monarch Private Capital brings tax credit investment. The close moves the project towards construction.",
+  "context": "The utility scale project is meant to add renewable generation to meet long term demand in the region.",
+  "sources": [
+   {
+    "publisher": "SolarQuarter",
+    "title": "Headwater Energy, Monarch Private Capital and Pinnacle Financial Partners Achieve Financial Close for 107.25 MW Solar Project In North Carolina",
+    "url": "https://solarquarter.com/2026/12/15/headwater-energy-monarch-private-capital-and-pinnacle-financial-partners-achieve-financial-close-for-107-25-mw-solar-project-in-north-carolina/",
+    "retrievedAt": "2026-12-22"
+   }
+  ]
+ },
+ {
+  "id": "news-c869029e5c080bc8",
+  "slug": "mulilo-reaches-financial-close-on-77-mw-rooikoppies-battery-in-south-africa-c86902",
+  "isSample": false,
+  "date": "2026-12-15",
+  "type": "project finance",
+  "status": "completed",
+  "title": "Mulilo reaches financial close on 77 MW Rooikoppies battery in South Africa",
+  "technologies": [
+   "storage"
+  ],
+  "countries": [
+   "ZA"
+  ],
+  "region": "Africa",
+  "sellers": [
+   {
+    "name": "Mulilo",
+    "role": "developer"
+   }
+  ],
+  "target": "Rooikoppies BESS",
+  "capacityMW": 77,
+  "summary": "Mulilo has reached financial close on its 77 MW Rooikoppies battery energy storage project in South Africa.",
+  "details": "The close lets the project move towards construction and operation. The report does not name the lenders or the amount raised.",
+  "context": "South Africa is adding utility scale batteries to integrate more solar and wind and ease supply pressure.",
+  "sources": [
+   {
+    "publisher": "SolarQuarter",
+    "title": "Mulilo Achieves Financial Close for 77 MW Rooikoppies Battery Storage Project in South Africa",
+    "url": "https://solarquarter.com/2026/12/15/mulilo-achieves-financial-close-for-77-mw-rooikoppies-battery-storage-project-in-south-africa/",
+    "retrievedAt": "2026-12-22"
+   }
+  ]
+ },
+ {
+  "id": "news-3dd87fd6fcfb9ce8",
+  "slug": "bluewave-closes-us-149-million-for-12-community-solar-projects-in-massachusetts-and-new-yo-3dd87f",
+  "isSample": false,
+  "date": "2026-12-15",
+  "type": "project finance",
+  "status": "completed",
+  "title": "BlueWave closes US$149 million for 12 community solar projects in Massachusetts and New York",
+  "technologies": [
+   "solar",
+   "storage"
+  ],
+  "countries": [
+   "US"
+  ],
+  "region": "North America",
+  "buyers": [
+   {
+    "name": "KeyBank",
+    "role": "preferred equity investor"
+   }
+  ],
+  "sellers": [
+   {
+    "name": "BlueWave",
+    "role": "sponsor"
+   }
+  ],
+  "value": {
+   "amount": 149000000,
+   "currency": "USD",
+   "usd": 149000000,
+   "disclosed": true
+  },
+  "capacityMW": 54,
+  "summary": "BlueWave closed US$149 million of commitments from a tax credit buyer and KeyBank for 12 community solar projects.",
+  "details": "The portfolio has 54 MW of solar and 27 MWh of storage. Five Massachusetts projects are agrivoltaic sites in the SMART programme and seven New York projects use the VDER programme. Parent company Axium Infrastructure also supported the financing.",
+  "context": "The New York projects earn credits under the Value of Distributed Energy Resources programme, while the Massachusetts ones are agrivoltaic.",
+  "sources": [
+   {
+    "publisher": "Mercom India",
+    "title": "BlueWave Secures $149 Million Financing for Community Solar Portfolio",
+    "url": "https://www.mercomindia.com/bluewave-secures-149-million-financing-for-community-solar-portfolio/",
+    "retrievedAt": "2026-12-22"
+   }
+  ]
+ },
+ {
+  "id": "news-e365785ecc8ae4f4",
+  "slug": "drax-agrees-to-sell-its-25-of-lyceum-solar-to-glil-for-65-million-e36578",
+  "isSample": false,
+  "date": "2026-12-15",
+  "type": "M&A",
+  "status": "announced",
+  "title": "Drax agrees to sell its 25% of Lyceum Solar to GLIL for £65 million",
+  "technologies": [
+   "solar"
+  ],
+  "countries": [
+   "GB"
+  ],
+  "region": "Europe",
+  "buyers": [
+   {
+    "name": "GLIL",
+    "role": "acquirer"
+   }
+  ],
+  "sellers": [
+   {
+    "name": "Drax",
+    "role": "seller"
+   }
+  ],
+  "target": "Lyceum Solar Limited",
+  "stakePct": 25,
+  "value": {
+   "amount": 65000000,
+   "currency": "GBP",
+   "disclosed": true
+  },
+  "capacityMW": 103,
+  "summary": "Drax agreed to sell its 25% interest in the Lyceum Solar joint venture to GLIL for £65 million, with GLIL also taking on about £65 million of net debt.",
+  "details": "Drax's interest represents 103 MW of operating solar. GLIL already owns the other 75% and will take full control. Drax got the stake through its purchase of Bluefield Solar Income Fund, effective 31 July 2026, and then received an unsolicited offer.",
+  "context": "GLIL is an investment vehicle set up by and for UK pension funds.",
+  "sources": [
+   {
+    "publisher": "Mercom India",
+    "title": "Drax to Sell 25% Stake in Lyceum Solar to GLIL",
+    "url": "https://www.mercomindia.com/drax-to-sell-25-percent-stake-in-lyceum-solar-to-glil/",
+    "retrievedAt": "2026-12-22"
+   }
+  ]
+ },
+ {
+  "id": "news-222ba6a6f3ab5163",
+  "slug": "european-energy-closes-181-million-of-debt-for-holsted-and-glejbjerg-solar-in-denmark-222ba6",
+  "isSample": false,
+  "date": "2026-12-15",
+  "type": "project finance",
+  "status": "completed",
+  "title": "European Energy closes €181 million of debt for Holsted and Glejbjerg solar in Denmark",
+  "technologies": [
+   "solar",
+   "storage"
+  ],
+  "countries": [
+   "DK"
+  ],
+  "region": "Europe",
+  "sellers": [
+   {
+    "name": "European Energy",
+    "role": "borrower"
+   }
+  ],
+  "target": "Holsted Solar Park P/S",
+  "value": {
+   "amount": 181000000,
+   "currency": "EUR",
+   "disclosed": true
+  },
+  "capacityMW": 323,
+  "summary": "European Energy reached financial close on €181 million of long term non recourse project debt for Holsted Solar Park P/S.",
+  "details": "The company owns the operating 175 MW Holsted and 148 MW Glejbjerg solar parks in Vejen Municipality, 323 MW in all. An 87 MW and 351 MWh battery is planned on the site.",
+  "context": "European Energy expects the cluster to be the largest solar and storage site in the Nordic region once the battery is built.",
+  "sources": [
+   {
+    "publisher": "Mercom India",
+    "title": "European Energy Secures $197 Million Financing for Danish Solar Portfolio",
+    "url": "https://www.mercomindia.com/european-energy-secures-197-million-financing-danish-solar-portfolio/",
+    "retrievedAt": "2026-12-22"
+   }
+  ]
+ },
+ {
+  "id": "news-1b5ed05f980e54bc",
+  "slug": "arevon-closes-us-566-million-for-250-mw-cormorant-battery-in-california-1b5ed0",
+  "isSample": false,
+  "date": "2026-12-15",
+  "type": "project finance",
+  "status": "completed",
+  "title": "Arevon closes US$566 million for 250 MW Cormorant battery in California",
+  "technologies": [
+   "storage"
+  ],
+  "countries": [
+   "US"
+  ],
+  "region": "North America",
+  "buyers": [
+   {
+    "name": "CIBC",
+    "role": "coordinating lead arranger"
+   },
+   {
+    "name": "Crédit Agricole CIB",
+    "role": "coordinating lead arranger"
+   },
+   {
+    "name": "Intesa Sanpaolo",
+    "role": "coordinating lead arranger"
+   },
+   {
+    "name": "National Bank of Canada",
+    "role": "coordinating lead arranger"
+   }
+  ],
+  "sellers": [
+   {
+    "name": "Arevon Energy",
+    "role": "borrower"
+   }
+  ],
+  "target": "Cormorant Energy Storage Project",
+  "value": {
+   "amount": 566000000,
+   "currency": "USD",
+   "usd": 566000000,
+   "disclosed": true
+  },
+  "capacityMW": 250,
+  "summary": "Arevon closed about US$566 million of financing for its 250 MW and 1,000 MWh Cormorant Energy Storage Project in Daly City, California.",
+  "details": "The package includes a US$202.5 million construction to term loan, a US$149.4 million tax equity bridge loan, a US$174.8 million tax credit bridge loan and a US$39.5 million letter of credit facility. The project has a long term offtake agreement with MCE.",
+  "context": "The deal brings Arevon's cumulative project financings to US$5.8 billion.",
+  "sources": [
+   {
+    "publisher": "PR Newswire",
+    "title": "Arevon Closes $566 Million in Financing for its 1,000 Megawatt-Hour Cormorant Energy Storage Project in California",
+    "url": "https://www.prnewswire.com/news-releases/arevon-closes-566-million-in-financing-for-its-1-000-megawatt-hour-cormorant-energy-storage-project-in-california-302967352.html",
+    "retrievedAt": "2026-12-22"
+   }
+  ]
+ },
+ {
   "id": "news-dbcde270f60d968c",
   "slug": "equitix-closes-uk-electricity-storage-fund-at-506-million-dbcde2",
   "isSample": false,
@@ -136,6 +955,193 @@
     "title": "Scatec has reached financial close and starts construction of battery storage project in South Africa",
     "url": "https://www.renewableenergymagazine.com/storage/scatec-has-reached-financial-close-and-starts-20261214",
     "retrievedAt": "2026-12-14"
+   }
+  ]
+ },
+ {
+  "id": "news-957fb240f7dc52e0",
+  "slug": "alternergy-adds-php-876-million-of-debt-for-its-128-mw-tanay-wind-farm-957fb2",
+  "isSample": false,
+  "date": "2026-12-14",
+  "type": "project finance",
+  "status": "completed",
+  "title": "Alternergy adds PHP 876 million of debt for its 128 MW Tanay wind farm",
+  "technologies": [
+   "wind"
+  ],
+  "countries": [
+   "PH"
+  ],
+  "region": "Asia",
+  "buyers": [
+   {
+    "name": "Bank of the Philippine Islands",
+    "role": "lender"
+   },
+   {
+    "name": "Security Bank Corporation",
+    "role": "lender"
+   }
+  ],
+  "sellers": [
+   {
+    "name": "Alternergy Holdings Corporation",
+    "role": "borrower"
+   }
+  ],
+  "target": "Tanay Wind Power Farm",
+  "value": {
+   "amount": 876000000,
+   "currency": "PHP",
+   "disclosed": true
+  },
+  "capacityMW": 128,
+  "summary": "Alternergy secured an extra PHP 876 million from BPI and Security Bank for the Tanay wind farm in Rizal, taking total financing to about PHP 8.88 billion.",
+  "details": "The new facility was signed on 14 December and will fund the remaining turbine work, raising the planned capacity by 16 MW from 112 MW to 128 MW. The project first secured PHP 8 billion of financing in May 2024.",
+  "context": "The wind farm will supply renewable power to the Luzon grid.",
+  "sources": [
+   {
+    "publisher": "SolarQuarter",
+    "title": "Alternergy Secures PHP 876 Million Additional Financing for 128 MW Tanay Wind Farm",
+    "url": "https://solarquarter.com/2026/12/14/alternergy-secures-php-876-million-additional-financing-for-128-mw-tanay-wind-farm/",
+    "retrievedAt": "2026-12-22"
+   }
+  ]
+ },
+ {
+  "id": "news-a441930d2c6be4c2",
+  "slug": "amea-power-secures-us-326-million-for-two-egyptian-battery-projects-of-750-mw-a44193",
+  "isSample": false,
+  "date": "2026-12-14",
+  "type": "project finance",
+  "status": "completed",
+  "title": "AMEA Power secures US$326 million for two Egyptian battery projects of 750 MW",
+  "technologies": [
+   "storage"
+  ],
+  "countries": [
+   "EG"
+  ],
+  "region": "Africa",
+  "buyers": [
+   {
+    "name": "European Bank for Reconstruction and Development",
+    "role": "mandated lead arranger"
+   },
+   {
+    "name": "ILX Funds",
+    "role": "lender"
+   },
+   {
+    "name": "Commercial International Bank",
+    "role": "lender"
+   },
+   {
+    "name": "Clean Technology Fund",
+    "role": "concessional lender"
+   }
+  ],
+  "sellers": [
+   {
+    "name": "AMEA Power",
+    "role": "borrower"
+   }
+  ],
+  "value": {
+   "amount": 326000000,
+   "currency": "USD",
+   "usd": 326000000,
+   "disclosed": true
+  },
+  "capacityMW": 750,
+  "summary": "AMEA Power has secured US$326 million for two standalone battery projects in Egypt totalling 750 MW and 1,500 MWh, arranged by the EBRD.",
+  "details": "ILX Funds and Commercial International Bank join the package with concessional funding from the Clean Technology Fund. The larger Nefertiti project near Benban Solar Park is 500 MW and 1,000 MWh with an estimated cost of US$296 million.",
+  "context": "The projects will be Egypt's first large standalone battery storage plants and are meant to support grid stability as more renewables connect.",
+  "sources": [
+   {
+    "publisher": "SolarQuarter",
+    "title": "AMEA Power Secures US$326 Million Financing For 750 MW/1,500 MWh Battery Storage Projects In Egypt",
+    "url": "https://solarquarter.com/2026/12/14/amea-power-secures-us326-million-financing-for-750-mw-1500-mwh-battery-storage-projects-in-egypt/",
+    "retrievedAt": "2026-12-22"
+   }
+  ]
+ },
+ {
+  "id": "news-4fd0c667585aca66",
+  "slug": "zephyrus-raises-nis-301-million-by-expanding-its-listed-series-a-bonds-4fd0c6",
+  "isSample": false,
+  "date": "2026-12-14",
+  "type": "refinancing",
+  "status": "completed",
+  "title": "Zephyrus raises NIS 301 million by expanding its listed Series A bonds",
+  "technologies": [
+   "solar",
+   "storage"
+  ],
+  "countries": [
+   "RO"
+  ],
+  "region": "Europe",
+  "sellers": [
+   {
+    "name": "Zephyrus",
+    "role": "issuer"
+   }
+  ],
+  "value": {
+   "amount": 301000000,
+   "currency": "ILS",
+   "disclosed": true
+  },
+  "summary": "Zephyrus accepted about NIS 301 million of orders in an institutional tender to expand its listed Series A bonds, with demand at twice the amount offered.",
+  "details": "The proceeds support its European growth, including completing the purchase of a Romanian platform agreed last month with about 766 MW of solar and 390 MWh of storage.",
+  "context": "The company expects to enter a large construction and delivery phase over the coming year.",
+  "sources": [
+   {
+    "publisher": "SolarQuarter",
+    "title": "Zephyrus Raises NIS 301 Million Through Series A Bond Expansion To Support European Renewable Energy Growth",
+    "url": "https://solarquarter.com/2026/12/14/zephyrus-raises-nis-301-million-through-series-a-bond-expansion-to-support-european-renewable-energy-growth/",
+    "retrievedAt": "2026-12-22"
+   }
+  ]
+ },
+ {
+  "id": "news-3a1f9bb507c96b58",
+  "slug": "hk-power-buys-27-mwdc-net-metered-solar-portfolio-in-pennsylvania-from-prospect14-3a1f9b",
+  "isSample": false,
+  "date": "2026-12-14",
+  "type": "M&A",
+  "status": "completed",
+  "title": "HK Power buys 27 MWdc net metered solar portfolio in Pennsylvania from Prospect14",
+  "technologies": [
+   "solar"
+  ],
+  "countries": [
+   "US"
+  ],
+  "region": "North America",
+  "buyers": [
+   {
+    "name": "HK Power",
+    "role": "acquirer"
+   }
+  ],
+  "sellers": [
+   {
+    "name": "Prospect14",
+    "role": "seller"
+   }
+  ],
+  "capacityMW": 27,
+  "summary": "HK Power, backed by Apricus Generation, acquired a 27 MWdc portfolio of net energy metered solar projects in Pennsylvania from Prospect14.",
+  "details": "HK Power will take the projects through the remaining development to ready to build, then financing and construction. All will be net metered under Pennsylvania's Alternative Energy Portfolio Standards Act.",
+  "context": "It adds to a Pennsylvania portfolio HK Power bought in June 2026.",
+  "sources": [
+   {
+    "publisher": "PR Newswire",
+    "title": "HK Power Expands Pennsylvania Footprint with Acquisition of 27 MWdc Net Energy Metering Solar Portfolio from Prospect14",
+    "url": "https://www.prnewswire.com/news-releases/hk-power-expands-pennsylvania-footprint-with-acquisition-of-27-mwdc-net-energy-metering-solar-portfolio-from-prospect14-302966644.html",
+    "retrievedAt": "2026-12-22"
    }
   ]
  },
@@ -956,6 +1962,42 @@
     "title": "Wunder Announces Follow-on $200 Million Partnership with ClearGen and CBRE Investment Management to Scale Up Commercial Solar",
     "url": "https://www.prnewswire.com/news-releases/wunder-announces-follow-on-200-million-partnership-with-cleargen-and-cbre-investment-management-to-scale-up-commercial-solar-302958479.html",
     "retrievedAt": "2026-12-14"
+   }
+  ]
+ },
+ {
+  "id": "news-5347197068b11b81",
+  "slug": "j-power-agrees-to-buy-49-of-vietnamese-rooftop-solar-firm-ttc-energy-534719",
+  "isSample": false,
+  "date": "2026-12-07",
+  "type": "M&A",
+  "status": "announced",
+  "title": "J-POWER agrees to buy 49% of Vietnamese rooftop solar firm TTC Energy",
+  "technologies": [
+   "solar"
+  ],
+  "countries": [
+   "VN"
+  ],
+  "region": "Asia",
+  "buyers": [
+   {
+    "name": "J-POWER",
+    "role": "acquirer"
+   }
+  ],
+  "target": "TTC Energy Joint Stock Company",
+  "stakePct": 49,
+  "capacityMW": 70,
+  "summary": "J-POWER has agreed to buy a 49% stake in TTC Energy, which owns a 70 MWp rooftop solar portfolio in Vietnam.",
+  "details": "TTC Energy installs and owns rooftop systems at factories and commercial sites, mainly around Ho Chi Minh City, and sells the power directly to host companies. 63 MWp is operating across 128 contracts. Completion is expected in June 2027, after which J-POWER will appoint a director.",
+  "context": "TTC Group runs industrial parks whose planned expansion is expected to create more demand for rooftop solar and other power services.",
+  "sources": [
+   {
+    "publisher": "Asian Power",
+    "title": "J-POWER acquires 49% stake in Vietnam solar firm",
+    "url": "https://asian-power.com/project/news/j-power-acquires-49-stake-in-vietnam-solar-firm",
+    "retrievedAt": "2026-12-22"
    }
   ]
  },

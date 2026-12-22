@@ -8,7 +8,7 @@ Only answers that are Not Rated are filled. Each fill is logged with today's dat
 """
 import json, os, runpy, sys
 ROOT = os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
-TODAY = "2026-12-14"
+TODAY = "2026-12-22"
 R = {"S": "supportive", "M": "mixed", "U": "unsupportive"}
 CF = {"h": "high", "m": "medium", "l": "low"}
 NAME = {"access": "Market Access", "terms": "Revenue Bankability", "buyer": "Offtaker & Payment Risk", "ownership": "Ownership & Capital Mobility", "build": "Permitting & Grid Access", "stability": "Regulatory Stability"}

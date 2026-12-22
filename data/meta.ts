@@ -1,10 +1,18 @@
 // Dataset metadata. Bump DATA_VERSION and add a changelog entry whenever /data changes.
-export const DATA_VERSION = "2026.12.4";
+export const DATA_VERSION = "2026.12.5";
 
 /** The date the dataset was last compiled. "Last 30 days" style stats are measured from here. */
-export const DATA_AS_OF = "2026-12-14";
+export const DATA_AS_OF = "2026-12-22";
 
 export const changelog: { version: string; date: string; changes: string[] }[] = [
+  {
+    version: "2026.12.5",
+    date: "2026-12-22",
+    changes: [
+      "23 new deals were added, including Arevon's US$566 million Cormorant battery financing, a conditional US$4.8 billion DOE loan for Fervo's Cape Station, Iberdrola buying 403 MW of Greek wind and AMEA Power's battery financing in Egypt. Some were read in Spanish and French.",
+      "6 policy events were added, covering the Bundesrat's approval of Germany's EEG 2027, Korea's last RPS onshore wind auction, Egypt's 1 GW factory rooftop programme, an Algerian battery tender, new Indian module efficiency rules and Brazil's offshore wind decree.",
+    ],
+  },
   {
     version: "2026.12.4",
     date: "2026-12-14",
