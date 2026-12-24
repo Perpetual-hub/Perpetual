@@ -6240,47 +6240,5 @@ export const iatiDeals: Deal[] = [
     "retrievedAt": "2026-11-11"
    }
   ]
- },
- {
-  "id": "iati-xm-dac-918-3-20200823-93888",
-  "slug": "enel-energy-efficiency-and-renewables-fl-latam-dac-918-3-20200823-93888",
-  "isSample": false,
-  "date": "2021-12-23",
-  "type": "development finance",
-  "status": "completed",
-  "title": "Enel Energy Efficiency and Renewables Fl (latam)",
-  "technologies": [
-   "solar",
-   "wind"
-  ],
-  "countries": [],
-  "region": "Multi-country",
-  "buyers": [
-   {
-    "name": "European Investment Bank",
-    "role": "Lender"
-   }
-  ],
-  "sellers": [
-   {
-    "name": "Enel Green Power Peru Sac",
-    "role": "Implementing Organisation"
-   }
-  ],
-  "value": {
-   "amount": 520000000,
-   "currency": "USD",
-   "usd": 520000000,
-   "disclosed": true
-  },
-  "summary": "European Investment Bank committed US$520 million to this project, with the first commitment dated 23 December 2021, according to its published IATI data. Renewable energy (solar and wind) makes up 75% of the project's sector allocation. Implementing organisation: Enel Green Power Peru Sac. Status as reported: completed.",
-  "sources": [
-   {
-    "publisher": "European Investment Bank (IATI, attribution licence)",
-    "title": "Enel Energy Efficiency and Renewables Fl (latam) (XM-DAC-918-3-20200823-93888)",
-    "url": "https://d-portal.org/ctrack.html#view=act&aid=XM-DAC-918-3-20200823-93888",
-    "retrievedAt": "2026-11-11"
-   }
-  ]
  }
 ];
